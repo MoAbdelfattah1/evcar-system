@@ -1,0 +1,97 @@
+{
+ "sessions": [
+  {
+   "started_at": "2026-10-22T14:17:29+02:00",
+   "host": "<original_host>",
+   "platform": "macOS-26.6.2-arm64-arm-64bit",
+   "python": "python3",
+   "argv": [
+    "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/118_EVCAR_HOST_A_CHAIN_A_TO_D_20261022_v1/tools/nsga_search_118.py",
+    "run",
+    "--params",
+    "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/118_EVCAR_HOST_A_CHAIN_A_TO_D_20261022_v1/../117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/HOST_A_RUNTIME_V19F/bundle/nsga/configs/calibration_parameters_V19F_TAIL12_20261022.json",
+    "--expect-params-sha256",
+    "e7a41a3e5ed5b57dc35e8ef93e5fed7747cf6b87840150c4121f45bac6d2d436",
+    "--plan",
+    "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/118_EVCAR_HOST_A_CHAIN_A_TO_D_20261022_v1/B/plan_B_search4_5.json",
+    "--out",
+    "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/118_EVCAR_HOST_A_CHAIN_A_TO_D_20261022_v1/B/OUTPUT_B_NSGA_SEARCH4_5",
+    "--extend-seeds",
+    "--parallel",
+    "12"
+   ],
+   "plan": {
+    "nsga_seeds": [
+     20261104,
+     20261105
+    ],
+    "random_seeds": []
+   },
+   "smoke": false,
+   "hook": {
+    "module_hook_version": "evcar_nsga_hook_v1",
+    "checks": [
+     {
+      "score": 0.1,
+      "level": "near_normal",
+      "expected_level": "near_normal",
+      "opening": 1.0,
+      "expected_opening": 1.0,
+      "da_alpha_medium": 0.9,
+      "expected_da": 0.9,
+      "pass": true
+     },
+     {
+      "score": 0.35,
+      "level": "moderate",
+      "expected_level": "moderate",
+      "opening": 0.5,
+      "expected_opening": 0.5,
+      "da_alpha_medium": 0.4,
+      "expected_da": 0.4,
+      "pass": true
+     },
+     {
+      "score": 0.7,
+      "level": "heavy",
+      "expected_level": "heavy",
+      "opening": 0.2,
+      "expected_opening": 0.2,
+      "da_alpha_medium": 0.4,
+      "expected_da": 0.4,
+      "pass": true
+     },
+     {
+      "opening_without_relative": "raises (fail closed)"
+     },
+     {
+      "da_without_relative": "raises (fail closed)"
+     },
+     {
+      "v19e_wiring_present": true
+     }
+    ],
+    "ok": true,
+    "measure": "relative",
+    "detail": "pass"
+   }
+  }
+ ],
+ "package": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/HOST_A_RUNTIME_V19F/bundle/nsga",
+ "engine": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/HOST_A_RUNTIME_V19F/bundle/engine",
+ "engine_tree_sha256": "d70de4cb582b3786971f2b12f135363a5123f873cf7bd5dfd8da430663963a1a",
+ "engine_py_files": 115,
+ "lines": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/HOST_A_RUNTIME_V19F/bundle/lines/normal_lines_FINAL_V19E_from_N_week1.json",
+ "lines_sha256": "31bfbc19ebc0edb07a37dbf8cd16fd6d6cff99ca1926b44d045647b68ae48fc3",
+ "thresholds": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/HOST_A_RUNTIME_V19F/bundle/nsga/inputs/controller_thresholds_WG_CORRECTED_seed42.json",
+ "thresholds_sha256": "bac4cc6c6798efe99c3ef1d4d32d1a0a76f9f5d5d554aac08c8fdf4b1e45f944",
+ "templates_sha256": {
+  "NORMAL": "c4d686b590df0166e9f6dfc86f5d10d497715331aa42010df26ed0ff57c0787f",
+  "NO_EVCAR": "7dce21d3bc39b17c94954cb33b23490b94537aaf1fdbfb775b8e64ed7bcd7bfb",
+  "CONTROLLER": "6f2eeb25964d7959f9b60d0b291b0eef15b82bdd7bb8f1ac65ac431eb63b4ff5"
+ },
+ "params": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/HOST_A_RUNTIME_V19F/bundle/nsga/configs/calibration_parameters_V19F_TAIL12_20261022.json",
+ "params_sha256": "e7a41a3e5ed5b57dc35e8ef93e5fed7747cf6b87840150c4121f45bac6d2d436",
+ "machine": "host_a",
+ "test_only": false
+}

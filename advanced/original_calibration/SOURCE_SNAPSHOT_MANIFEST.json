@@ -1,0 +1,289 @@
+{
+  "created_at": "2026-11-25T07:55:52.910143+01:00",
+  "files": [
+    {
+      "path": "source_snapshot/DESIGN.md",
+      "bytes": 8027,
+      "sha256": "e756a0ba7bc01c345953893fa85c6af233c7ceb82be1c39f9378060694292a02",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/DESIGN.md"
+    },
+    {
+      "path": "source_snapshot/ESTIMATES.md",
+      "bytes": 2412,
+      "sha256": "48d4a5a42f444da3f573cd7f398e59363445a906de67f65add71d4b40115e760",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/ESTIMATES.md"
+    },
+    {
+      "path": "source_snapshot/V3_NOTE.md",
+      "bytes": 2979,
+      "sha256": "f861aa60cda49320e00a582fc67c134318f0a77a0a36211767b028199dd18bbd",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/V3_NOTE.md"
+    },
+    {
+      "path": "source_snapshot/code/evcar_nsga_calibrate.py",
+      "bytes": 49066,
+      "sha256": "2779ac11fffedc59a2f4f05a66e32ecd3d00d0f8bf094c6ad1db2085831238f4",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code/evcar_nsga_calibrate.py"
+    },
+    {
+      "path": "source_snapshot/code/evcar_nsga_combine.py",
+      "bytes": 19577,
+      "sha256": "1de77a8f11f3b8522823bc25018b8aa8a37d3d433205b489697569fdf17798fe",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code/evcar_nsga_combine.py"
+    },
+    {
+      "path": "source_snapshot/code/evcar_nsga_common.py",
+      "bytes": 14573,
+      "sha256": "d668e6205f896fe5dcd21d8d70ba820ed0bcb389cf3679c1b7bd1313af105ef4",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code/evcar_nsga_common.py"
+    },
+    {
+      "path": "source_snapshot/code/evcar_nsga_core.py",
+      "bytes": 11911,
+      "sha256": "b0009fd7b6bbcf30239742655f6220a168cee43ba3ed71301831d4b8b9a2e349",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code/evcar_nsga_core.py"
+    },
+    {
+      "path": "source_snapshot/code/evcar_nsga_extract.py",
+      "bytes": 12043,
+      "sha256": "9e8943888cafa32698c786d6d2cfc09b463be65076160fd84d7aa6325e74ea33",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code/evcar_nsga_extract.py"
+    },
+    {
+      "path": "source_snapshot/code/evcar_nsga_objectives.py",
+      "bytes": 7992,
+      "sha256": "88c89510ca1dd0316318f4755407f24fa3ed63f91e0ef22f494533c75958e459",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code/evcar_nsga_objectives.py"
+    },
+    {
+      "path": "source_snapshot/code/evcar_nsga_run_one.py",
+      "bytes": 9383,
+      "sha256": "0227ffcdf504ffb78e469d7d217dfffc5b0b2ca286dd3bb0f616e74b113e32d2",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code/evcar_nsga_run_one.py"
+    },
+    {
+      "path": "source_snapshot/code_v3/evcar_nsga_refs_only.py",
+      "bytes": 4095,
+      "sha256": "fb423c6b203259be4462bf8b419f702b889f25c1b4b2ba66a6a01488391a6e5a",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code_v3/evcar_nsga_refs_only.py"
+    },
+    {
+      "path": "source_snapshot/code_v3/evcar_nsga_dryrun.py",
+      "bytes": 9332,
+      "sha256": "ab22754c1a4c00d1bac84ea24d3e7f901b1ddfdb989acc459291edbf49546e90",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code_v3/evcar_nsga_dryrun.py"
+    },
+    {
+      "path": "source_snapshot/configs/calibration_parameters_SMOKE_V19D_TEST_ONLY.json",
+      "bytes": 6211,
+      "sha256": "fcf71863274d229af788e5c7207a0e9c746ceaa2fe98217b444969ae0e09ae2c",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/configs/calibration_parameters_SMOKE_V19D_TEST_ONLY.json"
+    },
+    {
+      "path": "source_snapshot/configs/calibration_parameters_V19F_TAIL12_20261022.json",
+      "bytes": 7416,
+      "sha256": "e7a41a3e5ed5b57dc35e8ef93e5fed7747cf6b87840150c4121f45bac6d2d436",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/configs/calibration_parameters_V19F_TAIL12_20261022.json"
+    },
+    {
+      "path": "source_snapshot/configs/calibration_parameters_default.json",
+      "bytes": 6626,
+      "sha256": "d05da81e88d2322a8ad1044215d8443bb57c618f1029827c4637a8876fa03d84",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/configs/calibration_parameters_default.json"
+    },
+    {
+      "path": "source_snapshot/configs/machine_plan_default.json",
+      "bytes": 700,
+      "sha256": "f1bb698547199b043bebac0edb581053f8cd1631e590f52019eaac050a61ad68",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/configs/machine_plan_default.json"
+    },
+    {
+      "path": "source_snapshot/configs/machine_plan_v3_20261022.json",
+      "bytes": 803,
+      "sha256": "dbd3120a662a199ff8c0fa6bb2db5d2d7c883a045ecf7565a369abb3272bafac",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/configs/machine_plan_v3_20261022.json"
+    },
+    {
+      "path": "source_snapshot/configs/plan_v3_host_a_search1_only.json",
+      "bytes": 295,
+      "sha256": "4c8ce4268fbf3fe6a2742c441d569b36ecf494fb6abe8f765edc19216e1d83a6",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/configs/plan_v3_host_a_search1_only.json"
+    },
+    {
+      "path": "source_snapshot/configs/plan_v3_host_a_search2_only.json",
+      "bytes": 295,
+      "sha256": "8d45d18893e356b74c40297c5775de4930b7bbc7dad6a72fd48a29288ebde181",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/configs/plan_v3_host_a_search2_only.json"
+    },
+    {
+      "path": "source_snapshot/configs/plan_v3_host_b_random_only.json",
+      "bytes": 312,
+      "sha256": "630044340834cc7b6e7f04b15372beb3c9dd5e30a7694527f949b6849c4eb58c",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/configs/plan_v3_host_b_random_only.json"
+    },
+    {
+      "path": "source_snapshot/configs/plan_v3_host_b_search3_only.json",
+      "bytes": 299,
+      "sha256": "a5f746f3afda98abc22a8e7d0ffab44da24b6fdd2b4a54973a438c75984a6f32",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/configs/plan_v3_host_b_search3_only.json"
+    },
+    {
+      "path": "source_snapshot/engine_hook/APPLY_ENGINE_HOOK.md",
+      "bytes": 4802,
+      "sha256": "4447c98a71f6b5f29f750bf7250aaf4a5ed3d3c3026e316a8e75db24fb3e30e3",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/engine_hook/APPLY_ENGINE_HOOK.md"
+    },
+    {
+      "path": "source_snapshot/history_113/SMOKE_TEST_RESULT_113_TEST_ONLY.md",
+      "bytes": 1469,
+      "sha256": "8b3b3ee89c03d122c22f72db8d83043248e5b441f0ac7eee4a71a34e2b881747",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/history_113/SMOKE_TEST_RESULT_113_TEST_ONLY.md"
+    },
+    {
+      "path": "source_snapshot/history_113/ORDER_HOST_A_113.md",
+      "bytes": 3632,
+      "sha256": "cd2d4b6e63d8fa1fce91f1aa73dcfe1c118fff4861beadb1bc791285b37ae50c",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/history_113/ORDER_HOST_A_113.md"
+    },
+    {
+      "path": "source_snapshot/history_113/ORDER_HOST_B_113.md",
+      "bytes": 2075,
+      "sha256": "a60e71da4e5458b656027ed0f7b028da4cf98cc24826ed2022feeb588f70b668",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/history_113/ORDER_HOST_B_113.md"
+    },
+    {
+      "path": "source_snapshot/inputs/controller_thresholds_WG_CORRECTED_seed42.json",
+      "bytes": 741,
+      "sha256": "bac4cc6c6798efe99c3ef1d4d32d1a0a76f9f5d5d554aac08c8fdf4b1e45f944",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/inputs/controller_thresholds_WG_CORRECTED_seed42.json"
+    },
+    {
+      "path": "source_snapshot/templates/TEMPLATE_CONTROLLER_from108_C1.json",
+      "bytes": 56229,
+      "sha256": "6f2eeb25964d7959f9b60d0b291b0eef15b82bdd7bb8f1ac65ac431eb63b4ff5",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/templates/TEMPLATE_CONTROLLER_from108_C1.json"
+    },
+    {
+      "path": "source_snapshot/templates/TEMPLATE_NORMAL_from107_N0.json",
+      "bytes": 51597,
+      "sha256": "c4d686b590df0166e9f6dfc86f5d10d497715331aa42010df26ed0ff57c0787f",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/templates/TEMPLATE_NORMAL_from107_N0.json"
+    },
+    {
+      "path": "source_snapshot/templates/TEMPLATE_NO_EVCAR_from107_N1.json",
+      "bytes": 56311,
+      "sha256": "7dce21d3bc39b17c94954cb33b23490b94537aaf1fdbfb775b8e64ed7bcd7bfb",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/templates/TEMPLATE_NO_EVCAR_from107_N1.json"
+    },
+    {
+      "path": "source_snapshot/tests/test_core.py",
+      "bytes": 5688,
+      "sha256": "890b75ae94c9ea7bc15c7738c6d708fe60f4f385fd05183dba435432a27fef85",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/tests/test_core.py"
+    },
+    {
+      "path": "source_snapshot/tests/test_extract_against_folder110.py",
+      "bytes": 2064,
+      "sha256": "237f873149ffde09f4b07000067ca2eeaf262547f221a1e4f0e62b4a0e3423db",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/tests/test_extract_against_folder110.py"
+    },
+    {
+      "path": "source_snapshot/code/figures/fig_parallel_coordinates.py",
+      "bytes": 3865,
+      "sha256": "f2f51ff716b3f889d15102f3742e40a4b2a095944202f4525183593b41744bb0",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code/figures/fig_parallel_coordinates.py"
+    },
+    {
+      "path": "source_snapshot/code/figures/fig_front.py",
+      "bytes": 4888,
+      "sha256": "2aba4b5ff35e99d73ac77ab63edf365d09060b81b4eae86d4a42809b285fd73c",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code/figures/fig_front.py"
+    },
+    {
+      "path": "source_snapshot/code/figures/fig_hypervolume.py",
+      "bytes": 2263,
+      "sha256": "3e142f796fad1732543be30700994177c27cffe59140df36db893333d54463da",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/results_code/paper_configs/Paper04_EVCAR_System/v5_v7_final_20261106/original_project_folder/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/nsga_package_v3/code/figures/fig_hypervolume.py"
+    },
+    {
+      "path": "producing_records/117_OUTPUT_NSGA_HOST_A_V19F_MANIFEST.json",
+      "bytes": 6934,
+      "sha256": "8725a85a9b16a355bef57bad2a199f138e3a61b67e7032816c46e26efe0f7366",
+      "original_source": "<original_project_folder>/WORKING_COPIES_20261125_014203/workspace/FIVE_PRODUCT_RELEASE_WORK_20261117_223113/v002_20261124_025422_five_products_W20R/06_review/LOCAL_PROJECT_EVIDENCE_RECONCILIATION_v001_20261125_034834/originals/117_OUTPUT_NSGA_HOST_A_V19F_MANIFEST.json"
+    },
+    {
+      "path": "producing_records/EVCAR_NSGA_V19F_OUTPUT_HOST_B_MANIFEST.json",
+      "bytes": 3634,
+      "sha256": "fb09047acc1df2e1ecb3dfc11d94ad67972b2ac8d7149a99e5f29a29ab82f8c4",
+      "original_source": "<original_project_folder>/WORKING_COPIES_20261125_014203/workspace/FIVE_PRODUCT_RELEASE_WORK_20261117_223113/v002_20261124_025422_five_products_W20R/06_review/LOCAL_PROJECT_EVIDENCE_RECONCILIATION_v001_20261125_034834/originals/EVCAR_NSGA_V19F_OUTPUT_HOST_B_MANIFEST.json"
+    },
+    {
+      "path": "producing_records/118_B_OUTPUT_B_NSGA_SEARCH4_5_MANIFEST.json",
+      "bytes": 3868,
+      "sha256": "9f80e258107cd17bf5743e6761a4b56e1b3013c2b2f36dc3df5453c00d619ea5",
+      "original_source": "<original_project_folder>/WORKING_COPIES_20261125_014203/workspace/FIVE_PRODUCT_RELEASE_WORK_20261117_223113/v002_20261124_025422_five_products_W20R/06_review/LOCAL_PROJECT_EVIDENCE_RECONCILIATION_v001_20261125_034834/originals/118_B_OUTPUT_B_NSGA_SEARCH4_5_MANIFEST.json"
+    },
+    {
+      "path": "producing_records/finished/nsga_s20261103.json",
+      "bytes": 148,
+      "sha256": "636b58008ddabd6899e405d871fcd980b1fc2fcbea60554415c73d9dc11df89f",
+      "original_source": "<original_project_folder>/WORKING_COPIES_20261125_014203/workspace/FIVE_PRODUCT_RELEASE_WORK_20261117_223113/v002_20261124_025422_five_products_W20R/06_review/LOCAL_PROJECT_EVIDENCE_RECONCILIATION_v001_20261125_034834/originals/finished/nsga_s20261103.json"
+    },
+    {
+      "path": "producing_records/finished/random_s20261202.json",
+      "bytes": 128,
+      "sha256": "6ad055e4247339c000e3c0ec1218ea579da8b42a2fe1f8add9379f9a4392a18b",
+      "original_source": "<original_project_folder>/WORKING_COPIES_20261125_014203/workspace/FIVE_PRODUCT_RELEASE_WORK_20261117_223113/v002_20261124_025422_five_products_W20R/06_review/LOCAL_PROJECT_EVIDENCE_RECONCILIATION_v001_20261125_034834/originals/finished/random_s20261202.json"
+    },
+    {
+      "path": "producing_records/finished/nsga_s20261102.json",
+      "bytes": 147,
+      "sha256": "b5cdf4963d03e0ececcb0bcd7c88a2fdc5c5cd79b5c423ae1223782d71ae2d09",
+      "original_source": "<original_project_folder>/WORKING_COPIES_20261125_014203/workspace/FIVE_PRODUCT_RELEASE_WORK_20261117_223113/v002_20261124_025422_five_products_W20R/06_review/LOCAL_PROJECT_EVIDENCE_RECONCILIATION_v001_20261125_034834/originals/finished/nsga_s20261102.json"
+    },
+    {
+      "path": "producing_records/finished/random_s20261201.json",
+      "bytes": 128,
+      "sha256": "59bd1083ee2b0cee440d1569b40876066b141100f4514e73db76982a5f4bbbcd",
+      "original_source": "<original_project_folder>/WORKING_COPIES_20261125_014203/workspace/FIVE_PRODUCT_RELEASE_WORK_20261117_223113/v002_20261124_025422_five_products_W20R/06_review/LOCAL_PROJECT_EVIDENCE_RECONCILIATION_v001_20261125_034834/originals/finished/random_s20261201.json"
+    },
+    {
+      "path": "producing_records/finished/nsga_s20261104.json",
+      "bytes": 145,
+      "sha256": "8f4661931dbfa541254b9935d7e458ce2039230f9f814b163d93d6a6dce6373a",
+      "original_source": "<original_project_folder>/WORKING_COPIES_20261125_014203/workspace/FIVE_PRODUCT_RELEASE_WORK_20261117_223113/v002_20261124_025422_five_products_W20R/06_review/LOCAL_PROJECT_EVIDENCE_RECONCILIATION_v001_20261125_034834/originals/finished/nsga_s20261104.json"
+    },
+    {
+      "path": "producing_records/finished/nsga_s20261101.json",
+      "bytes": 148,
+      "sha256": "5d059ac3c5864c9a8b761333e27c8d2ef4a1c42e1463d2dabe68adffe516d056",
+      "original_source": "<original_project_folder>/WORKING_COPIES_20261125_014203/workspace/FIVE_PRODUCT_RELEASE_WORK_20261117_223113/v002_20261124_025422_five_products_W20R/06_review/LOCAL_PROJECT_EVIDENCE_RECONCILIATION_v001_20261125_034834/originals/finished/nsga_s20261101.json"
+    },
+    {
+      "path": "producing_records/finished/nsga_s20261105.json",
+      "bytes": 147,
+      "sha256": "959803b9757a33a44807472c696b1db840dfd2f94602dc00e067e626f0cb846e",
+      "original_source": "<original_project_folder>/WORKING_COPIES_20261125_014203/workspace/FIVE_PRODUCT_RELEASE_WORK_20261117_223113/v002_20261124_025422_five_products_W20R/06_review/LOCAL_PROJECT_EVIDENCE_RECONCILIATION_v001_20261125_034834/originals/finished/nsga_s20261105.json"
+    },
+    {
+      "path": "selection_records/AUTHOR_POLICY_c06.json",
+      "bytes": 3067,
+      "sha256": "10df17022b3da3d1632bea4c5e58c545620224558362580ff12ab6cfe4a0a148",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/data/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/119_EVCAR_NSGA_COMBINE_KNEE_20261022_v1/COMBINED/AUTHOR_POLICY_c06.json"
+    },
+    {
+      "path": "selection_records/KNEE_POLICY.json",
+      "bytes": 2548,
+      "sha256": "1a5f03bf3a697cfa3ea377d05dd37b0cbbf06751c4f99289934327ea0101526d",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/data/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/119_EVCAR_NSGA_COMBINE_KNEE_20261022_v1/COMBINED/KNEE_POLICY.json"
+    },
+    {
+      "path": "selection_records/COMBINE_SUMMARY.json",
+      "bytes": 5756,
+      "sha256": "8bbdb4ae6db47d850cfd766429ec46310703779c23ddb93e52c5c1a8dce90c52",
+      "original_source": "<original_archive_drive>/THESIS_COMPLETE_20261116/40_ch5_evcar/data/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/119_EVCAR_NSGA_COMBINE_KNEE_20261022_v1/COMBINED/COMBINE_SUMMARY.json"
+    }
+  ],
+  "all_copied_without_edits": true,
+  "default_execution": false
+}

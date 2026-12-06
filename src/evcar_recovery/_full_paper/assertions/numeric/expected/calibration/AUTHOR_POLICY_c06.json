@@ -1,0 +1,141 @@
+{
+  "schema": "evcar_nsga_policy_v1",
+  "policy_id": "EVCAR_NSGA_KNEE_fa8bff6ca156",
+  "acceptance_status": "calibration_knee_unvalidated",
+  "phenotype_sha256": "fa8bff6ca156d007731136f993cafbe625415a30f8061eeefbc4ef95af921998",
+  "decoded": {
+    "alpha_near_normal": [
+      1.0,
+      0.8,
+      0.8,
+      0.7
+    ],
+    "alpha_stressed": [
+      0.8,
+      0.5,
+      0.1,
+      0.1
+    ],
+    "openings_by_stress_level": {
+      "near_normal": 0.1,
+      "moderate": 0.1,
+      "heavy": 0.1
+    },
+    "stress_boundaries": [
+      0.08,
+      0.57
+    ],
+    "stress_measure": "relative"
+  },
+  "provenance": {
+    "rule": "author_choice_concave_front_recovery_extreme",
+    "candidate_id": "nsga_s20261102_g014_c06",
+    "search": "nsga_s20261102",
+    "generation": 14,
+    "genes": [
+      0.9154284026876374,
+      0.6155385762496367,
+      0.9854250915883576,
+      0.6257416248126758,
+      0.02613922907821925,
+      0.01406342597981336,
+      0.09687788005582791,
+      0.09228399033668133,
+      0.1308445348547751,
+      0.8422099264378825,
+      0.4581192537623854,
+      0.07670198179991689,
+      0.5328574914088593
+    ],
+    "objectives": {
+      "service": -0.35527333695431984,
+      "recovery_h": 0.0
+    },
+    "engine_tree_sha256": "d70de4cb582b3786971f2b12f135363a5123f873cf7bd5dfd8da430663963a1a",
+    "params_sha256": "e7a41a3e5ed5b57dc35e8ef93e5fed7747cf6b87840150c4121f45bac6d2d436",
+    "front_size": 23,
+    "combined_from": [
+      "recorded://OUTPUT_NSGA_HOST_A_V19F",
+      "recorded://EVCAR_NSGA_V19F_OUTPUT_HOST_B",
+      "recorded://OUTPUT_B_NSGA_SEARCH4_5"
+    ],
+    "test_only": false,
+    "automatic_knee_not_used": {
+      "candidate_id": "nsga_s20261105_g004_c03",
+      "objectives": {
+        "service": -0.40780928156269874,
+        "recovery_h": 41.5
+      },
+      "rule": "knee_max_distance_to_extremes"
+    },
+    "decision": "22 Oct 2026; concave front, the knee rule tied the two extremes",
+    "source_generation_file": "recorded://generation_014.json"
+  },
+  "knee": {
+    "alpha_normal": [
+      1.0,
+      0.8,
+      0.8,
+      0.7
+    ],
+    "alpha_stressed": [
+      0.8,
+      0.5,
+      0.1,
+      0.1
+    ],
+    "alpha_outage": [
+      0.8,
+      0.5,
+      0.1,
+      0.1
+    ],
+    "district_weights_by_soc_class": {
+      "critical": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "low": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "medium": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "high": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "evcar_nsga": {
+      "hook_version": "evcar_nsga_hook_v1",
+      "stress_boundaries": [
+        0.08,
+        0.57
+      ],
+      "openings_by_stress_level": {
+        "near_normal": 0.1,
+        "moderate": 0.1,
+        "heavy": 0.1
+      },
+      "stress_measure": "relative"
+    }
+  }
+}

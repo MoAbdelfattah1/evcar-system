@@ -1,0 +1,919 @@
+{
+  "allow_small_sample": true,
+  "audit": {
+    "deferral_event_policy": "strict_queue_timeout_only",
+    "queue_wait_policy_id": "soc_specific_stochastic_post_release",
+    "simulation_num_days_override": 10
+  },
+  "campaign": {
+    "block": "R",
+    "campaign": "dev44_sensitivity_20261003",
+    "engine": "1.1.0.dev44",
+    "normal_run": "",
+    "overrides": [
+      {
+        "power": {
+          "dispatch_basis": "connected_load",
+          "district_disconnection_mode": "disconnect_load"
+        }
+      },
+      {
+        "observability": {
+          "stream_routes": true
+        }
+      }
+    ],
+    "priority": 1,
+    "seed": 42,
+    "source_config": "rbts_normal_14d.json",
+    "tag": "normal",
+    "what": "normal operation, 14 days (reference)"
+  },
+  "charging_parameters": {
+    "_charger_mix_doc": "65/30/05.",
+    "_deferral_doc": "Outside outage: strict, parking-window misses excluded. Inside elevated window: lenient (counts every queue failure).",
+    "_doc": ". Recommended best configuration. Scenario YAMLs override via 'charging_parameters_override'.",
+    "_fast_target_doc": "Public-DC sessions stop at 80 % normally. Lifted to 100 % during elevated outage window (panic_charge_to_full).",
+    "_home_trigger_doc": "50.",
+    "_min_charge_energy_doc": "Testing-branch correction 2026-04-29: do not write successful charging events for zero/tiny energy transfers.",
+    "_panic_doc": "Lift fast-charge cap to 100 % during elevated outage window. CV-tail above 80 % is enforced (longer charge times, higher cost).",
+    "_public_trigger_doc": "Testing-branch correction 2026-04-29: L3 public charging is a voluntary top-up only below a meaningful SOC trigger. L0 safety charging remains separate.",
+    "_queue_wait_doc": "0.25 h normal; 1.5 h inside elevated outage window.",
+    "_safety_alpha_doc": "L0 fires when current SOC <= 10 %, OR when predicted SOC at next destination <= 10 %.",
+    "_safety_margin_doc": "User-direction 2026-04-29: 0.15 was too high (effective reserves 25/25/30 % when added to per-class floors of 10/10/15 from D-6). Corrected to 0.10 \u2192 effective reserves 20/20/25 %.",
+    "_tariff_doc": "German residential / workplace rates 2025-2026.",
+    "_work_trigger_doc": "40.",
+    "causal_access_mode": "free",
+    "charge_efficiency": 0.9,
+    "deferral_event_policy": "strict_queue_timeout_only",
+    "deferral_strict_queue_timeout_only": true,
+    "fast_charge_above_80_probability": 0.2,
+    "fast_charger_target_soc_percent": 80.0,
+    "free_access_time_max_h": 0.16666666666666666,
+    "free_access_time_min_h": 0.08333333333333333,
+    "home_charge_power_kw": 11.0,
+    "home_charge_tariff_eur_per_kwh": 0.32,
+    "home_charging_trigger_soc_percent": 50.0,
+    "home_min_parking_h": 6.0,
+    "home_target_soc_percent": 90.0,
+    "idle_depletion_percent_per_hour": 0.05,
+    "l3b_next_trip_threshold_h": 2.0,
+    "l3b_probability_threshold": 0.3,
+    "max_voluntary_public_charges_per_day": 1,
+    "min_charge_energy_kwh": 1.0,
+    "outage_public_charging_trigger_soc_percent": 80.0,
+    "overnight_home_trigger_soc_percent": 50.0,
+    "panic_charge_to_full": false,
+    "panic_redirect_on_intent_failure": true,
+    "public_cost_normalization": {
+      "max_eur_per_kwh": 0.85,
+      "min_eur_per_kwh": 0.25
+    },
+    "public_dc_share_by_power_kw": {
+      "150": 0.3,
+      "350": 0.05,
+      "50": 0.65
+    },
+    "public_min_charge_energy_kwh": 2.0,
+    "public_selection_information_mode": "current_state_only",
+    "queue_wait_decay_h": 24.0,
+    "queue_wait_max_h": 0.25,
+    "queue_wait_max_h_outage": 1.5,
+    "queue_wait_policy": "soc_specific_stochastic",
+    "queue_wait_post_elev_low_soc_persist": true,
+    "queue_wait_smooth_decay": true,
+    "queue_wait_soc_bands_stochastic": {
+      "critical_max_soc_percent": 20.0,
+      "critical_wait_h_range": [
+        2.0,
+        3.0
+      ],
+      "high_wait_h_range": [
+        0.0,
+        0.5
+      ],
+      "low_max_soc_percent": 40.0,
+      "low_wait_h_range": [
+        1.5,
+        2.0
+      ],
+      "medium_max_soc_percent": 70.0,
+      "medium_wait_h_range": [
+        0.5,
+        1.0
+      ]
+    },
+    "realistic_cv_tail": true,
+    "safety_alpha": 0.9,
+    "safety_margin_fraction_of_battery": 0.1,
+    "same_node_station_transfer_max_h": 0.16666666666666666,
+    "same_node_station_transfer_min_h": 0.08333333333333333,
+    "tariff_source": "@data/sources/german_tariffs_2026.csv",
+    "voluntary_public_charging_trigger_soc_percent": 50.0,
+    "voluntary_public_min_soc_deficit_percent": 10.0,
+    "work_charge_power_kw": 22.0,
+    "work_charge_tariff_eur_per_kwh": 0.3,
+    "work_charging_trigger_soc_percent": 40.0,
+    "work_min_parking_h": 3.0,
+    "work_public_hierarchy_mode": "raise_work_trigger_normal",
+    "work_target_soc_percent": 80.0,
+    "workplace_turnover_grace_h_range": [
+      0.08333333333333333,
+      0.16666666666666666
+    ]
+  },
+  "charging_parameters_override": {
+    "causal_access_mode": "free",
+    "deferral_event_policy": "strict_queue_timeout_only",
+    "deferral_strict_queue_timeout_only": true,
+    "fast_charge_above_80_probability": 0.2,
+    "fast_charger_target_soc_percent": 80.0,
+    "free_access_time_max_h": 0.16666666666666666,
+    "free_access_time_min_h": 0.08333333333333333,
+    "home_charge_tariff_eur_per_kwh": 0.32,
+    "idle_depletion_percent_per_hour": 0.05,
+    "overnight_home_trigger_soc_percent": 50.0,
+    "panic_charge_to_full": false,
+    "panic_redirect_on_intent_failure": true,
+    "public_dc_share_by_power_kw": {
+      "150": 0.3,
+      "350": 0.05,
+      "50": 0.65
+    },
+    "queue_wait_decay_h": 24.0,
+    "queue_wait_max_h": 0.25,
+    "queue_wait_max_h_outage": 1.5,
+    "queue_wait_policy": "soc_specific_stochastic",
+    "queue_wait_post_elev_low_soc_persist": true,
+    "queue_wait_smooth_decay": true,
+    "queue_wait_soc_bands_stochastic": {
+      "critical_max_soc_percent": 20.0,
+      "critical_wait_h_range": [
+        2.0,
+        3.0
+      ],
+      "high_wait_h_range": [
+        0.0,
+        0.5
+      ],
+      "low_max_soc_percent": 40.0,
+      "low_wait_h_range": [
+        1.5,
+        2.0
+      ],
+      "medium_max_soc_percent": 70.0,
+      "medium_wait_h_range": [
+        0.5,
+        1.0
+      ]
+    },
+    "realistic_cv_tail": true,
+    "safety_alpha": 0.9,
+    "same_node_station_transfer_max_h": 0.16666666666666666,
+    "same_node_station_transfer_min_h": 0.08333333333333333,
+    "work_charge_tariff_eur_per_kwh": 0.3,
+    "work_charging_trigger_soc_percent": 40.0,
+    "work_public_hierarchy_mode": "raise_work_trigger_normal",
+    "workplace_turnover_grace_h_range": [
+      0.08333333333333333,
+      0.16666666666666666
+    ]
+  },
+  "charging_policy": {
+    "hierarchy_enabled": true,
+    "partial_charge_alpha": 1.0,
+    "phase": "phase2"
+  },
+  "day_type_calendar": {
+    "production_start_weekday": 0,
+    "sunday_aware": true
+  },
+  "deferral_event_policy": "strict",
+  "dynamic_pricing": {
+    "_doc": "Affects L3 (public DC) cost layer only.",
+    "enabled": true,
+    "offpeak_hours": [
+      0.0,
+      6.0
+    ],
+    "offpeak_multiplier": 0.75,
+    "peak_hours": [
+      17.0,
+      20.0
+    ],
+    "peak_multiplier": 1.35
+  },
+  "evcar": {
+    "activation": {
+      "enabled": true,
+      "evaluation_mode": "evcar_v19_recovery",
+      "evaluation_window_bins": 48,
+      "mode": "same_seed_operational_state",
+      "monitored_districts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "profile": "evcar_native",
+      "reliability_view": "raw"
+    },
+    "controller_id": "nsga2_offline_v3",
+    "controller_observation_mode": "causal_closed_bin",
+    "controller_voltage_metric": "nvd_delta",
+    "enabled": true,
+    "execution_mode": "global_ordered_slots",
+    "nsga2_allow_unvalidated_policy": true,
+    "nsga2_policy_path": "@policy/selected_joint.json",
+    "per_district_thresholds_path": "@inputs/controller_thresholds.json",
+    "ra_commitment_projection": "expected_arrival_service_overlap",
+    "ra_require_strict_improvement": true,
+    "ra_strict_improvement_tolerance": "1e-12",
+    "ra_vehicle_feasibility_mask": true,
+    "redistribution_control": {
+      "enabled": true
+    },
+    "service_control": {
+      "enabled": true
+    }
+  },
+  "execution_semantics": {
+    "control_evaluation": "completed interval mean load; prospective action at closing boundary",
+    "electrical_formulation_mode": "corrected",
+    "engine": "chronological_events_v1",
+    "grid_coupling": "interval_average",
+    "grid_coupling_minutes": 30.0,
+    "historical_raw_ac_dc_fallback": false,
+    "instantaneous_post_action_solve": "separate verification diagnostic; excluded from completed-interval reporting",
+    "interval_splits": "scheduled outage onset/restoration, relay reset and shedding expiry",
+    "legacy_ambiguous_persistence_fields": "migrated from historically implemented hours when explicit minute field absent",
+    "persistence": "accumulated duration of consecutive interval-average exceedances; no claim of continuous sub-interval overload",
+    "power_bin_reporting": "duration-weighted solved interval means; load and power-flow observations use identical interval demand",
+    "relay_trip_persistence_minutes": 0.5,
+    "shared_private_ports": 1812,
+    "shared_private_power_sites": 49,
+    "shared_private_sites": 1189,
+    "shed_trigger_direction": "gridfix1: import overload only; reverse flow exceedance recorded, never shed",
+    "shed_trigger_persistence_minutes": 0.0,
+    "shed_window_h": 0.25,
+    "supply_gate": "gridfix1: per connected component; external grid component supplied; island supplied only with adequate own generation and AC voltage >= 0.9 pu at every district bus",
+    "transformer_relays": "off",
+    "undervoltage_load_shedding": "gridfix2: off",
+    "voltage_collapse": "gridfix2: no AC solution -> shed district loads one at a time, largest Thevenin impedance from generation first, until AC converges; re-evaluated at every control evaluation",
+    "workplace_turnover_grace_h_range": [
+      0.08333333333333333,
+      0.16666666666666666
+    ],
+    "workplace_turnover_grace_h_realized": {
+      "maximum": 0.16664706600780993,
+      "mean": 0.12589621432543324,
+      "minimum": 0.08392263050770332
+    },
+    "workplace_turnover_sites": 63
+  },
+  "fleet_multiplier": 1.0,
+  "grid_reactive": {
+    "_doc": "Reference protection settings; relay reset is configured explicitly.",
+    "load_shedding_enabled": true,
+    "non_ac_control_policy": "error",
+    "relay_current_trip_fraction": 1.2,
+    "relay_reset_after_h": 8.0,
+    "relay_trip_enabled": true,
+    "relay_trip_persistence_min": 0.5,
+    "relay_trip_persistence_minutes": 0.5,
+    "shed_district_priority_order": [
+      5,
+      6,
+      4,
+      2,
+      3
+    ],
+    "shed_trigger_persistence_minutes": 0.0,
+    "shed_window_h": 0.25,
+    "slack_utilization_trigger_fraction": 0.95
+  },
+  "gridfix19_effective_router_limits": {
+    "EVCN_CANDIDATE_LRU": {
+      "default": 2048,
+      "source": "default",
+      "value": 2048
+    },
+    "EVCN_NEAREST_MEMO_MAX": {
+      "default": 1000000,
+      "source": "default",
+      "value": 1000000
+    },
+    "EVCN_PRED_CACHE_ORIGINS": {
+      "default": 8000,
+      "source": "default",
+      "value": 8000
+    },
+    "EVCN_PRED_TABLE": {
+      "file_sha256": null,
+      "path": null,
+      "sidecar_file_sha256": null,
+      "used": "not used (EVCN_PRED_TABLE unset)"
+    },
+    "EVCN_ROUTE_TREE_LRU": {
+      "default": 512,
+      "source": "default",
+      "value": 512
+    },
+    "EVCN_SITE_CACHE_ORIGINS": {
+      "default": 8000,
+      "source": "default",
+      "value": 8000
+    },
+    "EVCN_SITE_ROUTE_MEMO": {
+      "default": 500000,
+      "source": "default",
+      "value": 500000
+    }
+  },
+  "location_key": "NSGA_D4_H024_R000042_72c275dfbd4cfaef",
+  "mcs": {
+    "_day_start_doc": "Day 1 sampled from truncnorm(55, 15) clipped to [20, 80]. Was [50, 80] uniform \u2014 broader to admit a realistic low-SOC tail.",
+    "day_start_soc_distribution": {
+      "distribution": "truncnorm",
+      "high_percent": 80.0,
+      "low_percent": 20.0,
+      "mean_percent": 55.0,
+      "stddev_percent": 15.0
+    },
+    "note": "SOC is not reset day-to-day. Day 1 uses the population initial SOC; any explicitly enabled reset path is documented separately.",
+    "reset_soc_each_day": false
+  },
+  "metadata": {
+    "seed": 42
+  },
+  "mode": "NSGA_D4_H024_R000042_72c275dfbd4cfaef_9d",
+  "network": {
+    "_length_scale_doc": "1.0 (production correct value).",
+    "anchor_weight": 0.32,
+    "border_weight": 1.0,
+    "boundary_fraction": 0.18,
+    "bpr": {
+      "alpha": 0.15,
+      "beta": 4.0
+    },
+    "cache_dir": "@data/evcar_surrogate3500/network_cache_exp19",
+    "district_layout_scale": 0.92,
+    "district_streets": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "districts": {
+      "1": {
+        "peak_load_mw": 20.0,
+        "pos": [
+          0.0,
+          1.1
+        ],
+        "type": "R"
+      },
+      "2": {
+        "peak_load_mw": 20.0,
+        "pos": [
+          1.4,
+          2.1
+        ],
+        "type": "I"
+      },
+      "3": {
+        "peak_load_mw": 85.0,
+        "pos": [
+          0.2,
+          -0.1
+        ],
+        "type": "I"
+      },
+      "4": {
+        "peak_load_mw": 40.0,
+        "pos": [
+          2.1,
+          0.2
+        ],
+        "type": "R"
+      },
+      "5": {
+        "peak_load_mw": 20.0,
+        "pos": [
+          1.1,
+          -1.3
+        ],
+        "type": "C"
+      },
+      "6": {
+        "peak_load_mw": 20.0,
+        "pos": [
+          2.3,
+          -1.9
+        ],
+        "type": "R"
+      }
+    },
+    "fixed_chargers_by_district": {
+      "1": 22,
+      "2": 28,
+      "3": 70,
+      "4": 65,
+      "5": 55,
+      "6": 28
+    },
+    "length_scale": 2.0,
+    "max_shared_nodes_per_border": 4,
+    "min_unique_station_nodes_per_district": 12,
+    "road_capacity_source": "@data/sources/HCM_2016_capacity_by_road_type.csv",
+    "road_speed_source": "@data/sources/german_road_standards.csv",
+    "road_type_mapping": {
+      "C": {
+        "capacity_context": "urban_mixed_use_arterial_commercial",
+        "speed_context": "commercial_mixed_use"
+      },
+      "I": {
+        "capacity_context": "urban_principal_arterial_industrial",
+        "speed_context": "industrial_inner_urban"
+      },
+      "R": {
+        "capacity_context": "urban_collector_residential",
+        "speed_context": "residential"
+      }
+    },
+    "sioux_falls_dir": "@data/sources/siouxfalls",
+    "station_placement": {
+      "node_score_weight": 0.55,
+      "note": "F-17: accessibility vs coverage blend; weights must sum to 1.0. Source: A-57 assumption-register-draft.",
+      "spread_score_weight": 0.45
+    },
+    "station_siting": {
+      "max_chargers_per_station": 14,
+      "min_chargers_per_station": 4,
+      "target_avg_chargers_per_station": 8.694323144104803
+    },
+    "verification": {
+      "district_center_nodes": {
+        "1": 10,
+        "2": 38,
+        "3": 50,
+        "4": 76,
+        "5": 89,
+        "6": 115
+      },
+      "expected_edge_count": 436,
+      "expected_node_count": 123,
+      "expected_station_count": 228,
+      "representative_route": {
+        "destination": 76,
+        "origin": 10
+      }
+    }
+  },
+  "network_override": {},
+  "night_activity": {
+    "_doc": "Per-occupation late-night trip probabilities (23:00 to 05:00).",
+    "enabled": true,
+    "night_hours": [
+      23.0,
+      29.0
+    ],
+    "per_occupation_probability": {
+      "default": 0.0,
+      "full-time": 0.005,
+      "homemaker": 0.02,
+      "non-worker": 0.02,
+      "non_worker": 0.02,
+      "part-time": 0.01,
+      "retired": 0.015,
+      "unemployed": 0.02
+    }
+  },
+  "observability": {
+    "agent_timestep_state_compression": "gzip",
+    "audit_outputs": "full",
+    "emit_agent_timestep_states": false,
+    "stream_routes": false
+  },
+  "outage": {
+    "enabled": true,
+    "injection_day": 3,
+    "outage_districts": [
+      4
+    ],
+    "outage_duration_h": 24.0,
+    "outage_start_hour": 12.0
+  },
+  "outage_behaviour": {
+    "_delay_doc": "NEW. Models DSO-communication lag \u2014 agents learn about the outage 1 h after it starts.",
+    "_discretionary_doc": "0.0 (don't cancel leisure trips during outage).",
+    "_doc": "Defaults active when outage.enabled=true. Elevated-window mechanism switches several knobs phase-conditionally \u2014 see 'elevated_window_*' keys.",
+    "_elev_doc": "Sec 11 unified elevated-window mechanism. Window = [outage_start + 3h, outage_start + outage_duration + multiplier*outage_duration]. For a 24h outage with 1.5x multiplier: window ends 36h after outage end (60h total from onset).",
+    "_lead_doc": "0.0 (model unannounced outages \u2014 no pre-warning).",
+    "_rebound_doc": "Was rebound_trigger_damping_pp=8 (REDUCED trigger). Sign-flipped to INCREASE trigger by 15 pp during elevated window.",
+    "_rebound_window_doc": "Default for a 24h outage with multiplier 1.5; the elevated-window helper computes the exact bound from outage_duration.",
+    "_substitution_doc": "0.60 (most cancelled work trips redirect to a non-outage destination, not stay home). Requires the substitute-redirect path to be implemented in trip_chain.py (currently a no-op).",
+    "awareness_delay_after_outage_start_h": 1.0,
+    "awareness_lead_h": 0.0,
+    "disable_l3b_wait": true,
+    "discretionary_cancellation_probability": 0.0,
+    "elevated_window_delay_h": 3.0,
+    "elevated_window_multiplier_24_48h": 1.7,
+    "elevated_window_multiplier_above_48h": 2.0,
+    "elevated_window_multiplier_below_24h": 1.5,
+    "emergency_night_charging": {
+      "enabled": true,
+      "hours": [
+        23.0,
+        29.0
+      ],
+      "probability_no_home_charging": 0.7,
+      "probability_with_home_charging": 0.25,
+      "trigger_soc_percent": 50.0
+    },
+    "hoarding_fis_amplifier": 1.5,
+    "panic_home_trigger_drop_pp": 15.0,
+    "rebound_trigger_increase_pp": 15.0,
+    "rebound_window_h": 36.0,
+    "substitution_redirect_probability": 0.6,
+    "work_trip_cancellation_probability": 0.4
+  },
+  "evcar_v19": {
+    "enabled": true,
+    "recovery": {
+      "normal_lines_path": "@inputs/normal_reference_envelopes.json"
+    },
+    "v19c": {
+      "district_uf_limit": {
+        "enabled": true,
+        "factor": 1.2
+      },
+      "energy_guard_floors": {
+        "enabled": true
+      },
+      "gradual_release": {
+        "enabled": true,
+        "factors": [
+          0.6,
+          0.4,
+          0.2
+        ],
+        "step_h": 6.0
+      },
+      "hold_ra_sent": {
+        "enabled": false
+      },
+      "long_redirect_buffer": {
+        "enabled": false
+      },
+      "reliability_on_arrival": {
+        "enabled": true
+      }
+    },
+    "v19d": {
+      "auction_da_no_market_cap": {
+        "enabled": true
+      },
+      "method_openings": {
+        "enabled": true,
+        "rh_soc_class": "medium",
+        "u1_exempt": true
+      }
+    },
+    "v19e": {
+      "layer1_tail": {
+        "enabled": true,
+        "hours": 12.0
+      },
+      "openings_fixed": {
+        "enabled": true
+      }
+    }
+  },
+  "evcar_v21o": {
+    "m14": {
+      "enabled": true,
+      "mode": "window",
+      "trigger_soc": 20.0
+    }
+  },
+  "evcar_v21r": {
+    "m18": {
+      "enabled": true
+    }
+  },
+  "population_cache": "@data/evcar_surrogate3500/population/population_3500_seed42_surrogate_exp5.csv",
+  "population_sample_size": 3500,
+  "power": {
+    "allow_slack_reassignment": false,
+    "base_load_profile_source": "@data/sources/rbts_hourly_base_load_profile.csv",
+    "base_power_factor": 0.9,
+    "bus_voltage_kv": 230.0,
+    "buses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "dispatch_basis": "connected_load",
+    "district_disconnection_mode": "disconnect_load",
+    "electrical_formulation_mode": "corrected",
+    "evse_power_factor": 0.99,
+    "frequency_hz": 50.0,
+    "generators": [
+      {
+        "bus": 1,
+        "is_slack": false,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G1",
+        "p_mw": 40.0
+      },
+      {
+        "bus": 1,
+        "is_slack": true,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G2",
+        "p_mw": 40.0
+      },
+      {
+        "bus": 1,
+        "is_slack": false,
+        "max_q_mvar": 7.0,
+        "min_q_mvar": 0.0,
+        "name": "G3",
+        "p_mw": 10.0
+      },
+      {
+        "bus": 1,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G4",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 5.0,
+        "min_q_mvar": 0.0,
+        "name": "G5",
+        "p_mw": 5.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 5.0,
+        "min_q_mvar": 0.0,
+        "name": "G6",
+        "p_mw": 5.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G7",
+        "p_mw": 40.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G8",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G9",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G10",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G11",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G12",
+        "p_mw": 40.0
+      }
+    ],
+    "lines": [
+      {
+        "b_pu": 0.0212,
+        "from": 1,
+        "imax_pu": 0.85,
+        "len_km": 75.0,
+        "name": "L1",
+        "r_pu": 0.0342,
+        "to": 3,
+        "x_pu": 0.18
+      },
+      {
+        "b_pu": 0.0212,
+        "from": 1,
+        "imax_pu": 0.85,
+        "len_km": 75.0,
+        "name": "L6",
+        "r_pu": 0.0342,
+        "to": 3,
+        "x_pu": 0.18
+      },
+      {
+        "b_pu": 0.0704,
+        "from": 2,
+        "imax_pu": 0.71,
+        "len_km": 250.0,
+        "name": "L2",
+        "r_pu": 0.114,
+        "to": 4,
+        "x_pu": 0.6
+      },
+      {
+        "b_pu": 0.0704,
+        "from": 2,
+        "imax_pu": 0.71,
+        "len_km": 250.0,
+        "name": "L7",
+        "r_pu": 0.114,
+        "to": 4,
+        "x_pu": 0.6
+      },
+      {
+        "b_pu": 0.0564,
+        "from": 2,
+        "imax_pu": 0.71,
+        "len_km": 200.0,
+        "name": "L3",
+        "r_pu": 0.0912,
+        "to": 1,
+        "x_pu": 0.48
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 4,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L4",
+        "r_pu": 0.0228,
+        "to": 3,
+        "x_pu": 0.12
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 3,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L5",
+        "r_pu": 0.0228,
+        "to": 5,
+        "x_pu": 0.12
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 4,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L8",
+        "r_pu": 0.0228,
+        "to": 5,
+        "x_pu": 0.12
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 5,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L9",
+        "r_pu": 0.0228,
+        "to": 6,
+        "x_pu": 0.12
+      }
+    ],
+    "power_factor": 0.9,
+    "slack_vm_pu": 1.05,
+    "system_mva": 100.0,
+    "undervoltage_threshold_pu": 0.9
+  },
+  "protection_aware": {
+    "allow_generator_islands": true,
+    "enabled": true,
+    "export_trace": true,
+    "island_min_generation_load_ratio": 1.0,
+    "method_note": "Protection-aware serviceability sensitivity: relay trips are branch outages; serviceability is compared with/without relay-tripped lines while scheduled outage topology is fixed, then checked by island-aware post-contingency AC power flow.",
+    "post_contingency_power_flow": true,
+    "require_ac_power_flow": true,
+    "voltage_service_threshold_pu": 0.9
+  },
+  "queue_wait_policy_id": "soc_specific_stochastic_post_release",
+  "randomness": {
+    "keyed_driver_draws": true
+  },
+  "recovery_thresholds": {
+    "nvd_delta_max": 0.03,
+    "r_conn_evt_min": 0.95,
+    "tlr_max": 1.0,
+    "uf_max": 1.0,
+    "wt_max_h": 0.25
+  },
+  "results_dir": "@work/results",
+  "run_mode": "surrogate",
+  "same_day_protection_replay": {
+    "max_provisional_passes": 8
+  },
+  "scale_power_loads": true,
+  "scale_sample_to_population": true,
+  "scenario_id": "D4-24h-both",
+  "seed": 42,
+  "simulation": {
+    "_warmup_doc": "First 2 sim days are warmup; downstream reports filter to 'headline' rows where day > warmup_days. Plot day 1 = sim day 3.",
+    "execution_mode": "chronological",
+    "grid_coupling": "interval_average",
+    "num_days": 9,
+    "processes": 1,
+    "time_step_minutes": 30,
+    "warmup_days": 2
+  },
+  "station_selection": {
+    "_doc": "Phase-conditional cross-district rule: stay local outside the elevated window unless leaving soon or L0 active. Inside the window: search expands to all non-outage districts.",
+    "_retries_doc": "Inside elevated window OR L0 active OR predicted-stranding: cap raised from 2 to 4.",
+    "choice_rule": "nearest_with_free_charger",
+    "elevated_window_max_retries": 4,
+    "restrict_search_to_known_districts": true,
+    "saturation_aware": true,
+    "secondary_search_max_retries": 2,
+    "secondary_search_on_busy": true
+  },
+  "surrogate_design": {
+    "population_expansion_weight": 10.0,
+    "public_nodes": 83,
+    "public_positions": 268,
+    "public_station_rows": 132,
+    "queue_metrics_are_native": true,
+    "represented_population": 35000,
+    "simulated_population": 3500,
+    "source_family": "SURR3500_EXP19_CAP268_DUALMATCH2",
+    "status": "evcar_h003_implementation_gate_not_full_fleet_production"
+  },
+  "surrogate_scale_factor": 10.0,
+  "surrogate_target_population_size": 35000,
+  "towing_service": {
+    "enabled": false
+  },
+  "trip_chain": {
+    "_dev38_doc": "dev38 2026-09-11: weekend work per worker (MiD 2023 P34.3: 14 %/9 % of Sat/Sun against 73 % of weekdays -> 0.19/0.12 per worker; literal 0.14/0.09 variant); full-time work stay mean 9.0 h",
+    "full_time_work_stay_mean_h": 9.0,
+    "weekend_work_probability": {
+      "saturday": 0.19,
+      "sunday": 0.12
+    }
+  }
+}

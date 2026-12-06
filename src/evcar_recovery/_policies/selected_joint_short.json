@@ -1,0 +1,117 @@
+{
+  "acceptance_status": "calibration_knee_unvalidated",
+  "decoded": {
+    "alpha_near_normal": [
+      1.0,
+      0.8,
+      0.8,
+      0.7
+    ],
+    "alpha_stressed": [
+      0.8,
+      0.5,
+      0.1,
+      0.1
+    ],
+    "openings_by_stress_level": {
+      "heavy": 0.1,
+      "moderate": 0.1,
+      "near_normal": 0.1
+    },
+    "stress_boundaries": [
+      0.08,
+      0.57
+    ],
+    "stress_measure": "relative"
+  },
+  "knee": {
+    "alpha_normal": [
+      1.0,
+      0.8,
+      0.8,
+      0.7
+    ],
+    "alpha_outage": [
+      0.8,
+      0.5,
+      0.1,
+      0.1
+    ],
+    "alpha_stressed": [
+      0.8,
+      0.5,
+      0.1,
+      0.1
+    ],
+    "district_weights_by_soc_class": {
+      "critical": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "high": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "low": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "medium": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "evcar_nsga": {
+      "hook_version": "evcar_nsga_hook_v1",
+      "openings_by_stress_level": {
+        "heavy": 0.1,
+        "moderate": 0.1,
+        "near_normal": 0.1
+      },
+      "stress_boundaries": [
+        0.08,
+        0.57
+      ],
+      "stress_measure": "relative"
+    }
+  },
+  "evcar_v21o": {
+    "m14": {
+      "enabled": true,
+      "mode": "window",
+      "trigger_soc": 20.0
+    }
+  },
+  "phenotype_sha256": "fa8bff6ca156d007731136f993cafbe625415a30f8061eeefbc4ef95af921998",
+  "policy_id": "c06_unified_v22b",
+  "schema": "evcar_nsga_policy_v1",
+  "source_policy_id": "EVCAR_NSGA_KNEE_fa8bff6ca156",
+  "evcar_v21r": {
+    "m18": {
+      "enabled": true,
+      "min_duration_h": 0.0
+    }
+  },
+  "_final_system_doc": "folder 188 unified driver information rule: c06 + M14 (evcar_v21o) + M18 (evcar_v21r, min_duration_h 0 = every outage) + M21d (evcar_v21w.m21b, engine v22b defaults decay day only, no repeat 2 h, min_duration_h 0 = every outage); config only, engine v22b unchanged; RA owned information, EVCAR runs only",
+  "evcar_v21w": {
+    "m21b": {
+      "min_duration_h": 0.0
+    }
+  }
+}

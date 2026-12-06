@@ -1,0 +1,51 @@
+% TABLE 1 (the EVCAR study), final recovery system (see BUILD_PARAMS.json of this build); 3,500 EVs, root 42. Built by
+% code/final_table1_185.py from data/EVCAR_TABLE2_CELLS_C06I_185.csv. Needs booktabs, float, setspace.
+\begin{table}[H]
+\centering
+\setstretch{1}
+\caption{\textbf{Impact of the recovery system and its two agents on utilisation, driver service and recovery across outage durations.} Rows show outages lasting 24, 48 and 120 hours. Columns give the results without a recovery system and the changes from these results with the Redistribution Agent only, with the District Charging Agent only and with both agents together. Positive changes mean deterioration, except for connection reliability, where negative changes mean a lower share of successful charging attempts. Values give means across the outage locations, bold marks the largest improvement in each row, and a dash indicates near zero impact.}
+\label{tab:p3_recovery_system}
+\vspace{1pt}
+\begingroup
+\setstretch{1}
+\fontsize{7.4pt}{8.5pt}\selectfont
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{0.92}
+
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ccccc@{}}
+\toprule
+\multicolumn{5}{c}{\textbf{Utilisation factor increase (\%)}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{No recovery}\\\textbf{system}} & \shortstack[c]{\textbf{Redistribution}\\\textbf{Agent only}} & \shortstack[c]{\textbf{District Charging}\\\textbf{Agent only}} & \shortstack[c]{\textbf{Both}\\\textbf{agents}}\\
+\midrule
+24 & +1,436 & $-$317 & $-$851 & \textbf{$-$1,104}\\
+48 & +1,436 & $-$297 & $-$770 & \textbf{$-$1,129}\\
+120 & +1,469 & $-$334 & \textbf{$-$876} & $-$835\\
+\midrule
+\multicolumn{5}{c}{$\Delta$ \textbf{Connection reliability drop}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{No recovery}\\\textbf{system}} & \shortstack[c]{\textbf{Redistribution}\\\textbf{Agent only}} & \shortstack[c]{\textbf{District Charging}\\\textbf{Agent only}} & \shortstack[c]{\textbf{Both}\\\textbf{agents}}\\
+\midrule
+24 & $-$0.62 & +0.05 & +0.08 & \textbf{+0.21}\\
+48 & $-$0.64 & +0.08 & +0.10 & \textbf{+0.17}\\
+120 & $-$0.67 & +0.07 & +0.07 & \textbf{+0.15}\\
+\midrule
+\multicolumn{5}{c}{\textbf{Waiting time (min)}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{No recovery}\\\textbf{system}} & \shortstack[c]{\textbf{Redistribution}\\\textbf{Agent only}} & \shortstack[c]{\textbf{District Charging}\\\textbf{Agent only}} & \shortstack[c]{\textbf{Both}\\\textbf{agents}}\\
+\midrule
+24 & +82 & $-$38 & $-$33 & \textbf{$-$59}\\
+48 & +75 & $-$32 & $-$17 & \textbf{$-$48}\\
+120 & +72 & \textbf{$-$34} & +6 & $-$18\\
+\midrule
+\multicolumn{5}{c}{\textbf{Recovery time (h)}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{No recovery}\\\textbf{system}} & \shortstack[c]{\textbf{Redistribution}\\\textbf{Agent only}} & \shortstack[c]{\textbf{District Charging}\\\textbf{Agent only}} & \shortstack[c]{\textbf{Both}\\\textbf{agents}}\\
+\midrule
+24 & 25.1 & \textbf{$-$23.0} & $-$19.7 & \textbf{$-$23.0}\\
+48 & 120.9 & \textbf{$-$118.8} & $-$74.5 & $-$114.8\\
+120 & 238.8 & $-$21.7 & -- & \textbf{$-$58.5}\\
+\bottomrule
+\end{tabular*}
+\endgroup
+\end{table}

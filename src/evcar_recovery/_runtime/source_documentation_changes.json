@@ -1,0 +1,29 @@
+{
+  "scope": "Comments and Python docstrings only; every other part of the code is unchanged. original_sha256 is the hash of the file as it produced the saved results; revised_sha256 is the hash of the file in this release.",
+  "changed_files": [
+    {
+      "path": "base/src/evcn/simulation/agent_day.py",
+      "original_sha256": "a5062d27f948a9b11ec90d81ba9069a0234ab7139588250bacf62c6d5fa3c1e0",
+      "revised_sha256": "437d317776a160564e37680b0655f9b9e7124f3029600ecd25cd2aed91adc23d",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "base/src/evcn/simulation/master.py",
+      "original_sha256": "c1e9a7ab5df22b71fdb5ffb2220afb9f35ee49159bb17d0a3f25466da5cdbaa4",
+      "revised_sha256": "c19460924f155becd7933dad40734c1945c883dc2affb3296f5e7494cb73092b",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "overlays/coordinated_operation/src/evcn/simulation/agent_day.py",
+      "original_sha256": "d3b34ccf179e3e6aae84855078b148754595af49a87deb2832b5980dccb3ebb4",
+      "revised_sha256": "c9aa07306091da3cfd0328fd2f4aa027be3fe14546e83e6858d467ef639323e3",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "base/src/evcn/case_studies/exact_road.py",
+      "original_sha256": "82158f19c42e95e5c3aa5442d8d7bf01b4a4ae3378e37d7da40659a123bf1598",
+      "revised_sha256": "748c09cf30ea43e89f7eaab4a33953a13bcadfae0db39dfaa1fab109838e76eb",
+      "executable_ast_equal": true
+    }
+  ]
+}

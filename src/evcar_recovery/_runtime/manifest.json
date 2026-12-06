@@ -1,0 +1,2062 @@
+{
+  "base": "base",
+  "layers": {
+    "coordinated_operation": {
+      "deleted_paths": []
+    },
+    "saved_policy_support": {
+      "deleted_paths": []
+    },
+    "short_outage_operation": {
+      "deleted_paths": []
+    }
+  },
+  "schema": "evcar-exact-runtime-reconstruction-v1",
+  "setups": {
+    "charging": {
+      "files": {
+        "LICENSE.source": {
+          "bytes": 1076,
+          "sha256": "9aac1975dfda47bf2d8a28a2028fb57dbde087c22fe6e523aa66e6ff0b0cd283"
+        },
+        "config/base.yaml": {
+          "bytes": 9688,
+          "sha256": "d980e65ebbd2c1273e91c7692ac6aeea4ce7dcbe6e55b50b6e4d990304a2b423"
+        },
+        "config/charging.yaml": {
+          "bytes": 3321,
+          "sha256": "649c95e975f554ab9dc6240402f613424f33b99ee2d62ff794d92e8d8171ca15"
+        },
+        "config/fis_candidate_c_table.json": {
+          "bytes": 234325,
+          "sha256": "8d78387bebe9a947bdda8f7c5ff1f945df3947e11e90e6970dd51b4785d19f50"
+        },
+        "config/fis_rules.yaml": {
+          "bytes": 3568,
+          "sha256": "398ecfe61e1d33cb369f27e78455d506fa47826eb06efbab5fe8d59f236742c2"
+        },
+        "config/population.yaml": {
+          "bytes": 2639,
+          "sha256": "57ad828648ca38f839fc37722a995babde0fc97502bf09b7c487091456b09068"
+        },
+        "config/queuing.yaml": {
+          "bytes": 522,
+          "sha256": "71a4f1ff6d1ac079579f4f71e1b068e725746cdc4081ee7f29fb1aea12de6fa5"
+        },
+        "config/trip_chain.yaml": {
+          "bytes": 1850,
+          "sha256": "be61445eb9cfe2d42be589fdd34763776abeeef5a327985aeaf279e9a18abeaf"
+        },
+        "src/evcn/__init__.py": {
+          "bytes": 510,
+          "sha256": "166ccf78d36f5a1e2c5292272f60ebcc12008e54afe9edcf0d6099f774282f5f"
+        },
+        "src/evcn/agents/__init__.py": {
+          "bytes": 245,
+          "sha256": "460b8d259146a023909bf647a9675627ae2e00b09c8441db288b3e44be39740d"
+        },
+        "src/evcn/agents/ev_agent.py": {
+          "bytes": 8398,
+          "sha256": "0f4fe6b4b6453fff63d27dd45ef040469040cc8ed3cfaf3bd9ead1bcde28aca5"
+        },
+        "src/evcn/agents/population.py": {
+          "bytes": 15885,
+          "sha256": "4e1a76f68a3939fb6292384fd654c22023d6a06424be98f26caa200c0d84fb8f"
+        },
+        "src/evcn/agents/population_schema.py": {
+          "bytes": 17174,
+          "sha256": "b173d2f77b857e0e316803002c458751dc4b495e604bc856424f803c5a2bd0cb"
+        },
+        "src/evcn/agents/trip_chain.py": {
+          "bytes": 22936,
+          "sha256": "9caa3ddd8cf18ca6a6e44f537f9b7f1cd8e17153ac8f93c887e2d3d67983e6f1"
+        },
+        "src/evcn/analysis/__init__.py": {
+          "bytes": 27,
+          "sha256": "ea07a8dbbeb3a75db5d0dfbc3a1a36340d8e6987b76521c217f871597559c712"
+        },
+        "src/evcn/analysis/aggregator.py": {
+          "bytes": 275,
+          "sha256": "245401aa7598bdb604c9b613b78c8b5178090dae8f63f640fcd494a3483dfb63"
+        },
+        "src/evcn/case_studies/__init__.py": {
+          "bytes": 66,
+          "sha256": "46ea76d7275f7f4fc0973e3a6f522498190872c11304b128c53ffe7585137f02"
+        },
+        "src/evcn/case_studies/exact_road.py": {
+          "bytes": 29970,
+          "sha256": "748c09cf30ea43e89f7eaab4a33953a13bcadfae0db39dfaa1fab109838e76eb"
+        },
+        "src/evcn/case_studies/power_case.py": {
+          "bytes": 18692,
+          "sha256": "61a64df4b79e9ed79286f1a4bc9a3cabc5f444cc843773942161d67289c327b5"
+        },
+        "src/evcn/case_studies/road_context.py": {
+          "bytes": 5792,
+          "sha256": "531cc93dcd5e4fd74e7cfceb5178ec3fc07633d3485b3d4bcbc63c1e54573620"
+        },
+        "src/evcn/charging/__init__.py": {
+          "bytes": 512,
+          "sha256": "b6f020bb02a1a0191c1b0135c4d0dfa3a142d44125d6e93942ac574a467465f4"
+        },
+        "src/evcn/charging/dc_curves.py": {
+          "bytes": 12842,
+          "sha256": "74a3b6136ac29c1ec7f9c1bff03381a79096b3513fdd74e2999a3c9f05b67106"
+        },
+        "src/evcn/charging/eligibility.py": {
+          "bytes": 2622,
+          "sha256": "4f1bb5472dc3ae2566e01f184d3544c1e6e1bb6ea750febb98a32bfb4fb6fa4a"
+        },
+        "src/evcn/charging/fis_27rule.py": {
+          "bytes": 12436,
+          "sha256": "1d8c98d195b1414487f2ea39756cd76d993ce511e724565a930565635c301328"
+        },
+        "src/evcn/charging/fis_6rule.py": {
+          "bytes": 2632,
+          "sha256": "3186fe5ea797af53a54b1d2db5d987602840cedf11fe47e064ea84397557d050"
+        },
+        "src/evcn/charging/hierarchical.py": {
+          "bytes": 34700,
+          "sha256": "39871379babf9be7e749320145f7f4ae24fa1ec7ccdd5a79aa64679e5b874b2c"
+        },
+        "src/evcn/charging/station_selection.py": {
+          "bytes": 40451,
+          "sha256": "431775e13e44106cccfd1268a28e210e806ed0d819515cc753650f2323d48634"
+        },
+        "src/evcn/cli.py": {
+          "bytes": 6288,
+          "sha256": "651d75fee5e915904ce26ffcfb51d7a5df3fb945d38fc9cf97816ed44bc370e6"
+        },
+        "src/evcn/config.py": {
+          "bytes": 1858,
+          "sha256": "4d20d7e0fbfda53d56bea565762e8674ae6ac902c7aef70c67b52e944d73b49f"
+        },
+        "src/evcn/config_effective.py": {
+          "bytes": 8824,
+          "sha256": "888a4dff4e497a7e8b9453e0706be984b48fc7742df094b88c5c3b2ff09c1c48"
+        },
+        "src/evcn/network/__init__.py": {
+          "bytes": 521,
+          "sha256": "b8d14adf139224e4c06d3a7bb88d6104dd5ae13339956fcdf89927d4ed8786d5"
+        },
+        "src/evcn/network/berlin_builder.py": {
+          "bytes": 8391,
+          "sha256": "0c90a3f284fe554b7c3204bf94ca0bfebe2486eca864e615a243b21d7a25eee6"
+        },
+        "src/evcn/network/bpr.py": {
+          "bytes": 679,
+          "sha256": "33ce5ecb0b82e3d147d5a4b37f52eef77c59717333e4b1bed6c2cf3bcc912bb1"
+        },
+        "src/evcn/network/build_network.py": {
+          "bytes": 65880,
+          "sha256": "5644469c3ae88ab5796af8c6a4148d5fad77fd28981c0e0b28c7a8d4342b8e2f"
+        },
+        "src/evcn/network/network_source.py": {
+          "bytes": 15847,
+          "sha256": "40f1d3892196fd0a86a013fa11a07b62810d8cfb20f516be67b5646be9e8e004"
+        },
+        "src/evcn/network/operations.py": {
+          "bytes": 10083,
+          "sha256": "e65d260f2c27846c0597546e1d1ad632ccaaf8103d3886c052ccf9e1ff7e61cd"
+        },
+        "src/evcn/network/power_flow.py": {
+          "bytes": 6622,
+          "sha256": "6c8f0a93502502bf1bf9f8754891b74811fec3c9d0123c0b012faade5e277176"
+        },
+        "src/evcn/network/protection_aware.py": {
+          "bytes": 13133,
+          "sha256": "653e914d58e8814076912fd415c6d95a9df617fb8e5ccabf6a8386a6ec767dfc"
+        },
+        "src/evcn/network/relay_state.py": {
+          "bytes": 12257,
+          "sha256": "0817f77e7efb7a91708195f43e2f6fda5c3d39204f2f88de20997bf988b222f6"
+        },
+        "src/evcn/observability/__init__.py": {
+          "bytes": 1058,
+          "sha256": "a9fcbee8a443dc6c6b85e5336b0f0cc5fef0ae29fe775f365fdfce0a3ab398e1"
+        },
+        "src/evcn/observability/jsonl_observer.py": {
+          "bytes": 1356,
+          "sha256": "9b3237ec839b193786bbae609c40776f5f2ca59d9475f23c88f1fbd2cef62967"
+        },
+        "src/evcn/observability/registry.py": {
+          "bytes": 1181,
+          "sha256": "dcf2551e160cb43d38edec2c6483e57f2eaa5c16f73187d6713297f17fef3bbd"
+        },
+        "src/evcn/observability/schema.py": {
+          "bytes": 15323,
+          "sha256": "b1f328284c774b1c06b44979c663945af154b758510ed6b1277205861abf494e"
+        },
+        "src/evcn/observability/state_export.py": {
+          "bytes": 4692,
+          "sha256": "2b1f0d2605c5929cd89279b5481559bd35168a3e54cd613d5a002e5f2558c4a6"
+        },
+        "src/evcn/qos/__init__.py": {
+          "bytes": 22,
+          "sha256": "b5e5797cc053319ed359e6b840ecfec6c23f0c9216075daf5fb6b55c1de5eca4"
+        },
+        "src/evcn/qos/basic_metrics.py": {
+          "bytes": 6323,
+          "sha256": "5b9ab41b6d789eb3444c7b631b736b004c709ff913a81d7a194723fd7986912a"
+        },
+        "src/evcn/qos/causal_metrics.py": {
+          "bytes": 12541,
+          "sha256": "7fc1cefe8f1e1d2c9c61f7bdcb1a1f52745a11abd2a85a7891746c4f4a85c3be"
+        },
+        "src/evcn/qos/charging_episodes.py": {
+          "bytes": 6824,
+          "sha256": "89c9961582fb893b772a94eea88968316545c3df0ce0fc643cce99ef5b18efb4"
+        },
+        "src/evcn/qos/energy_balance.py": {
+          "bytes": 2386,
+          "sha256": "0ac979bf07a3a0c88884d21e66c9625315f8300479b83394ef55e5919b634d6c"
+        },
+        "src/evcn/qos/enhanced_metrics.py": {
+          "bytes": 5940,
+          "sha256": "380fd4ed7e9113cb2ad64c12449585356bbab19c4a316ccd23b23d2dc61b2deb"
+        },
+        "src/evcn/qos/episode_export.py": {
+          "bytes": 2931,
+          "sha256": "ccd2e5864108161a26a500ba93f2806d1c6dac11cb21cd50f8e2dccf657fc3cb"
+        },
+        "src/evcn/qos/tipping_point.py": {
+          "bytes": 3204,
+          "sha256": "b42d9201e0bc92c5799772641afda7a940ad4e0999b97df8269fb121bf572c83"
+        },
+        "src/evcn/queuing/__init__.py": {
+          "bytes": 181,
+          "sha256": "584b0468fbe5c30cd6816a692874e0c8e73d6b04d9be8e1041471122f356c368"
+        },
+        "src/evcn/queuing/erlang.py": {
+          "bytes": 2358,
+          "sha256": "b0321e66dfaff00456b37fb2d8590f38b61ae5b144cff5988d3d632f59ebba81"
+        },
+        "src/evcn/queuing/station_queue.py": {
+          "bytes": 2546,
+          "sha256": "1f857c29438eab138c97eb0498b1be21b33cb5d8e9ad6dbab86a73270209feb4"
+        },
+        "src/evcn/recovery/__init__.py": {
+          "bytes": 1290,
+          "sha256": "c8a6c4360d8b123d0a8369c42564700476135cfdffdafa4a937a5a5019a60324"
+        },
+        "src/evcn/recovery/controllers.py": {
+          "bytes": 22204,
+          "sha256": "4270454e28b2d7a3306f8a687a25032ac33fcd1844df0ef4472a9b2e29b755ff"
+        },
+        "src/evcn/recovery/interface.py": {
+          "bytes": 13310,
+          "sha256": "d143dfb156e07c32a22c371006fd81a250b9fb1fc805c2773501e652d87da46c"
+        },
+        "src/evcn/recovery/operational_state.py": {
+          "bytes": 40154,
+          "sha256": "d9f5f44c6c32c02dbdaa260581e0c2c5c98d0c05a2b042ea1247edce9ce53c5b"
+        },
+        "src/evcn/recovery/evcar_v19.py": {
+          "bytes": 51273,
+          "sha256": "52067a5138becbbc355117284f2db08b88f821198faa618ec8f6b1cfe9e6b749"
+        },
+        "src/evcn/recovery/evcar_v19d_openings.py": {
+          "bytes": 10114,
+          "sha256": "a57b23fc3be00568e6c41ae42c711cf5c72b2a3b379adf718b672556ff87ee1d"
+        },
+        "src/evcn/recovery/request_accounting.py": {
+          "bytes": 8883,
+          "sha256": "ed7b0416d40c99aa62ef0030f9bff371592c5c6e638523ef84cb4d9ea37e649b"
+        },
+        "src/evcn/recovery/scoring.py": {
+          "bytes": 18627,
+          "sha256": "c81e1740c13ab3880620735ba25f8279a9aa423027b57ccb8d149ecfb3a5fa73"
+        },
+        "src/evcn/recovery/v2/__init__.py": {
+          "bytes": 3478,
+          "sha256": "f1538043ff16ff3a8e74d17a62283c427d895a37a5156b6ef8f3544bef6d5575"
+        },
+        "src/evcn/recovery/v2/adaptive_fuzzy.py": {
+          "bytes": 13484,
+          "sha256": "d41b17563882accf74919c7a170e58cf58f5591fa4563488f07ac7bfe244830e"
+        },
+        "src/evcn/recovery/v2/agents.py": {
+          "bytes": 7828,
+          "sha256": "8713569daebe1c6f4050993fcae041b589ff86713b1db2d2d2fdc3a9110b8fa1"
+        },
+        "src/evcn/recovery/v2/auction_market.py": {
+          "bytes": 4535,
+          "sha256": "aefb1ca4812760d49aba7bea7fd63b5ab4900aaefa67c52f8f7632361b9f805b"
+        },
+        "src/evcn/recovery/v2/bridge.py": {
+          "bytes": 42610,
+          "sha256": "97fb38b162fd97a0b256741dfd8ada9822fb4faf01e5d61e1733d2d8e21b2382"
+        },
+        "src/evcn/recovery/v2/canonical_lyapunov.py": {
+          "bytes": 15549,
+          "sha256": "457d72e9d2a4c47bd2fee8388d3eb900acc5f5c2973a575ae78c3e3f906c81a8"
+        },
+        "src/evcn/recovery/v2/distributed_mpc.py": {
+          "bytes": 5796,
+          "sha256": "039975e489a8ef12cdfe9f45c0b368fab138275c318d0214033b32d142d9f169"
+        },
+        "src/evcn/recovery/v2/expert_system.py": {
+          "bytes": 11540,
+          "sha256": "d8fa059378cb0d62c021e963bd4024375a259390953f6a0f38f5d925d4a25f97"
+        },
+        "src/evcn/recovery/v2/full/__init__.py": {
+          "bytes": 606,
+          "sha256": "ebd0e717da6baee1f9102ce1b9b7ee39cc8aa3889314502e8597d2ee4a8b4b6d"
+        },
+        "src/evcn/recovery/v2/full/artifacts/ls2_same_seed_normal_percentiles.csv": {
+          "bytes": 2965,
+          "sha256": "5417f7657e7458e992c813ac66f36d996c0fcb99674463800ea585363001122a"
+        },
+        "src/evcn/recovery/v2/full/artifacts/nsga2_policy_v3.json": {
+          "bytes": 891,
+          "sha256": "2c0b9473d74740640093942ce66e9d32b1bd899c68234d99f483964e649698ff"
+        },
+        "src/evcn/recovery/v2/full/artifacts/per_district_thresholds.json": {
+          "bytes": 671,
+          "sha256": "cc7aa1279c163104723f20e6746220cbbc8f4469e78f33e7bed48bd93660dbf6"
+        },
+        "src/evcn/recovery/v2/full/artifacts/same_seed_operational_boundaries.json": {
+          "bytes": 7226,
+          "sha256": "b1b8b1720e9df61790587201203dbde7317821245d840372fb79a7f62923df75"
+        },
+        "src/evcn/recovery/v2/full/auction_clearing.py": {
+          "bytes": 19828,
+          "sha256": "1c6448dd689a1f714ec26af3a8bd1c6c36335e72d9df055d9ceee0079277c818"
+        },
+        "src/evcn/recovery/v2/full/common.py": {
+          "bytes": 6233,
+          "sha256": "ed6d75f9a10073e87093c58ac56d63ea95f186a40291ab9859ab04dd11e13a90"
+        },
+        "src/evcn/recovery/v2/full/distributed_mpc_admm.py": {
+          "bytes": 31535,
+          "sha256": "32bc9fdd82ce41f0f1fd53e56b745385ebfd13e9196392ecd4f27d5b5f41935e"
+        },
+        "src/evcn/recovery/v2/full/nsga2_offline.py": {
+          "bytes": 17362,
+          "sha256": "5e7ef2e856b08704f8610a8069494be88ed2737724b7c216a758c6253d769fd0"
+        },
+        "src/evcn/recovery/v2/full/rolling_horizon_full.py": {
+          "bytes": 20676,
+          "sha256": "72e38f05d9e9b7cca82adab88a3ba64ca841ee4866efef9dce4d8095f0410a3d"
+        },
+        "src/evcn/recovery/v2/lyapunov.py": {
+          "bytes": 10908,
+          "sha256": "ab2d321abb49bd7781d8128c28de8c6466233209615989f29bd896ce827caf2e"
+        },
+        "src/evcn/recovery/v2/nsga2_static.py": {
+          "bytes": 3889,
+          "sha256": "0e8871973818595189a8476074899f6cbe0c8b59ed9b87d5ffe3facc64dc0aaf"
+        },
+        "src/evcn/recovery/v2/rolling_horizon.py": {
+          "bytes": 5592,
+          "sha256": "e4e77ea4a5030b5c8072cc94d9e0a2570d2e00b68020882f945099cd3a3f58eb"
+        },
+        "src/evcn/simulation/__init__.py": {
+          "bytes": 29,
+          "sha256": "0b9541d065b3a03110f1181f464bb6b67cf7b0f7737715b49fb870249dab04b8"
+        },
+        "src/evcn/simulation/agent_day.py": {
+          "bytes": 600506,
+          "sha256": "437d317776a160564e37680b0655f9b9e7124f3029600ecd25cd2aed91adc23d"
+        },
+        "src/evcn/simulation/causal_driver.py": {
+          "bytes": 62779,
+          "sha256": "3bb35d9e64e9f6d18bee1ff2b5e5cb1afa429e47a87801c877a1b25fbd7ebcb8"
+        },
+        "src/evcn/simulation/causal_events.py": {
+          "bytes": 2046,
+          "sha256": "b7e769c174e6f517eea4160f632422feb9fdb0a28998742ade1f3577b4591718"
+        },
+        "src/evcn/simulation/causal_grid.py": {
+          "bytes": 80360,
+          "sha256": "e080dcb4428c2794f6b998f2493d292d77cccb6d21e1bd4ef68a2b269202bd0e"
+        },
+        "src/evcn/simulation/causal_observation.py": {
+          "bytes": 10359,
+          "sha256": "f126906e9a3de3b7a1ed0e47e84165e2e38b4f3659ce675969d8c67ccac469a1"
+        },
+        "src/evcn/simulation/causal_positions.py": {
+          "bytes": 10642,
+          "sha256": "626f072af55e2a07b235b35ce211bb5842fe2f178cde80a9ac71656fe172e698"
+        },
+        "src/evcn/simulation/causal_runtime.py": {
+          "bytes": 68873,
+          "sha256": "1b7410c4eaa13d44e03308441d1d84063f5eed3c9bc50f8175a45656b354d45e"
+        },
+        "src/evcn/simulation/gridfix10.py": {
+          "bytes": 20237,
+          "sha256": "7e0e7bd4f5c7098209596c6544268b2761aae9ea27acc3aaa69f7564751301f7"
+        },
+        "src/evcn/simulation/gridfix11.py": {
+          "bytes": 48927,
+          "sha256": "4434495a1c264979402159d33ba00c5859c2b9ae2bc8ff565a70724ae3def802"
+        },
+        "src/evcn/simulation/gridfix12.py": {
+          "bytes": 4298,
+          "sha256": "a93a93d7e4c36dd38ee592d47a742ae5ab9407ad8caf51ebbb6fc3af2f0b71ce"
+        },
+        "src/evcn/simulation/gridfix16.py": {
+          "bytes": 10831,
+          "sha256": "0f338b72618caf9880cdd0b5f19cee81069286ae1521e4b52bf02a7aaf1054cb"
+        },
+        "src/evcn/simulation/gridfix17.py": {
+          "bytes": 17407,
+          "sha256": "fdbb4d4c37a7e09c9443af537eeadf51ead3d9ced0854c065f72d48297a90bdc"
+        },
+        "src/evcn/simulation/gridfix18.py": {
+          "bytes": 4826,
+          "sha256": "b297c141647408ad5f6a8883fe76acf2fea2cd0156937d313eb5edf6b9068169"
+        },
+        "src/evcn/simulation/gridfix7.py": {
+          "bytes": 31564,
+          "sha256": "f41d7c33f8647adbeabd2a7998d9f80062288f47b19834e0cf3c09ebebaf3b51"
+        },
+        "src/evcn/simulation/gridfix8.py": {
+          "bytes": 25208,
+          "sha256": "37f7d84a003f6a52af2be9fcce8fe9f29d32c1c14a66a8f1979b383d894ee505"
+        },
+        "src/evcn/simulation/gridfix9.py": {
+          "bytes": 6048,
+          "sha256": "4aa543ce5e36767ed0d051c1878bae39027ab5bdb38e7cfab103fe7b6f0e488d"
+        },
+        "src/evcn/simulation/interval_causal_grid.py": {
+          "bytes": 7550,
+          "sha256": "1c364df900aaa8dde1cf9b32bc70b58414a13bdb7fb321195b4b5dc6b4cc8bbf"
+        },
+        "src/evcn/simulation/legacy_grid.py": {
+          "bytes": 11471,
+          "sha256": "381a99ede2430f46b79e3e850ec85c730d181fd629fd42d1064f66001ecae8d7"
+        },
+        "src/evcn/simulation/lyapunov_chronological.py": {
+          "bytes": 35653,
+          "sha256": "cd6d1ed54fae7c8be423600ee859da1821bda7a8d04d2b14d417a0eccf9ee0e1"
+        },
+        "src/evcn/simulation/master.py": {
+          "bytes": 280041,
+          "sha256": "c19460924f155becd7933dad40734c1945c883dc2affb3296f5e7494cb73092b"
+        },
+        "src/evcn/simulation/movement_routes.py": {
+          "bytes": 5663,
+          "sha256": "78e6a13d3cf56c2e25f650a73398310f6135dae692164165973aed4879367230"
+        },
+        "src/evcn/simulation/optional_control.py": {
+          "bytes": 2143,
+          "sha256": "f45918ae90e71ae8052d5cf3d463675b015ba1a3645ce44be7b3ffa32946896d"
+        },
+        "src/evcn/simulation/outage.py": {
+          "bytes": 4471,
+          "sha256": "15e4506a81df8b042211064eee7dfe0bcf6187d0b57b562d9fde0e1af240c025"
+        },
+        "src/evcn/simulation/outage_response.py": {
+          "bytes": 5131,
+          "sha256": "e5addbf3fcf32b8ff141b6f3d2bdd81eb8e5d8fc449f742bad9565b61e45f9b9"
+        },
+        "src/evcn/simulation/output_spool.py": {
+          "bytes": 17081,
+          "sha256": "2ec10fd1cd34a767af070537ecb614bbba292fce85e81582fa4a433bbc2df50d"
+        },
+        "src/evcn/simulation/evcar_activation.py": {
+          "bytes": 24850,
+          "sha256": "1e1ddf36389ec539847017d70e00cb7769883e023550f0d3f77fe296ff3c3f71"
+        },
+        "src/evcn/simulation/parallel_within.py": {
+          "bytes": 7499,
+          "sha256": "efc51d6c7554f6e640fd1d38141bad0903a93e27e791fd849efe092cc78c7ea6"
+        },
+        "src/evcn/simulation/spill.py": {
+          "bytes": 13006,
+          "sha256": "d6f6cf88b70b5aae8e654d2802ed23ba55754e2d56818c31414c4583331f2730"
+        },
+        "src/evcn/viz/__init__.py": {
+          "bytes": 324,
+          "sha256": "cf69e2b0a6d3fbc10dd1879581a6a551b674c83fa1505d15a6891e5bcbcba1f4"
+        },
+        "src/evcn/viz/bootstrap_assets.py": {
+          "bytes": 4376,
+          "sha256": "a3edae6b506debb12b508aed35a60b922341a97a6b0eb818e0f95f17fe04d55b"
+        },
+        "src/evcn/viz/enhanced/__init__.py": {
+          "bytes": 55,
+          "sha256": "d1ffd6b0bcfb3dcc6c79d626dbc6d0581073b82f7443bb7f965e8a6e4110f02a"
+        },
+        "src/evcn/viz/enhanced/case_maps.py": {
+          "bytes": 6523,
+          "sha256": "e5520b9e8d817f154931a6a93dce2652896ec5f242b6dc5fd4930e69f6da34bf"
+        },
+        "src/evcn/viz/enhanced/charging_positions.py": {
+          "bytes": 3059,
+          "sha256": "7e71673e74cb1ae64d8a615dcf13bedc319e2eb287ef39e2b07d9bd2ffb5d270"
+        },
+        "src/evcn/viz/enhanced/district_metrics.py": {
+          "bytes": 13759,
+          "sha256": "d6494c858634216c4567de668fc7749032b6fda997dae0e6baba1f396d7d2450"
+        },
+        "src/evcn/viz/enhanced/recordings.py": {
+          "bytes": 3413,
+          "sha256": "cf9f42bdd17b8b6d524ec33ae8786d17d6e457817923b3078e3b5498a181c1fb"
+        },
+        "src/evcn/viz/enhanced/server.py": {
+          "bytes": 64440,
+          "sha256": "09dd85f73f351a833b1ab87864fd5e4f5bed1718d1bb3381c62e774eaa366925"
+        },
+        "src/evcn/viz/enhanced/vehicle_positions.py": {
+          "bytes": 14476,
+          "sha256": "05bae786854f6a7e7762181dc8043d8db79da6b32cbc3f4a4253e2aa344fe0a5"
+        },
+        "src/evcn/viz/network_adapters.py": {
+          "bytes": 8170,
+          "sha256": "f26b8e3675ae09951cdf4243c6b2c1d349dde9f5b9b76f75b0e64bdc6c9f59d0"
+        },
+        "src/evcn/viz/population_validator.py": {
+          "bytes": 5206,
+          "sha256": "99a615611f04805a692d1fcb41a5b87602f3162101afb71b2f3f14cbaf50b677"
+        },
+        "src/evcn/viz/runner.py": {
+          "bytes": 16423,
+          "sha256": "a0f525389675c1c128a627dc30e44043403594df95901d532fff58044ce96aff"
+        },
+        "src/evcn/viz/sweep_manager.py": {
+          "bytes": 6272,
+          "sha256": "f2d62fa93863a29ca2dbf2b277d6173dfda5f73c04519ff431e816dc609d5cf1"
+        }
+      },
+      "overlays": [
+        "saved_policy_support"
+      ]
+    },
+    "coordinated": {
+      "files": {
+        "LICENSE.source": {
+          "bytes": 1076,
+          "sha256": "9aac1975dfda47bf2d8a28a2028fb57dbde087c22fe6e523aa66e6ff0b0cd283"
+        },
+        "config/base.yaml": {
+          "bytes": 9688,
+          "sha256": "d980e65ebbd2c1273e91c7692ac6aeea4ce7dcbe6e55b50b6e4d990304a2b423"
+        },
+        "config/charging.yaml": {
+          "bytes": 3321,
+          "sha256": "649c95e975f554ab9dc6240402f613424f33b99ee2d62ff794d92e8d8171ca15"
+        },
+        "config/fis_candidate_c_table.json": {
+          "bytes": 234325,
+          "sha256": "8d78387bebe9a947bdda8f7c5ff1f945df3947e11e90e6970dd51b4785d19f50"
+        },
+        "config/fis_rules.yaml": {
+          "bytes": 3568,
+          "sha256": "398ecfe61e1d33cb369f27e78455d506fa47826eb06efbab5fe8d59f236742c2"
+        },
+        "config/population.yaml": {
+          "bytes": 2639,
+          "sha256": "57ad828648ca38f839fc37722a995babde0fc97502bf09b7c487091456b09068"
+        },
+        "config/queuing.yaml": {
+          "bytes": 522,
+          "sha256": "71a4f1ff6d1ac079579f4f71e1b068e725746cdc4081ee7f29fb1aea12de6fa5"
+        },
+        "config/trip_chain.yaml": {
+          "bytes": 1850,
+          "sha256": "be61445eb9cfe2d42be589fdd34763776abeeef5a327985aeaf279e9a18abeaf"
+        },
+        "src/evcn/__init__.py": {
+          "bytes": 510,
+          "sha256": "166ccf78d36f5a1e2c5292272f60ebcc12008e54afe9edcf0d6099f774282f5f"
+        },
+        "src/evcn/agents/__init__.py": {
+          "bytes": 245,
+          "sha256": "460b8d259146a023909bf647a9675627ae2e00b09c8441db288b3e44be39740d"
+        },
+        "src/evcn/agents/ev_agent.py": {
+          "bytes": 8398,
+          "sha256": "0f4fe6b4b6453fff63d27dd45ef040469040cc8ed3cfaf3bd9ead1bcde28aca5"
+        },
+        "src/evcn/agents/population.py": {
+          "bytes": 15885,
+          "sha256": "4e1a76f68a3939fb6292384fd654c22023d6a06424be98f26caa200c0d84fb8f"
+        },
+        "src/evcn/agents/population_schema.py": {
+          "bytes": 17174,
+          "sha256": "b173d2f77b857e0e316803002c458751dc4b495e604bc856424f803c5a2bd0cb"
+        },
+        "src/evcn/agents/trip_chain.py": {
+          "bytes": 22936,
+          "sha256": "9caa3ddd8cf18ca6a6e44f537f9b7f1cd8e17153ac8f93c887e2d3d67983e6f1"
+        },
+        "src/evcn/analysis/__init__.py": {
+          "bytes": 27,
+          "sha256": "ea07a8dbbeb3a75db5d0dfbc3a1a36340d8e6987b76521c217f871597559c712"
+        },
+        "src/evcn/analysis/aggregator.py": {
+          "bytes": 275,
+          "sha256": "245401aa7598bdb604c9b613b78c8b5178090dae8f63f640fcd494a3483dfb63"
+        },
+        "src/evcn/case_studies/__init__.py": {
+          "bytes": 66,
+          "sha256": "46ea76d7275f7f4fc0973e3a6f522498190872c11304b128c53ffe7585137f02"
+        },
+        "src/evcn/case_studies/exact_road.py": {
+          "bytes": 29970,
+          "sha256": "748c09cf30ea43e89f7eaab4a33953a13bcadfae0db39dfaa1fab109838e76eb"
+        },
+        "src/evcn/case_studies/power_case.py": {
+          "bytes": 18692,
+          "sha256": "61a64df4b79e9ed79286f1a4bc9a3cabc5f444cc843773942161d67289c327b5"
+        },
+        "src/evcn/case_studies/road_context.py": {
+          "bytes": 5792,
+          "sha256": "531cc93dcd5e4fd74e7cfceb5178ec3fc07633d3485b3d4bcbc63c1e54573620"
+        },
+        "src/evcn/charging/__init__.py": {
+          "bytes": 512,
+          "sha256": "b6f020bb02a1a0191c1b0135c4d0dfa3a142d44125d6e93942ac574a467465f4"
+        },
+        "src/evcn/charging/dc_curves.py": {
+          "bytes": 12842,
+          "sha256": "74a3b6136ac29c1ec7f9c1bff03381a79096b3513fdd74e2999a3c9f05b67106"
+        },
+        "src/evcn/charging/eligibility.py": {
+          "bytes": 2622,
+          "sha256": "4f1bb5472dc3ae2566e01f184d3544c1e6e1bb6ea750febb98a32bfb4fb6fa4a"
+        },
+        "src/evcn/charging/fis_27rule.py": {
+          "bytes": 12436,
+          "sha256": "1d8c98d195b1414487f2ea39756cd76d993ce511e724565a930565635c301328"
+        },
+        "src/evcn/charging/fis_6rule.py": {
+          "bytes": 2632,
+          "sha256": "3186fe5ea797af53a54b1d2db5d987602840cedf11fe47e064ea84397557d050"
+        },
+        "src/evcn/charging/hierarchical.py": {
+          "bytes": 34700,
+          "sha256": "39871379babf9be7e749320145f7f4ae24fa1ec7ccdd5a79aa64679e5b874b2c"
+        },
+        "src/evcn/charging/station_selection.py": {
+          "bytes": 40451,
+          "sha256": "431775e13e44106cccfd1268a28e210e806ed0d819515cc753650f2323d48634"
+        },
+        "src/evcn/cli.py": {
+          "bytes": 6288,
+          "sha256": "651d75fee5e915904ce26ffcfb51d7a5df3fb945d38fc9cf97816ed44bc370e6"
+        },
+        "src/evcn/config.py": {
+          "bytes": 1858,
+          "sha256": "4d20d7e0fbfda53d56bea565762e8674ae6ac902c7aef70c67b52e944d73b49f"
+        },
+        "src/evcn/config_effective.py": {
+          "bytes": 8824,
+          "sha256": "888a4dff4e497a7e8b9453e0706be984b48fc7742df094b88c5c3b2ff09c1c48"
+        },
+        "src/evcn/network/__init__.py": {
+          "bytes": 521,
+          "sha256": "b8d14adf139224e4c06d3a7bb88d6104dd5ae13339956fcdf89927d4ed8786d5"
+        },
+        "src/evcn/network/berlin_builder.py": {
+          "bytes": 8391,
+          "sha256": "0c90a3f284fe554b7c3204bf94ca0bfebe2486eca864e615a243b21d7a25eee6"
+        },
+        "src/evcn/network/bpr.py": {
+          "bytes": 679,
+          "sha256": "33ce5ecb0b82e3d147d5a4b37f52eef77c59717333e4b1bed6c2cf3bcc912bb1"
+        },
+        "src/evcn/network/build_network.py": {
+          "bytes": 65880,
+          "sha256": "5644469c3ae88ab5796af8c6a4148d5fad77fd28981c0e0b28c7a8d4342b8e2f"
+        },
+        "src/evcn/network/network_source.py": {
+          "bytes": 15847,
+          "sha256": "40f1d3892196fd0a86a013fa11a07b62810d8cfb20f516be67b5646be9e8e004"
+        },
+        "src/evcn/network/operations.py": {
+          "bytes": 10083,
+          "sha256": "e65d260f2c27846c0597546e1d1ad632ccaaf8103d3886c052ccf9e1ff7e61cd"
+        },
+        "src/evcn/network/power_flow.py": {
+          "bytes": 6622,
+          "sha256": "6c8f0a93502502bf1bf9f8754891b74811fec3c9d0123c0b012faade5e277176"
+        },
+        "src/evcn/network/protection_aware.py": {
+          "bytes": 13133,
+          "sha256": "653e914d58e8814076912fd415c6d95a9df617fb8e5ccabf6a8386a6ec767dfc"
+        },
+        "src/evcn/network/relay_state.py": {
+          "bytes": 12257,
+          "sha256": "0817f77e7efb7a91708195f43e2f6fda5c3d39204f2f88de20997bf988b222f6"
+        },
+        "src/evcn/observability/__init__.py": {
+          "bytes": 1058,
+          "sha256": "a9fcbee8a443dc6c6b85e5336b0f0cc5fef0ae29fe775f365fdfce0a3ab398e1"
+        },
+        "src/evcn/observability/jsonl_observer.py": {
+          "bytes": 1356,
+          "sha256": "9b3237ec839b193786bbae609c40776f5f2ca59d9475f23c88f1fbd2cef62967"
+        },
+        "src/evcn/observability/registry.py": {
+          "bytes": 1181,
+          "sha256": "dcf2551e160cb43d38edec2c6483e57f2eaa5c16f73187d6713297f17fef3bbd"
+        },
+        "src/evcn/observability/schema.py": {
+          "bytes": 15323,
+          "sha256": "b1f328284c774b1c06b44979c663945af154b758510ed6b1277205861abf494e"
+        },
+        "src/evcn/observability/state_export.py": {
+          "bytes": 4692,
+          "sha256": "2b1f0d2605c5929cd89279b5481559bd35168a3e54cd613d5a002e5f2558c4a6"
+        },
+        "src/evcn/qos/__init__.py": {
+          "bytes": 22,
+          "sha256": "b5e5797cc053319ed359e6b840ecfec6c23f0c9216075daf5fb6b55c1de5eca4"
+        },
+        "src/evcn/qos/basic_metrics.py": {
+          "bytes": 6323,
+          "sha256": "5b9ab41b6d789eb3444c7b631b736b004c709ff913a81d7a194723fd7986912a"
+        },
+        "src/evcn/qos/causal_metrics.py": {
+          "bytes": 12851,
+          "sha256": "bc9c1d88dee12424ce5378496f8dfa7847454b028510d756b25f0c60372b9bed"
+        },
+        "src/evcn/qos/charging_episodes.py": {
+          "bytes": 6824,
+          "sha256": "89c9961582fb893b772a94eea88968316545c3df0ce0fc643cce99ef5b18efb4"
+        },
+        "src/evcn/qos/energy_balance.py": {
+          "bytes": 2386,
+          "sha256": "0ac979bf07a3a0c88884d21e66c9625315f8300479b83394ef55e5919b634d6c"
+        },
+        "src/evcn/qos/enhanced_metrics.py": {
+          "bytes": 5940,
+          "sha256": "380fd4ed7e9113cb2ad64c12449585356bbab19c4a316ccd23b23d2dc61b2deb"
+        },
+        "src/evcn/qos/episode_export.py": {
+          "bytes": 2931,
+          "sha256": "ccd2e5864108161a26a500ba93f2806d1c6dac11cb21cd50f8e2dccf657fc3cb"
+        },
+        "src/evcn/qos/tipping_point.py": {
+          "bytes": 3204,
+          "sha256": "b42d9201e0bc92c5799772641afda7a940ad4e0999b97df8269fb121bf572c83"
+        },
+        "src/evcn/queuing/__init__.py": {
+          "bytes": 181,
+          "sha256": "584b0468fbe5c30cd6816a692874e0c8e73d6b04d9be8e1041471122f356c368"
+        },
+        "src/evcn/queuing/erlang.py": {
+          "bytes": 2358,
+          "sha256": "b0321e66dfaff00456b37fb2d8590f38b61ae5b144cff5988d3d632f59ebba81"
+        },
+        "src/evcn/queuing/station_queue.py": {
+          "bytes": 2546,
+          "sha256": "1f857c29438eab138c97eb0498b1be21b33cb5d8e9ad6dbab86a73270209feb4"
+        },
+        "src/evcn/recovery/__init__.py": {
+          "bytes": 1290,
+          "sha256": "c8a6c4360d8b123d0a8369c42564700476135cfdffdafa4a937a5a5019a60324"
+        },
+        "src/evcn/recovery/controllers.py": {
+          "bytes": 22204,
+          "sha256": "4270454e28b2d7a3306f8a687a25032ac33fcd1844df0ef4472a9b2e29b755ff"
+        },
+        "src/evcn/recovery/interface.py": {
+          "bytes": 13310,
+          "sha256": "d143dfb156e07c32a22c371006fd81a250b9fb1fc805c2773501e652d87da46c"
+        },
+        "src/evcn/recovery/operational_state.py": {
+          "bytes": 40154,
+          "sha256": "d9f5f44c6c32c02dbdaa260581e0c2c5c98d0c05a2b042ea1247edce9ce53c5b"
+        },
+        "src/evcn/recovery/evcar_v19.py": {
+          "bytes": 128346,
+          "sha256": "c0258b39d5398567cf81d696b2700133c825e9b09bb92a84d21595967836771c"
+        },
+        "src/evcn/recovery/evcar_v19d_openings.py": {
+          "bytes": 10114,
+          "sha256": "a57b23fc3be00568e6c41ae42c711cf5c72b2a3b379adf718b672556ff87ee1d"
+        },
+        "src/evcn/recovery/request_accounting.py": {
+          "bytes": 8883,
+          "sha256": "ed7b0416d40c99aa62ef0030f9bff371592c5c6e638523ef84cb4d9ea37e649b"
+        },
+        "src/evcn/recovery/scoring.py": {
+          "bytes": 18627,
+          "sha256": "c81e1740c13ab3880620735ba25f8279a9aa423027b57ccb8d149ecfb3a5fa73"
+        },
+        "src/evcn/recovery/v2/__init__.py": {
+          "bytes": 3478,
+          "sha256": "f1538043ff16ff3a8e74d17a62283c427d895a37a5156b6ef8f3544bef6d5575"
+        },
+        "src/evcn/recovery/v2/adaptive_fuzzy.py": {
+          "bytes": 13484,
+          "sha256": "d41b17563882accf74919c7a170e58cf58f5591fa4563488f07ac7bfe244830e"
+        },
+        "src/evcn/recovery/v2/agents.py": {
+          "bytes": 7828,
+          "sha256": "8713569daebe1c6f4050993fcae041b589ff86713b1db2d2d2fdc3a9110b8fa1"
+        },
+        "src/evcn/recovery/v2/auction_market.py": {
+          "bytes": 4535,
+          "sha256": "aefb1ca4812760d49aba7bea7fd63b5ab4900aaefa67c52f8f7632361b9f805b"
+        },
+        "src/evcn/recovery/v2/bridge.py": {
+          "bytes": 42610,
+          "sha256": "97fb38b162fd97a0b256741dfd8ada9822fb4faf01e5d61e1733d2d8e21b2382"
+        },
+        "src/evcn/recovery/v2/canonical_lyapunov.py": {
+          "bytes": 15549,
+          "sha256": "457d72e9d2a4c47bd2fee8388d3eb900acc5f5c2973a575ae78c3e3f906c81a8"
+        },
+        "src/evcn/recovery/v2/distributed_mpc.py": {
+          "bytes": 5796,
+          "sha256": "039975e489a8ef12cdfe9f45c0b368fab138275c318d0214033b32d142d9f169"
+        },
+        "src/evcn/recovery/v2/expert_system.py": {
+          "bytes": 11540,
+          "sha256": "d8fa059378cb0d62c021e963bd4024375a259390953f6a0f38f5d925d4a25f97"
+        },
+        "src/evcn/recovery/v2/full/__init__.py": {
+          "bytes": 606,
+          "sha256": "ebd0e717da6baee1f9102ce1b9b7ee39cc8aa3889314502e8597d2ee4a8b4b6d"
+        },
+        "src/evcn/recovery/v2/full/artifacts/ls2_same_seed_normal_percentiles.csv": {
+          "bytes": 2965,
+          "sha256": "5417f7657e7458e992c813ac66f36d996c0fcb99674463800ea585363001122a"
+        },
+        "src/evcn/recovery/v2/full/artifacts/nsga2_policy_v3.json": {
+          "bytes": 891,
+          "sha256": "2c0b9473d74740640093942ce66e9d32b1bd899c68234d99f483964e649698ff"
+        },
+        "src/evcn/recovery/v2/full/artifacts/per_district_thresholds.json": {
+          "bytes": 671,
+          "sha256": "cc7aa1279c163104723f20e6746220cbbc8f4469e78f33e7bed48bd93660dbf6"
+        },
+        "src/evcn/recovery/v2/full/artifacts/same_seed_operational_boundaries.json": {
+          "bytes": 7226,
+          "sha256": "b1b8b1720e9df61790587201203dbde7317821245d840372fb79a7f62923df75"
+        },
+        "src/evcn/recovery/v2/full/auction_clearing.py": {
+          "bytes": 19828,
+          "sha256": "1c6448dd689a1f714ec26af3a8bd1c6c36335e72d9df055d9ceee0079277c818"
+        },
+        "src/evcn/recovery/v2/full/common.py": {
+          "bytes": 6233,
+          "sha256": "ed6d75f9a10073e87093c58ac56d63ea95f186a40291ab9859ab04dd11e13a90"
+        },
+        "src/evcn/recovery/v2/full/distributed_mpc_admm.py": {
+          "bytes": 31535,
+          "sha256": "32bc9fdd82ce41f0f1fd53e56b745385ebfd13e9196392ecd4f27d5b5f41935e"
+        },
+        "src/evcn/recovery/v2/full/nsga2_offline.py": {
+          "bytes": 17362,
+          "sha256": "5e7ef2e856b08704f8610a8069494be88ed2737724b7c216a758c6253d769fd0"
+        },
+        "src/evcn/recovery/v2/full/rolling_horizon_full.py": {
+          "bytes": 20676,
+          "sha256": "72e38f05d9e9b7cca82adab88a3ba64ca841ee4866efef9dce4d8095f0410a3d"
+        },
+        "src/evcn/recovery/v2/lyapunov.py": {
+          "bytes": 10908,
+          "sha256": "ab2d321abb49bd7781d8128c28de8c6466233209615989f29bd896ce827caf2e"
+        },
+        "src/evcn/recovery/v2/nsga2_static.py": {
+          "bytes": 3889,
+          "sha256": "0e8871973818595189a8476074899f6cbe0c8b59ed9b87d5ffe3facc64dc0aaf"
+        },
+        "src/evcn/recovery/v2/rolling_horizon.py": {
+          "bytes": 5592,
+          "sha256": "e4e77ea4a5030b5c8072cc94d9e0a2570d2e00b68020882f945099cd3a3f58eb"
+        },
+        "src/evcn/simulation/__init__.py": {
+          "bytes": 29,
+          "sha256": "0b9541d065b3a03110f1181f464bb6b67cf7b0f7737715b49fb870249dab04b8"
+        },
+        "src/evcn/simulation/agent_day.py": {
+          "bytes": 695711,
+          "sha256": "c9aa07306091da3cfd0328fd2f4aa027be3fe14546e83e6858d467ef639323e3"
+        },
+        "src/evcn/simulation/causal_driver.py": {
+          "bytes": 63761,
+          "sha256": "106dc2e9d38523b80d73e0448b206af2fbece3814be30c4f33a520459f269c9e"
+        },
+        "src/evcn/simulation/causal_events.py": {
+          "bytes": 2046,
+          "sha256": "b7e769c174e6f517eea4160f632422feb9fdb0a28998742ade1f3577b4591718"
+        },
+        "src/evcn/simulation/causal_grid.py": {
+          "bytes": 81105,
+          "sha256": "38cb17540ba1cca4792a2b741c6bf85946c77489274ea443bf8be6e7e82cd03d"
+        },
+        "src/evcn/simulation/causal_observation.py": {
+          "bytes": 10359,
+          "sha256": "f126906e9a3de3b7a1ed0e47e84165e2e38b4f3659ce675969d8c67ccac469a1"
+        },
+        "src/evcn/simulation/causal_positions.py": {
+          "bytes": 10642,
+          "sha256": "626f072af55e2a07b235b35ce211bb5842fe2f178cde80a9ac71656fe172e698"
+        },
+        "src/evcn/simulation/causal_runtime.py": {
+          "bytes": 71843,
+          "sha256": "f125de7d4324333e96cc5ffd2a8b85d76f24b7a8ec6d61ff8beeed5b636dd517"
+        },
+        "src/evcn/simulation/gridfix10.py": {
+          "bytes": 20237,
+          "sha256": "7e0e7bd4f5c7098209596c6544268b2761aae9ea27acc3aaa69f7564751301f7"
+        },
+        "src/evcn/simulation/gridfix11.py": {
+          "bytes": 48927,
+          "sha256": "4434495a1c264979402159d33ba00c5859c2b9ae2bc8ff565a70724ae3def802"
+        },
+        "src/evcn/simulation/gridfix12.py": {
+          "bytes": 4298,
+          "sha256": "a93a93d7e4c36dd38ee592d47a742ae5ab9407ad8caf51ebbb6fc3af2f0b71ce"
+        },
+        "src/evcn/simulation/gridfix16.py": {
+          "bytes": 10831,
+          "sha256": "0f338b72618caf9880cdd0b5f19cee81069286ae1521e4b52bf02a7aaf1054cb"
+        },
+        "src/evcn/simulation/gridfix17.py": {
+          "bytes": 17407,
+          "sha256": "fdbb4d4c37a7e09c9443af537eeadf51ead3d9ced0854c065f72d48297a90bdc"
+        },
+        "src/evcn/simulation/gridfix18.py": {
+          "bytes": 4826,
+          "sha256": "b297c141647408ad5f6a8883fe76acf2fea2cd0156937d313eb5edf6b9068169"
+        },
+        "src/evcn/simulation/gridfix7.py": {
+          "bytes": 31564,
+          "sha256": "f41d7c33f8647adbeabd2a7998d9f80062288f47b19834e0cf3c09ebebaf3b51"
+        },
+        "src/evcn/simulation/gridfix8.py": {
+          "bytes": 25208,
+          "sha256": "37f7d84a003f6a52af2be9fcce8fe9f29d32c1c14a66a8f1979b383d894ee505"
+        },
+        "src/evcn/simulation/gridfix9.py": {
+          "bytes": 6048,
+          "sha256": "4aa543ce5e36767ed0d051c1878bae39027ab5bdb38e7cfab103fe7b6f0e488d"
+        },
+        "src/evcn/simulation/interval_causal_grid.py": {
+          "bytes": 7550,
+          "sha256": "1c364df900aaa8dde1cf9b32bc70b58414a13bdb7fb321195b4b5dc6b4cc8bbf"
+        },
+        "src/evcn/simulation/legacy_grid.py": {
+          "bytes": 11471,
+          "sha256": "381a99ede2430f46b79e3e850ec85c730d181fd629fd42d1064f66001ecae8d7"
+        },
+        "src/evcn/simulation/lyapunov_chronological.py": {
+          "bytes": 35653,
+          "sha256": "cd6d1ed54fae7c8be423600ee859da1821bda7a8d04d2b14d417a0eccf9ee0e1"
+        },
+        "src/evcn/simulation/master.py": {
+          "bytes": 280041,
+          "sha256": "c19460924f155becd7933dad40734c1945c883dc2affb3296f5e7494cb73092b"
+        },
+        "src/evcn/simulation/movement_routes.py": {
+          "bytes": 5663,
+          "sha256": "78e6a13d3cf56c2e25f650a73398310f6135dae692164165973aed4879367230"
+        },
+        "src/evcn/simulation/optional_control.py": {
+          "bytes": 2143,
+          "sha256": "f45918ae90e71ae8052d5cf3d463675b015ba1a3645ce44be7b3ffa32946896d"
+        },
+        "src/evcn/simulation/outage.py": {
+          "bytes": 4471,
+          "sha256": "15e4506a81df8b042211064eee7dfe0bcf6187d0b57b562d9fde0e1af240c025"
+        },
+        "src/evcn/simulation/outage_response.py": {
+          "bytes": 5131,
+          "sha256": "e5addbf3fcf32b8ff141b6f3d2bdd81eb8e5d8fc449f742bad9565b61e45f9b9"
+        },
+        "src/evcn/simulation/output_spool.py": {
+          "bytes": 17081,
+          "sha256": "2ec10fd1cd34a767af070537ecb614bbba292fce85e81582fa4a433bbc2df50d"
+        },
+        "src/evcn/simulation/evcar_activation.py": {
+          "bytes": 24850,
+          "sha256": "1e1ddf36389ec539847017d70e00cb7769883e023550f0d3f77fe296ff3c3f71"
+        },
+        "src/evcn/simulation/parallel_within.py": {
+          "bytes": 7499,
+          "sha256": "efc51d6c7554f6e640fd1d38141bad0903a93e27e791fd849efe092cc78c7ea6"
+        },
+        "src/evcn/simulation/spill.py": {
+          "bytes": 13006,
+          "sha256": "d6f6cf88b70b5aae8e654d2802ed23ba55754e2d56818c31414c4583331f2730"
+        },
+        "src/evcn/viz/__init__.py": {
+          "bytes": 324,
+          "sha256": "cf69e2b0a6d3fbc10dd1879581a6a551b674c83fa1505d15a6891e5bcbcba1f4"
+        },
+        "src/evcn/viz/bootstrap_assets.py": {
+          "bytes": 4376,
+          "sha256": "a3edae6b506debb12b508aed35a60b922341a97a6b0eb818e0f95f17fe04d55b"
+        },
+        "src/evcn/viz/enhanced/__init__.py": {
+          "bytes": 55,
+          "sha256": "d1ffd6b0bcfb3dcc6c79d626dbc6d0581073b82f7443bb7f965e8a6e4110f02a"
+        },
+        "src/evcn/viz/enhanced/case_maps.py": {
+          "bytes": 6523,
+          "sha256": "e5520b9e8d817f154931a6a93dce2652896ec5f242b6dc5fd4930e69f6da34bf"
+        },
+        "src/evcn/viz/enhanced/charging_positions.py": {
+          "bytes": 3059,
+          "sha256": "7e71673e74cb1ae64d8a615dcf13bedc319e2eb287ef39e2b07d9bd2ffb5d270"
+        },
+        "src/evcn/viz/enhanced/district_metrics.py": {
+          "bytes": 13759,
+          "sha256": "d6494c858634216c4567de668fc7749032b6fda997dae0e6baba1f396d7d2450"
+        },
+        "src/evcn/viz/enhanced/recordings.py": {
+          "bytes": 3413,
+          "sha256": "cf9f42bdd17b8b6d524ec33ae8786d17d6e457817923b3078e3b5498a181c1fb"
+        },
+        "src/evcn/viz/enhanced/server.py": {
+          "bytes": 64440,
+          "sha256": "09dd85f73f351a833b1ab87864fd5e4f5bed1718d1bb3381c62e774eaa366925"
+        },
+        "src/evcn/viz/enhanced/vehicle_positions.py": {
+          "bytes": 14476,
+          "sha256": "05bae786854f6a7e7762181dc8043d8db79da6b32cbc3f4a4253e2aa344fe0a5"
+        },
+        "src/evcn/viz/network_adapters.py": {
+          "bytes": 8170,
+          "sha256": "f26b8e3675ae09951cdf4243c6b2c1d349dde9f5b9b76f75b0e64bdc6c9f59d0"
+        },
+        "src/evcn/viz/population_validator.py": {
+          "bytes": 5206,
+          "sha256": "99a615611f04805a692d1fcb41a5b87602f3162101afb71b2f3f14cbaf50b677"
+        },
+        "src/evcn/viz/runner.py": {
+          "bytes": 16423,
+          "sha256": "a0f525389675c1c128a627dc30e44043403594df95901d532fff58044ce96aff"
+        },
+        "src/evcn/viz/sweep_manager.py": {
+          "bytes": 6272,
+          "sha256": "f2d62fa93863a29ca2dbf2b277d6173dfda5f73c04519ff431e816dc609d5cf1"
+        }
+      },
+      "overlays": [
+        "saved_policy_support",
+        "coordinated_operation"
+      ]
+    },
+    "coordinated_short": {
+      "files": {
+        "LICENSE.source": {
+          "bytes": 1076,
+          "sha256": "9aac1975dfda47bf2d8a28a2028fb57dbde087c22fe6e523aa66e6ff0b0cd283"
+        },
+        "config/base.yaml": {
+          "bytes": 9688,
+          "sha256": "d980e65ebbd2c1273e91c7692ac6aeea4ce7dcbe6e55b50b6e4d990304a2b423"
+        },
+        "config/charging.yaml": {
+          "bytes": 3321,
+          "sha256": "649c95e975f554ab9dc6240402f613424f33b99ee2d62ff794d92e8d8171ca15"
+        },
+        "config/fis_candidate_c_table.json": {
+          "bytes": 234325,
+          "sha256": "8d78387bebe9a947bdda8f7c5ff1f945df3947e11e90e6970dd51b4785d19f50"
+        },
+        "config/fis_rules.yaml": {
+          "bytes": 3568,
+          "sha256": "398ecfe61e1d33cb369f27e78455d506fa47826eb06efbab5fe8d59f236742c2"
+        },
+        "config/population.yaml": {
+          "bytes": 2639,
+          "sha256": "57ad828648ca38f839fc37722a995babde0fc97502bf09b7c487091456b09068"
+        },
+        "config/queuing.yaml": {
+          "bytes": 522,
+          "sha256": "71a4f1ff6d1ac079579f4f71e1b068e725746cdc4081ee7f29fb1aea12de6fa5"
+        },
+        "config/trip_chain.yaml": {
+          "bytes": 1850,
+          "sha256": "be61445eb9cfe2d42be589fdd34763776abeeef5a327985aeaf279e9a18abeaf"
+        },
+        "src/evcn/__init__.py": {
+          "bytes": 510,
+          "sha256": "166ccf78d36f5a1e2c5292272f60ebcc12008e54afe9edcf0d6099f774282f5f"
+        },
+        "src/evcn/agents/__init__.py": {
+          "bytes": 245,
+          "sha256": "460b8d259146a023909bf647a9675627ae2e00b09c8441db288b3e44be39740d"
+        },
+        "src/evcn/agents/ev_agent.py": {
+          "bytes": 8398,
+          "sha256": "0f4fe6b4b6453fff63d27dd45ef040469040cc8ed3cfaf3bd9ead1bcde28aca5"
+        },
+        "src/evcn/agents/population.py": {
+          "bytes": 15885,
+          "sha256": "4e1a76f68a3939fb6292384fd654c22023d6a06424be98f26caa200c0d84fb8f"
+        },
+        "src/evcn/agents/population_schema.py": {
+          "bytes": 17174,
+          "sha256": "b173d2f77b857e0e316803002c458751dc4b495e604bc856424f803c5a2bd0cb"
+        },
+        "src/evcn/agents/trip_chain.py": {
+          "bytes": 22936,
+          "sha256": "9caa3ddd8cf18ca6a6e44f537f9b7f1cd8e17153ac8f93c887e2d3d67983e6f1"
+        },
+        "src/evcn/analysis/__init__.py": {
+          "bytes": 27,
+          "sha256": "ea07a8dbbeb3a75db5d0dfbc3a1a36340d8e6987b76521c217f871597559c712"
+        },
+        "src/evcn/analysis/aggregator.py": {
+          "bytes": 275,
+          "sha256": "245401aa7598bdb604c9b613b78c8b5178090dae8f63f640fcd494a3483dfb63"
+        },
+        "src/evcn/case_studies/__init__.py": {
+          "bytes": 66,
+          "sha256": "46ea76d7275f7f4fc0973e3a6f522498190872c11304b128c53ffe7585137f02"
+        },
+        "src/evcn/case_studies/exact_road.py": {
+          "bytes": 29970,
+          "sha256": "748c09cf30ea43e89f7eaab4a33953a13bcadfae0db39dfaa1fab109838e76eb"
+        },
+        "src/evcn/case_studies/power_case.py": {
+          "bytes": 18692,
+          "sha256": "61a64df4b79e9ed79286f1a4bc9a3cabc5f444cc843773942161d67289c327b5"
+        },
+        "src/evcn/case_studies/road_context.py": {
+          "bytes": 5792,
+          "sha256": "531cc93dcd5e4fd74e7cfceb5178ec3fc07633d3485b3d4bcbc63c1e54573620"
+        },
+        "src/evcn/charging/__init__.py": {
+          "bytes": 512,
+          "sha256": "b6f020bb02a1a0191c1b0135c4d0dfa3a142d44125d6e93942ac574a467465f4"
+        },
+        "src/evcn/charging/dc_curves.py": {
+          "bytes": 12842,
+          "sha256": "74a3b6136ac29c1ec7f9c1bff03381a79096b3513fdd74e2999a3c9f05b67106"
+        },
+        "src/evcn/charging/eligibility.py": {
+          "bytes": 2622,
+          "sha256": "4f1bb5472dc3ae2566e01f184d3544c1e6e1bb6ea750febb98a32bfb4fb6fa4a"
+        },
+        "src/evcn/charging/fis_27rule.py": {
+          "bytes": 12436,
+          "sha256": "1d8c98d195b1414487f2ea39756cd76d993ce511e724565a930565635c301328"
+        },
+        "src/evcn/charging/fis_6rule.py": {
+          "bytes": 2632,
+          "sha256": "3186fe5ea797af53a54b1d2db5d987602840cedf11fe47e064ea84397557d050"
+        },
+        "src/evcn/charging/hierarchical.py": {
+          "bytes": 34700,
+          "sha256": "39871379babf9be7e749320145f7f4ae24fa1ec7ccdd5a79aa64679e5b874b2c"
+        },
+        "src/evcn/charging/station_selection.py": {
+          "bytes": 40451,
+          "sha256": "431775e13e44106cccfd1268a28e210e806ed0d819515cc753650f2323d48634"
+        },
+        "src/evcn/cli.py": {
+          "bytes": 6288,
+          "sha256": "651d75fee5e915904ce26ffcfb51d7a5df3fb945d38fc9cf97816ed44bc370e6"
+        },
+        "src/evcn/config.py": {
+          "bytes": 1858,
+          "sha256": "4d20d7e0fbfda53d56bea565762e8674ae6ac902c7aef70c67b52e944d73b49f"
+        },
+        "src/evcn/config_effective.py": {
+          "bytes": 8824,
+          "sha256": "888a4dff4e497a7e8b9453e0706be984b48fc7742df094b88c5c3b2ff09c1c48"
+        },
+        "src/evcn/network/__init__.py": {
+          "bytes": 521,
+          "sha256": "b8d14adf139224e4c06d3a7bb88d6104dd5ae13339956fcdf89927d4ed8786d5"
+        },
+        "src/evcn/network/berlin_builder.py": {
+          "bytes": 8391,
+          "sha256": "0c90a3f284fe554b7c3204bf94ca0bfebe2486eca864e615a243b21d7a25eee6"
+        },
+        "src/evcn/network/bpr.py": {
+          "bytes": 679,
+          "sha256": "33ce5ecb0b82e3d147d5a4b37f52eef77c59717333e4b1bed6c2cf3bcc912bb1"
+        },
+        "src/evcn/network/build_network.py": {
+          "bytes": 65880,
+          "sha256": "5644469c3ae88ab5796af8c6a4148d5fad77fd28981c0e0b28c7a8d4342b8e2f"
+        },
+        "src/evcn/network/network_source.py": {
+          "bytes": 15847,
+          "sha256": "40f1d3892196fd0a86a013fa11a07b62810d8cfb20f516be67b5646be9e8e004"
+        },
+        "src/evcn/network/operations.py": {
+          "bytes": 10083,
+          "sha256": "e65d260f2c27846c0597546e1d1ad632ccaaf8103d3886c052ccf9e1ff7e61cd"
+        },
+        "src/evcn/network/power_flow.py": {
+          "bytes": 6622,
+          "sha256": "6c8f0a93502502bf1bf9f8754891b74811fec3c9d0123c0b012faade5e277176"
+        },
+        "src/evcn/network/protection_aware.py": {
+          "bytes": 13133,
+          "sha256": "653e914d58e8814076912fd415c6d95a9df617fb8e5ccabf6a8386a6ec767dfc"
+        },
+        "src/evcn/network/relay_state.py": {
+          "bytes": 12257,
+          "sha256": "0817f77e7efb7a91708195f43e2f6fda5c3d39204f2f88de20997bf988b222f6"
+        },
+        "src/evcn/observability/__init__.py": {
+          "bytes": 1058,
+          "sha256": "a9fcbee8a443dc6c6b85e5336b0f0cc5fef0ae29fe775f365fdfce0a3ab398e1"
+        },
+        "src/evcn/observability/jsonl_observer.py": {
+          "bytes": 1356,
+          "sha256": "9b3237ec839b193786bbae609c40776f5f2ca59d9475f23c88f1fbd2cef62967"
+        },
+        "src/evcn/observability/registry.py": {
+          "bytes": 1181,
+          "sha256": "dcf2551e160cb43d38edec2c6483e57f2eaa5c16f73187d6713297f17fef3bbd"
+        },
+        "src/evcn/observability/schema.py": {
+          "bytes": 15323,
+          "sha256": "b1f328284c774b1c06b44979c663945af154b758510ed6b1277205861abf494e"
+        },
+        "src/evcn/observability/state_export.py": {
+          "bytes": 4692,
+          "sha256": "2b1f0d2605c5929cd89279b5481559bd35168a3e54cd613d5a002e5f2558c4a6"
+        },
+        "src/evcn/qos/__init__.py": {
+          "bytes": 22,
+          "sha256": "b5e5797cc053319ed359e6b840ecfec6c23f0c9216075daf5fb6b55c1de5eca4"
+        },
+        "src/evcn/qos/basic_metrics.py": {
+          "bytes": 6323,
+          "sha256": "5b9ab41b6d789eb3444c7b631b736b004c709ff913a81d7a194723fd7986912a"
+        },
+        "src/evcn/qos/causal_metrics.py": {
+          "bytes": 12851,
+          "sha256": "bc9c1d88dee12424ce5378496f8dfa7847454b028510d756b25f0c60372b9bed"
+        },
+        "src/evcn/qos/charging_episodes.py": {
+          "bytes": 6824,
+          "sha256": "89c9961582fb893b772a94eea88968316545c3df0ce0fc643cce99ef5b18efb4"
+        },
+        "src/evcn/qos/energy_balance.py": {
+          "bytes": 2386,
+          "sha256": "0ac979bf07a3a0c88884d21e66c9625315f8300479b83394ef55e5919b634d6c"
+        },
+        "src/evcn/qos/enhanced_metrics.py": {
+          "bytes": 5940,
+          "sha256": "380fd4ed7e9113cb2ad64c12449585356bbab19c4a316ccd23b23d2dc61b2deb"
+        },
+        "src/evcn/qos/episode_export.py": {
+          "bytes": 2931,
+          "sha256": "ccd2e5864108161a26a500ba93f2806d1c6dac11cb21cd50f8e2dccf657fc3cb"
+        },
+        "src/evcn/qos/tipping_point.py": {
+          "bytes": 3204,
+          "sha256": "b42d9201e0bc92c5799772641afda7a940ad4e0999b97df8269fb121bf572c83"
+        },
+        "src/evcn/queuing/__init__.py": {
+          "bytes": 181,
+          "sha256": "584b0468fbe5c30cd6816a692874e0c8e73d6b04d9be8e1041471122f356c368"
+        },
+        "src/evcn/queuing/erlang.py": {
+          "bytes": 2358,
+          "sha256": "b0321e66dfaff00456b37fb2d8590f38b61ae5b144cff5988d3d632f59ebba81"
+        },
+        "src/evcn/queuing/station_queue.py": {
+          "bytes": 2546,
+          "sha256": "1f857c29438eab138c97eb0498b1be21b33cb5d8e9ad6dbab86a73270209feb4"
+        },
+        "src/evcn/recovery/__init__.py": {
+          "bytes": 1290,
+          "sha256": "c8a6c4360d8b123d0a8369c42564700476135cfdffdafa4a937a5a5019a60324"
+        },
+        "src/evcn/recovery/controllers.py": {
+          "bytes": 22204,
+          "sha256": "4270454e28b2d7a3306f8a687a25032ac33fcd1844df0ef4472a9b2e29b755ff"
+        },
+        "src/evcn/recovery/interface.py": {
+          "bytes": 13310,
+          "sha256": "d143dfb156e07c32a22c371006fd81a250b9fb1fc805c2773501e652d87da46c"
+        },
+        "src/evcn/recovery/operational_state.py": {
+          "bytes": 40154,
+          "sha256": "d9f5f44c6c32c02dbdaa260581e0c2c5c98d0c05a2b042ea1247edce9ce53c5b"
+        },
+        "src/evcn/recovery/evcar_v19.py": {
+          "bytes": 128559,
+          "sha256": "14ca22e78ffbd2a8dcf07070b507ce57c8bc245959875aff80174a582c3dd625"
+        },
+        "src/evcn/recovery/evcar_v19d_openings.py": {
+          "bytes": 10114,
+          "sha256": "a57b23fc3be00568e6c41ae42c711cf5c72b2a3b379adf718b672556ff87ee1d"
+        },
+        "src/evcn/recovery/request_accounting.py": {
+          "bytes": 8883,
+          "sha256": "ed7b0416d40c99aa62ef0030f9bff371592c5c6e638523ef84cb4d9ea37e649b"
+        },
+        "src/evcn/recovery/scoring.py": {
+          "bytes": 18627,
+          "sha256": "c81e1740c13ab3880620735ba25f8279a9aa423027b57ccb8d149ecfb3a5fa73"
+        },
+        "src/evcn/recovery/v2/__init__.py": {
+          "bytes": 3478,
+          "sha256": "f1538043ff16ff3a8e74d17a62283c427d895a37a5156b6ef8f3544bef6d5575"
+        },
+        "src/evcn/recovery/v2/adaptive_fuzzy.py": {
+          "bytes": 13484,
+          "sha256": "d41b17563882accf74919c7a170e58cf58f5591fa4563488f07ac7bfe244830e"
+        },
+        "src/evcn/recovery/v2/agents.py": {
+          "bytes": 7828,
+          "sha256": "8713569daebe1c6f4050993fcae041b589ff86713b1db2d2d2fdc3a9110b8fa1"
+        },
+        "src/evcn/recovery/v2/auction_market.py": {
+          "bytes": 4535,
+          "sha256": "aefb1ca4812760d49aba7bea7fd63b5ab4900aaefa67c52f8f7632361b9f805b"
+        },
+        "src/evcn/recovery/v2/bridge.py": {
+          "bytes": 42610,
+          "sha256": "97fb38b162fd97a0b256741dfd8ada9822fb4faf01e5d61e1733d2d8e21b2382"
+        },
+        "src/evcn/recovery/v2/canonical_lyapunov.py": {
+          "bytes": 15549,
+          "sha256": "457d72e9d2a4c47bd2fee8388d3eb900acc5f5c2973a575ae78c3e3f906c81a8"
+        },
+        "src/evcn/recovery/v2/distributed_mpc.py": {
+          "bytes": 5796,
+          "sha256": "039975e489a8ef12cdfe9f45c0b368fab138275c318d0214033b32d142d9f169"
+        },
+        "src/evcn/recovery/v2/expert_system.py": {
+          "bytes": 11540,
+          "sha256": "d8fa059378cb0d62c021e963bd4024375a259390953f6a0f38f5d925d4a25f97"
+        },
+        "src/evcn/recovery/v2/full/__init__.py": {
+          "bytes": 606,
+          "sha256": "ebd0e717da6baee1f9102ce1b9b7ee39cc8aa3889314502e8597d2ee4a8b4b6d"
+        },
+        "src/evcn/recovery/v2/full/artifacts/ls2_same_seed_normal_percentiles.csv": {
+          "bytes": 2965,
+          "sha256": "5417f7657e7458e992c813ac66f36d996c0fcb99674463800ea585363001122a"
+        },
+        "src/evcn/recovery/v2/full/artifacts/nsga2_policy_v3.json": {
+          "bytes": 891,
+          "sha256": "2c0b9473d74740640093942ce66e9d32b1bd899c68234d99f483964e649698ff"
+        },
+        "src/evcn/recovery/v2/full/artifacts/per_district_thresholds.json": {
+          "bytes": 671,
+          "sha256": "cc7aa1279c163104723f20e6746220cbbc8f4469e78f33e7bed48bd93660dbf6"
+        },
+        "src/evcn/recovery/v2/full/artifacts/same_seed_operational_boundaries.json": {
+          "bytes": 7226,
+          "sha256": "b1b8b1720e9df61790587201203dbde7317821245d840372fb79a7f62923df75"
+        },
+        "src/evcn/recovery/v2/full/auction_clearing.py": {
+          "bytes": 19828,
+          "sha256": "1c6448dd689a1f714ec26af3a8bd1c6c36335e72d9df055d9ceee0079277c818"
+        },
+        "src/evcn/recovery/v2/full/common.py": {
+          "bytes": 6233,
+          "sha256": "ed6d75f9a10073e87093c58ac56d63ea95f186a40291ab9859ab04dd11e13a90"
+        },
+        "src/evcn/recovery/v2/full/distributed_mpc_admm.py": {
+          "bytes": 31535,
+          "sha256": "32bc9fdd82ce41f0f1fd53e56b745385ebfd13e9196392ecd4f27d5b5f41935e"
+        },
+        "src/evcn/recovery/v2/full/nsga2_offline.py": {
+          "bytes": 17362,
+          "sha256": "5e7ef2e856b08704f8610a8069494be88ed2737724b7c216a758c6253d769fd0"
+        },
+        "src/evcn/recovery/v2/full/rolling_horizon_full.py": {
+          "bytes": 20676,
+          "sha256": "72e38f05d9e9b7cca82adab88a3ba64ca841ee4866efef9dce4d8095f0410a3d"
+        },
+        "src/evcn/recovery/v2/lyapunov.py": {
+          "bytes": 10908,
+          "sha256": "ab2d321abb49bd7781d8128c28de8c6466233209615989f29bd896ce827caf2e"
+        },
+        "src/evcn/recovery/v2/nsga2_static.py": {
+          "bytes": 3889,
+          "sha256": "0e8871973818595189a8476074899f6cbe0c8b59ed9b87d5ffe3facc64dc0aaf"
+        },
+        "src/evcn/recovery/v2/rolling_horizon.py": {
+          "bytes": 5592,
+          "sha256": "e4e77ea4a5030b5c8072cc94d9e0a2570d2e00b68020882f945099cd3a3f58eb"
+        },
+        "src/evcn/simulation/__init__.py": {
+          "bytes": 29,
+          "sha256": "0b9541d065b3a03110f1181f464bb6b67cf7b0f7737715b49fb870249dab04b8"
+        },
+        "src/evcn/simulation/agent_day.py": {
+          "bytes": 695711,
+          "sha256": "c9aa07306091da3cfd0328fd2f4aa027be3fe14546e83e6858d467ef639323e3"
+        },
+        "src/evcn/simulation/causal_driver.py": {
+          "bytes": 63915,
+          "sha256": "e6e2e9a71abe1cba041441e9d0e407e13a1ad710ee90a8e30e13de7be6856baf"
+        },
+        "src/evcn/simulation/causal_events.py": {
+          "bytes": 2046,
+          "sha256": "b7e769c174e6f517eea4160f632422feb9fdb0a28998742ade1f3577b4591718"
+        },
+        "src/evcn/simulation/causal_grid.py": {
+          "bytes": 81105,
+          "sha256": "38cb17540ba1cca4792a2b741c6bf85946c77489274ea443bf8be6e7e82cd03d"
+        },
+        "src/evcn/simulation/causal_observation.py": {
+          "bytes": 10359,
+          "sha256": "f126906e9a3de3b7a1ed0e47e84165e2e38b4f3659ce675969d8c67ccac469a1"
+        },
+        "src/evcn/simulation/causal_positions.py": {
+          "bytes": 10642,
+          "sha256": "626f072af55e2a07b235b35ce211bb5842fe2f178cde80a9ac71656fe172e698"
+        },
+        "src/evcn/simulation/causal_runtime.py": {
+          "bytes": 71843,
+          "sha256": "f125de7d4324333e96cc5ffd2a8b85d76f24b7a8ec6d61ff8beeed5b636dd517"
+        },
+        "src/evcn/simulation/gridfix10.py": {
+          "bytes": 20237,
+          "sha256": "7e0e7bd4f5c7098209596c6544268b2761aae9ea27acc3aaa69f7564751301f7"
+        },
+        "src/evcn/simulation/gridfix11.py": {
+          "bytes": 48927,
+          "sha256": "4434495a1c264979402159d33ba00c5859c2b9ae2bc8ff565a70724ae3def802"
+        },
+        "src/evcn/simulation/gridfix12.py": {
+          "bytes": 4298,
+          "sha256": "a93a93d7e4c36dd38ee592d47a742ae5ab9407ad8caf51ebbb6fc3af2f0b71ce"
+        },
+        "src/evcn/simulation/gridfix16.py": {
+          "bytes": 10831,
+          "sha256": "0f338b72618caf9880cdd0b5f19cee81069286ae1521e4b52bf02a7aaf1054cb"
+        },
+        "src/evcn/simulation/gridfix17.py": {
+          "bytes": 17407,
+          "sha256": "fdbb4d4c37a7e09c9443af537eeadf51ead3d9ced0854c065f72d48297a90bdc"
+        },
+        "src/evcn/simulation/gridfix18.py": {
+          "bytes": 4826,
+          "sha256": "b297c141647408ad5f6a8883fe76acf2fea2cd0156937d313eb5edf6b9068169"
+        },
+        "src/evcn/simulation/gridfix7.py": {
+          "bytes": 31564,
+          "sha256": "f41d7c33f8647adbeabd2a7998d9f80062288f47b19834e0cf3c09ebebaf3b51"
+        },
+        "src/evcn/simulation/gridfix8.py": {
+          "bytes": 25208,
+          "sha256": "37f7d84a003f6a52af2be9fcce8fe9f29d32c1c14a66a8f1979b383d894ee505"
+        },
+        "src/evcn/simulation/gridfix9.py": {
+          "bytes": 6048,
+          "sha256": "4aa543ce5e36767ed0d051c1878bae39027ab5bdb38e7cfab103fe7b6f0e488d"
+        },
+        "src/evcn/simulation/interval_causal_grid.py": {
+          "bytes": 7550,
+          "sha256": "1c364df900aaa8dde1cf9b32bc70b58414a13bdb7fb321195b4b5dc6b4cc8bbf"
+        },
+        "src/evcn/simulation/legacy_grid.py": {
+          "bytes": 11471,
+          "sha256": "381a99ede2430f46b79e3e850ec85c730d181fd629fd42d1064f66001ecae8d7"
+        },
+        "src/evcn/simulation/lyapunov_chronological.py": {
+          "bytes": 35653,
+          "sha256": "cd6d1ed54fae7c8be423600ee859da1821bda7a8d04d2b14d417a0eccf9ee0e1"
+        },
+        "src/evcn/simulation/master.py": {
+          "bytes": 280041,
+          "sha256": "c19460924f155becd7933dad40734c1945c883dc2affb3296f5e7494cb73092b"
+        },
+        "src/evcn/simulation/movement_routes.py": {
+          "bytes": 5663,
+          "sha256": "78e6a13d3cf56c2e25f650a73398310f6135dae692164165973aed4879367230"
+        },
+        "src/evcn/simulation/optional_control.py": {
+          "bytes": 2143,
+          "sha256": "f45918ae90e71ae8052d5cf3d463675b015ba1a3645ce44be7b3ffa32946896d"
+        },
+        "src/evcn/simulation/outage.py": {
+          "bytes": 4471,
+          "sha256": "15e4506a81df8b042211064eee7dfe0bcf6187d0b57b562d9fde0e1af240c025"
+        },
+        "src/evcn/simulation/outage_response.py": {
+          "bytes": 5131,
+          "sha256": "e5addbf3fcf32b8ff141b6f3d2bdd81eb8e5d8fc449f742bad9565b61e45f9b9"
+        },
+        "src/evcn/simulation/output_spool.py": {
+          "bytes": 17081,
+          "sha256": "2ec10fd1cd34a767af070537ecb614bbba292fce85e81582fa4a433bbc2df50d"
+        },
+        "src/evcn/simulation/evcar_activation.py": {
+          "bytes": 24850,
+          "sha256": "1e1ddf36389ec539847017d70e00cb7769883e023550f0d3f77fe296ff3c3f71"
+        },
+        "src/evcn/simulation/parallel_within.py": {
+          "bytes": 7499,
+          "sha256": "efc51d6c7554f6e640fd1d38141bad0903a93e27e791fd849efe092cc78c7ea6"
+        },
+        "src/evcn/simulation/spill.py": {
+          "bytes": 13006,
+          "sha256": "d6f6cf88b70b5aae8e654d2802ed23ba55754e2d56818c31414c4583331f2730"
+        },
+        "src/evcn/viz/__init__.py": {
+          "bytes": 324,
+          "sha256": "cf69e2b0a6d3fbc10dd1879581a6a551b674c83fa1505d15a6891e5bcbcba1f4"
+        },
+        "src/evcn/viz/bootstrap_assets.py": {
+          "bytes": 4376,
+          "sha256": "a3edae6b506debb12b508aed35a60b922341a97a6b0eb818e0f95f17fe04d55b"
+        },
+        "src/evcn/viz/enhanced/__init__.py": {
+          "bytes": 55,
+          "sha256": "d1ffd6b0bcfb3dcc6c79d626dbc6d0581073b82f7443bb7f965e8a6e4110f02a"
+        },
+        "src/evcn/viz/enhanced/case_maps.py": {
+          "bytes": 6523,
+          "sha256": "e5520b9e8d817f154931a6a93dce2652896ec5f242b6dc5fd4930e69f6da34bf"
+        },
+        "src/evcn/viz/enhanced/charging_positions.py": {
+          "bytes": 3059,
+          "sha256": "7e71673e74cb1ae64d8a615dcf13bedc319e2eb287ef39e2b07d9bd2ffb5d270"
+        },
+        "src/evcn/viz/enhanced/district_metrics.py": {
+          "bytes": 13759,
+          "sha256": "d6494c858634216c4567de668fc7749032b6fda997dae0e6baba1f396d7d2450"
+        },
+        "src/evcn/viz/enhanced/recordings.py": {
+          "bytes": 3413,
+          "sha256": "cf9f42bdd17b8b6d524ec33ae8786d17d6e457817923b3078e3b5498a181c1fb"
+        },
+        "src/evcn/viz/enhanced/server.py": {
+          "bytes": 64440,
+          "sha256": "09dd85f73f351a833b1ab87864fd5e4f5bed1718d1bb3381c62e774eaa366925"
+        },
+        "src/evcn/viz/enhanced/vehicle_positions.py": {
+          "bytes": 14476,
+          "sha256": "05bae786854f6a7e7762181dc8043d8db79da6b32cbc3f4a4253e2aa344fe0a5"
+        },
+        "src/evcn/viz/network_adapters.py": {
+          "bytes": 8170,
+          "sha256": "f26b8e3675ae09951cdf4243c6b2c1d349dde9f5b9b76f75b0e64bdc6c9f59d0"
+        },
+        "src/evcn/viz/population_validator.py": {
+          "bytes": 5206,
+          "sha256": "99a615611f04805a692d1fcb41a5b87602f3162101afb71b2f3f14cbaf50b677"
+        },
+        "src/evcn/viz/runner.py": {
+          "bytes": 16423,
+          "sha256": "a0f525389675c1c128a627dc30e44043403594df95901d532fff58044ce96aff"
+        },
+        "src/evcn/viz/sweep_manager.py": {
+          "bytes": 6272,
+          "sha256": "f2d62fa93863a29ca2dbf2b277d6173dfda5f73c04519ff431e816dc609d5cf1"
+        }
+      },
+      "overlays": [
+        "saved_policy_support",
+        "coordinated_operation",
+        "short_outage_operation"
+      ]
+    },
+    "reference": {
+      "files": {
+        "LICENSE.source": {
+          "bytes": 1076,
+          "sha256": "9aac1975dfda47bf2d8a28a2028fb57dbde087c22fe6e523aa66e6ff0b0cd283"
+        },
+        "config/base.yaml": {
+          "bytes": 9688,
+          "sha256": "d980e65ebbd2c1273e91c7692ac6aeea4ce7dcbe6e55b50b6e4d990304a2b423"
+        },
+        "config/charging.yaml": {
+          "bytes": 3321,
+          "sha256": "649c95e975f554ab9dc6240402f613424f33b99ee2d62ff794d92e8d8171ca15"
+        },
+        "config/fis_candidate_c_table.json": {
+          "bytes": 234325,
+          "sha256": "8d78387bebe9a947bdda8f7c5ff1f945df3947e11e90e6970dd51b4785d19f50"
+        },
+        "config/fis_rules.yaml": {
+          "bytes": 3568,
+          "sha256": "398ecfe61e1d33cb369f27e78455d506fa47826eb06efbab5fe8d59f236742c2"
+        },
+        "config/population.yaml": {
+          "bytes": 2639,
+          "sha256": "57ad828648ca38f839fc37722a995babde0fc97502bf09b7c487091456b09068"
+        },
+        "config/queuing.yaml": {
+          "bytes": 522,
+          "sha256": "71a4f1ff6d1ac079579f4f71e1b068e725746cdc4081ee7f29fb1aea12de6fa5"
+        },
+        "config/trip_chain.yaml": {
+          "bytes": 1850,
+          "sha256": "be61445eb9cfe2d42be589fdd34763776abeeef5a327985aeaf279e9a18abeaf"
+        },
+        "src/evcn/__init__.py": {
+          "bytes": 510,
+          "sha256": "166ccf78d36f5a1e2c5292272f60ebcc12008e54afe9edcf0d6099f774282f5f"
+        },
+        "src/evcn/agents/__init__.py": {
+          "bytes": 245,
+          "sha256": "460b8d259146a023909bf647a9675627ae2e00b09c8441db288b3e44be39740d"
+        },
+        "src/evcn/agents/ev_agent.py": {
+          "bytes": 8398,
+          "sha256": "0f4fe6b4b6453fff63d27dd45ef040469040cc8ed3cfaf3bd9ead1bcde28aca5"
+        },
+        "src/evcn/agents/population.py": {
+          "bytes": 15885,
+          "sha256": "4e1a76f68a3939fb6292384fd654c22023d6a06424be98f26caa200c0d84fb8f"
+        },
+        "src/evcn/agents/population_schema.py": {
+          "bytes": 17174,
+          "sha256": "b173d2f77b857e0e316803002c458751dc4b495e604bc856424f803c5a2bd0cb"
+        },
+        "src/evcn/agents/trip_chain.py": {
+          "bytes": 22936,
+          "sha256": "9caa3ddd8cf18ca6a6e44f537f9b7f1cd8e17153ac8f93c887e2d3d67983e6f1"
+        },
+        "src/evcn/analysis/__init__.py": {
+          "bytes": 27,
+          "sha256": "ea07a8dbbeb3a75db5d0dfbc3a1a36340d8e6987b76521c217f871597559c712"
+        },
+        "src/evcn/analysis/aggregator.py": {
+          "bytes": 275,
+          "sha256": "245401aa7598bdb604c9b613b78c8b5178090dae8f63f640fcd494a3483dfb63"
+        },
+        "src/evcn/case_studies/__init__.py": {
+          "bytes": 66,
+          "sha256": "46ea76d7275f7f4fc0973e3a6f522498190872c11304b128c53ffe7585137f02"
+        },
+        "src/evcn/case_studies/exact_road.py": {
+          "bytes": 29970,
+          "sha256": "748c09cf30ea43e89f7eaab4a33953a13bcadfae0db39dfaa1fab109838e76eb"
+        },
+        "src/evcn/case_studies/power_case.py": {
+          "bytes": 18692,
+          "sha256": "61a64df4b79e9ed79286f1a4bc9a3cabc5f444cc843773942161d67289c327b5"
+        },
+        "src/evcn/case_studies/road_context.py": {
+          "bytes": 5792,
+          "sha256": "531cc93dcd5e4fd74e7cfceb5178ec3fc07633d3485b3d4bcbc63c1e54573620"
+        },
+        "src/evcn/charging/__init__.py": {
+          "bytes": 512,
+          "sha256": "b6f020bb02a1a0191c1b0135c4d0dfa3a142d44125d6e93942ac574a467465f4"
+        },
+        "src/evcn/charging/dc_curves.py": {
+          "bytes": 12842,
+          "sha256": "74a3b6136ac29c1ec7f9c1bff03381a79096b3513fdd74e2999a3c9f05b67106"
+        },
+        "src/evcn/charging/eligibility.py": {
+          "bytes": 2622,
+          "sha256": "4f1bb5472dc3ae2566e01f184d3544c1e6e1bb6ea750febb98a32bfb4fb6fa4a"
+        },
+        "src/evcn/charging/fis_27rule.py": {
+          "bytes": 12436,
+          "sha256": "1d8c98d195b1414487f2ea39756cd76d993ce511e724565a930565635c301328"
+        },
+        "src/evcn/charging/fis_6rule.py": {
+          "bytes": 2632,
+          "sha256": "3186fe5ea797af53a54b1d2db5d987602840cedf11fe47e064ea84397557d050"
+        },
+        "src/evcn/charging/hierarchical.py": {
+          "bytes": 34700,
+          "sha256": "39871379babf9be7e749320145f7f4ae24fa1ec7ccdd5a79aa64679e5b874b2c"
+        },
+        "src/evcn/charging/station_selection.py": {
+          "bytes": 40451,
+          "sha256": "431775e13e44106cccfd1268a28e210e806ed0d819515cc753650f2323d48634"
+        },
+        "src/evcn/cli.py": {
+          "bytes": 6288,
+          "sha256": "651d75fee5e915904ce26ffcfb51d7a5df3fb945d38fc9cf97816ed44bc370e6"
+        },
+        "src/evcn/config.py": {
+          "bytes": 1858,
+          "sha256": "4d20d7e0fbfda53d56bea565762e8674ae6ac902c7aef70c67b52e944d73b49f"
+        },
+        "src/evcn/config_effective.py": {
+          "bytes": 8824,
+          "sha256": "888a4dff4e497a7e8b9453e0706be984b48fc7742df094b88c5c3b2ff09c1c48"
+        },
+        "src/evcn/network/__init__.py": {
+          "bytes": 521,
+          "sha256": "b8d14adf139224e4c06d3a7bb88d6104dd5ae13339956fcdf89927d4ed8786d5"
+        },
+        "src/evcn/network/berlin_builder.py": {
+          "bytes": 8391,
+          "sha256": "0c90a3f284fe554b7c3204bf94ca0bfebe2486eca864e615a243b21d7a25eee6"
+        },
+        "src/evcn/network/bpr.py": {
+          "bytes": 679,
+          "sha256": "33ce5ecb0b82e3d147d5a4b37f52eef77c59717333e4b1bed6c2cf3bcc912bb1"
+        },
+        "src/evcn/network/build_network.py": {
+          "bytes": 65880,
+          "sha256": "5644469c3ae88ab5796af8c6a4148d5fad77fd28981c0e0b28c7a8d4342b8e2f"
+        },
+        "src/evcn/network/network_source.py": {
+          "bytes": 15847,
+          "sha256": "40f1d3892196fd0a86a013fa11a07b62810d8cfb20f516be67b5646be9e8e004"
+        },
+        "src/evcn/network/operations.py": {
+          "bytes": 10083,
+          "sha256": "e65d260f2c27846c0597546e1d1ad632ccaaf8103d3886c052ccf9e1ff7e61cd"
+        },
+        "src/evcn/network/power_flow.py": {
+          "bytes": 6622,
+          "sha256": "6c8f0a93502502bf1bf9f8754891b74811fec3c9d0123c0b012faade5e277176"
+        },
+        "src/evcn/network/protection_aware.py": {
+          "bytes": 13133,
+          "sha256": "653e914d58e8814076912fd415c6d95a9df617fb8e5ccabf6a8386a6ec767dfc"
+        },
+        "src/evcn/network/relay_state.py": {
+          "bytes": 12257,
+          "sha256": "0817f77e7efb7a91708195f43e2f6fda5c3d39204f2f88de20997bf988b222f6"
+        },
+        "src/evcn/observability/__init__.py": {
+          "bytes": 1058,
+          "sha256": "a9fcbee8a443dc6c6b85e5336b0f0cc5fef0ae29fe775f365fdfce0a3ab398e1"
+        },
+        "src/evcn/observability/jsonl_observer.py": {
+          "bytes": 1356,
+          "sha256": "9b3237ec839b193786bbae609c40776f5f2ca59d9475f23c88f1fbd2cef62967"
+        },
+        "src/evcn/observability/registry.py": {
+          "bytes": 1181,
+          "sha256": "dcf2551e160cb43d38edec2c6483e57f2eaa5c16f73187d6713297f17fef3bbd"
+        },
+        "src/evcn/observability/schema.py": {
+          "bytes": 15323,
+          "sha256": "b1f328284c774b1c06b44979c663945af154b758510ed6b1277205861abf494e"
+        },
+        "src/evcn/observability/state_export.py": {
+          "bytes": 4692,
+          "sha256": "2b1f0d2605c5929cd89279b5481559bd35168a3e54cd613d5a002e5f2558c4a6"
+        },
+        "src/evcn/qos/__init__.py": {
+          "bytes": 22,
+          "sha256": "b5e5797cc053319ed359e6b840ecfec6c23f0c9216075daf5fb6b55c1de5eca4"
+        },
+        "src/evcn/qos/basic_metrics.py": {
+          "bytes": 6323,
+          "sha256": "5b9ab41b6d789eb3444c7b631b736b004c709ff913a81d7a194723fd7986912a"
+        },
+        "src/evcn/qos/causal_metrics.py": {
+          "bytes": 12541,
+          "sha256": "7fc1cefe8f1e1d2c9c61f7bdcb1a1f52745a11abd2a85a7891746c4f4a85c3be"
+        },
+        "src/evcn/qos/charging_episodes.py": {
+          "bytes": 6824,
+          "sha256": "89c9961582fb893b772a94eea88968316545c3df0ce0fc643cce99ef5b18efb4"
+        },
+        "src/evcn/qos/energy_balance.py": {
+          "bytes": 2386,
+          "sha256": "0ac979bf07a3a0c88884d21e66c9625315f8300479b83394ef55e5919b634d6c"
+        },
+        "src/evcn/qos/enhanced_metrics.py": {
+          "bytes": 5940,
+          "sha256": "380fd4ed7e9113cb2ad64c12449585356bbab19c4a316ccd23b23d2dc61b2deb"
+        },
+        "src/evcn/qos/episode_export.py": {
+          "bytes": 2931,
+          "sha256": "ccd2e5864108161a26a500ba93f2806d1c6dac11cb21cd50f8e2dccf657fc3cb"
+        },
+        "src/evcn/qos/tipping_point.py": {
+          "bytes": 3204,
+          "sha256": "b42d9201e0bc92c5799772641afda7a940ad4e0999b97df8269fb121bf572c83"
+        },
+        "src/evcn/queuing/__init__.py": {
+          "bytes": 181,
+          "sha256": "584b0468fbe5c30cd6816a692874e0c8e73d6b04d9be8e1041471122f356c368"
+        },
+        "src/evcn/queuing/erlang.py": {
+          "bytes": 2358,
+          "sha256": "b0321e66dfaff00456b37fb2d8590f38b61ae5b144cff5988d3d632f59ebba81"
+        },
+        "src/evcn/queuing/station_queue.py": {
+          "bytes": 2546,
+          "sha256": "1f857c29438eab138c97eb0498b1be21b33cb5d8e9ad6dbab86a73270209feb4"
+        },
+        "src/evcn/recovery/__init__.py": {
+          "bytes": 1290,
+          "sha256": "c8a6c4360d8b123d0a8369c42564700476135cfdffdafa4a937a5a5019a60324"
+        },
+        "src/evcn/recovery/controllers.py": {
+          "bytes": 22204,
+          "sha256": "4270454e28b2d7a3306f8a687a25032ac33fcd1844df0ef4472a9b2e29b755ff"
+        },
+        "src/evcn/recovery/interface.py": {
+          "bytes": 13310,
+          "sha256": "d143dfb156e07c32a22c371006fd81a250b9fb1fc805c2773501e652d87da46c"
+        },
+        "src/evcn/recovery/operational_state.py": {
+          "bytes": 40154,
+          "sha256": "d9f5f44c6c32c02dbdaa260581e0c2c5c98d0c05a2b042ea1247edce9ce53c5b"
+        },
+        "src/evcn/recovery/evcar_v19.py": {
+          "bytes": 51273,
+          "sha256": "52067a5138becbbc355117284f2db08b88f821198faa618ec8f6b1cfe9e6b749"
+        },
+        "src/evcn/recovery/evcar_v19d_openings.py": {
+          "bytes": 9586,
+          "sha256": "697db836e20626c4a0e71246eda19545f89bf6b185dc28bbeb9f7c4683f15f92"
+        },
+        "src/evcn/recovery/request_accounting.py": {
+          "bytes": 8883,
+          "sha256": "ed7b0416d40c99aa62ef0030f9bff371592c5c6e638523ef84cb4d9ea37e649b"
+        },
+        "src/evcn/recovery/scoring.py": {
+          "bytes": 18627,
+          "sha256": "c81e1740c13ab3880620735ba25f8279a9aa423027b57ccb8d149ecfb3a5fa73"
+        },
+        "src/evcn/recovery/v2/__init__.py": {
+          "bytes": 3478,
+          "sha256": "f1538043ff16ff3a8e74d17a62283c427d895a37a5156b6ef8f3544bef6d5575"
+        },
+        "src/evcn/recovery/v2/adaptive_fuzzy.py": {
+          "bytes": 13484,
+          "sha256": "d41b17563882accf74919c7a170e58cf58f5591fa4563488f07ac7bfe244830e"
+        },
+        "src/evcn/recovery/v2/agents.py": {
+          "bytes": 7828,
+          "sha256": "8713569daebe1c6f4050993fcae041b589ff86713b1db2d2d2fdc3a9110b8fa1"
+        },
+        "src/evcn/recovery/v2/auction_market.py": {
+          "bytes": 4535,
+          "sha256": "aefb1ca4812760d49aba7bea7fd63b5ab4900aaefa67c52f8f7632361b9f805b"
+        },
+        "src/evcn/recovery/v2/bridge.py": {
+          "bytes": 41467,
+          "sha256": "ab5f182088d8970b3eba5109a27e14c37d15b46c3f093183cca7d33037393fc0"
+        },
+        "src/evcn/recovery/v2/canonical_lyapunov.py": {
+          "bytes": 15549,
+          "sha256": "457d72e9d2a4c47bd2fee8388d3eb900acc5f5c2973a575ae78c3e3f906c81a8"
+        },
+        "src/evcn/recovery/v2/distributed_mpc.py": {
+          "bytes": 5796,
+          "sha256": "039975e489a8ef12cdfe9f45c0b368fab138275c318d0214033b32d142d9f169"
+        },
+        "src/evcn/recovery/v2/expert_system.py": {
+          "bytes": 11540,
+          "sha256": "d8fa059378cb0d62c021e963bd4024375a259390953f6a0f38f5d925d4a25f97"
+        },
+        "src/evcn/recovery/v2/full/__init__.py": {
+          "bytes": 606,
+          "sha256": "ebd0e717da6baee1f9102ce1b9b7ee39cc8aa3889314502e8597d2ee4a8b4b6d"
+        },
+        "src/evcn/recovery/v2/full/artifacts/ls2_same_seed_normal_percentiles.csv": {
+          "bytes": 2965,
+          "sha256": "5417f7657e7458e992c813ac66f36d996c0fcb99674463800ea585363001122a"
+        },
+        "src/evcn/recovery/v2/full/artifacts/nsga2_policy_v3.json": {
+          "bytes": 891,
+          "sha256": "2c0b9473d74740640093942ce66e9d32b1bd899c68234d99f483964e649698ff"
+        },
+        "src/evcn/recovery/v2/full/artifacts/per_district_thresholds.json": {
+          "bytes": 671,
+          "sha256": "cc7aa1279c163104723f20e6746220cbbc8f4469e78f33e7bed48bd93660dbf6"
+        },
+        "src/evcn/recovery/v2/full/artifacts/same_seed_operational_boundaries.json": {
+          "bytes": 7226,
+          "sha256": "b1b8b1720e9df61790587201203dbde7317821245d840372fb79a7f62923df75"
+        },
+        "src/evcn/recovery/v2/full/auction_clearing.py": {
+          "bytes": 19828,
+          "sha256": "1c6448dd689a1f714ec26af3a8bd1c6c36335e72d9df055d9ceee0079277c818"
+        },
+        "src/evcn/recovery/v2/full/common.py": {
+          "bytes": 6233,
+          "sha256": "ed6d75f9a10073e87093c58ac56d63ea95f186a40291ab9859ab04dd11e13a90"
+        },
+        "src/evcn/recovery/v2/full/distributed_mpc_admm.py": {
+          "bytes": 31535,
+          "sha256": "32bc9fdd82ce41f0f1fd53e56b745385ebfd13e9196392ecd4f27d5b5f41935e"
+        },
+        "src/evcn/recovery/v2/full/nsga2_offline.py": {
+          "bytes": 11373,
+          "sha256": "675a59ed74c273e7dfdc344649ec145cdda20d0e02ac2bda3897629b11ce9482"
+        },
+        "src/evcn/recovery/v2/full/rolling_horizon_full.py": {
+          "bytes": 20676,
+          "sha256": "72e38f05d9e9b7cca82adab88a3ba64ca841ee4866efef9dce4d8095f0410a3d"
+        },
+        "src/evcn/recovery/v2/lyapunov.py": {
+          "bytes": 10908,
+          "sha256": "ab2d321abb49bd7781d8128c28de8c6466233209615989f29bd896ce827caf2e"
+        },
+        "src/evcn/recovery/v2/nsga2_static.py": {
+          "bytes": 3889,
+          "sha256": "0e8871973818595189a8476074899f6cbe0c8b59ed9b87d5ffe3facc64dc0aaf"
+        },
+        "src/evcn/recovery/v2/rolling_horizon.py": {
+          "bytes": 5592,
+          "sha256": "e4e77ea4a5030b5c8072cc94d9e0a2570d2e00b68020882f945099cd3a3f58eb"
+        },
+        "src/evcn/simulation/__init__.py": {
+          "bytes": 29,
+          "sha256": "0b9541d065b3a03110f1181f464bb6b67cf7b0f7737715b49fb870249dab04b8"
+        },
+        "src/evcn/simulation/agent_day.py": {
+          "bytes": 600506,
+          "sha256": "437d317776a160564e37680b0655f9b9e7124f3029600ecd25cd2aed91adc23d"
+        },
+        "src/evcn/simulation/causal_driver.py": {
+          "bytes": 62779,
+          "sha256": "3bb35d9e64e9f6d18bee1ff2b5e5cb1afa429e47a87801c877a1b25fbd7ebcb8"
+        },
+        "src/evcn/simulation/causal_events.py": {
+          "bytes": 2046,
+          "sha256": "b7e769c174e6f517eea4160f632422feb9fdb0a28998742ade1f3577b4591718"
+        },
+        "src/evcn/simulation/causal_grid.py": {
+          "bytes": 80360,
+          "sha256": "e080dcb4428c2794f6b998f2493d292d77cccb6d21e1bd4ef68a2b269202bd0e"
+        },
+        "src/evcn/simulation/causal_observation.py": {
+          "bytes": 10359,
+          "sha256": "f126906e9a3de3b7a1ed0e47e84165e2e38b4f3659ce675969d8c67ccac469a1"
+        },
+        "src/evcn/simulation/causal_positions.py": {
+          "bytes": 10642,
+          "sha256": "626f072af55e2a07b235b35ce211bb5842fe2f178cde80a9ac71656fe172e698"
+        },
+        "src/evcn/simulation/causal_runtime.py": {
+          "bytes": 68873,
+          "sha256": "1b7410c4eaa13d44e03308441d1d84063f5eed3c9bc50f8175a45656b354d45e"
+        },
+        "src/evcn/simulation/gridfix10.py": {
+          "bytes": 20237,
+          "sha256": "7e0e7bd4f5c7098209596c6544268b2761aae9ea27acc3aaa69f7564751301f7"
+        },
+        "src/evcn/simulation/gridfix11.py": {
+          "bytes": 48927,
+          "sha256": "4434495a1c264979402159d33ba00c5859c2b9ae2bc8ff565a70724ae3def802"
+        },
+        "src/evcn/simulation/gridfix12.py": {
+          "bytes": 4298,
+          "sha256": "a93a93d7e4c36dd38ee592d47a742ae5ab9407ad8caf51ebbb6fc3af2f0b71ce"
+        },
+        "src/evcn/simulation/gridfix16.py": {
+          "bytes": 10831,
+          "sha256": "0f338b72618caf9880cdd0b5f19cee81069286ae1521e4b52bf02a7aaf1054cb"
+        },
+        "src/evcn/simulation/gridfix17.py": {
+          "bytes": 17407,
+          "sha256": "fdbb4d4c37a7e09c9443af537eeadf51ead3d9ced0854c065f72d48297a90bdc"
+        },
+        "src/evcn/simulation/gridfix18.py": {
+          "bytes": 4826,
+          "sha256": "b297c141647408ad5f6a8883fe76acf2fea2cd0156937d313eb5edf6b9068169"
+        },
+        "src/evcn/simulation/gridfix7.py": {
+          "bytes": 31564,
+          "sha256": "f41d7c33f8647adbeabd2a7998d9f80062288f47b19834e0cf3c09ebebaf3b51"
+        },
+        "src/evcn/simulation/gridfix8.py": {
+          "bytes": 25208,
+          "sha256": "37f7d84a003f6a52af2be9fcce8fe9f29d32c1c14a66a8f1979b383d894ee505"
+        },
+        "src/evcn/simulation/gridfix9.py": {
+          "bytes": 6048,
+          "sha256": "4aa543ce5e36767ed0d051c1878bae39027ab5bdb38e7cfab103fe7b6f0e488d"
+        },
+        "src/evcn/simulation/interval_causal_grid.py": {
+          "bytes": 7550,
+          "sha256": "1c364df900aaa8dde1cf9b32bc70b58414a13bdb7fb321195b4b5dc6b4cc8bbf"
+        },
+        "src/evcn/simulation/legacy_grid.py": {
+          "bytes": 11471,
+          "sha256": "381a99ede2430f46b79e3e850ec85c730d181fd629fd42d1064f66001ecae8d7"
+        },
+        "src/evcn/simulation/lyapunov_chronological.py": {
+          "bytes": 35653,
+          "sha256": "cd6d1ed54fae7c8be423600ee859da1821bda7a8d04d2b14d417a0eccf9ee0e1"
+        },
+        "src/evcn/simulation/master.py": {
+          "bytes": 280041,
+          "sha256": "c19460924f155becd7933dad40734c1945c883dc2affb3296f5e7494cb73092b"
+        },
+        "src/evcn/simulation/movement_routes.py": {
+          "bytes": 5663,
+          "sha256": "78e6a13d3cf56c2e25f650a73398310f6135dae692164165973aed4879367230"
+        },
+        "src/evcn/simulation/optional_control.py": {
+          "bytes": 2143,
+          "sha256": "f45918ae90e71ae8052d5cf3d463675b015ba1a3645ce44be7b3ffa32946896d"
+        },
+        "src/evcn/simulation/outage.py": {
+          "bytes": 4471,
+          "sha256": "15e4506a81df8b042211064eee7dfe0bcf6187d0b57b562d9fde0e1af240c025"
+        },
+        "src/evcn/simulation/outage_response.py": {
+          "bytes": 5131,
+          "sha256": "e5addbf3fcf32b8ff141b6f3d2bdd81eb8e5d8fc449f742bad9565b61e45f9b9"
+        },
+        "src/evcn/simulation/output_spool.py": {
+          "bytes": 17081,
+          "sha256": "2ec10fd1cd34a767af070537ecb614bbba292fce85e81582fa4a433bbc2df50d"
+        },
+        "src/evcn/simulation/evcar_activation.py": {
+          "bytes": 24850,
+          "sha256": "1e1ddf36389ec539847017d70e00cb7769883e023550f0d3f77fe296ff3c3f71"
+        },
+        "src/evcn/simulation/parallel_within.py": {
+          "bytes": 7499,
+          "sha256": "efc51d6c7554f6e640fd1d38141bad0903a93e27e791fd849efe092cc78c7ea6"
+        },
+        "src/evcn/simulation/spill.py": {
+          "bytes": 13006,
+          "sha256": "d6f6cf88b70b5aae8e654d2802ed23ba55754e2d56818c31414c4583331f2730"
+        },
+        "src/evcn/viz/__init__.py": {
+          "bytes": 324,
+          "sha256": "cf69e2b0a6d3fbc10dd1879581a6a551b674c83fa1505d15a6891e5bcbcba1f4"
+        },
+        "src/evcn/viz/bootstrap_assets.py": {
+          "bytes": 4376,
+          "sha256": "a3edae6b506debb12b508aed35a60b922341a97a6b0eb818e0f95f17fe04d55b"
+        },
+        "src/evcn/viz/enhanced/__init__.py": {
+          "bytes": 55,
+          "sha256": "d1ffd6b0bcfb3dcc6c79d626dbc6d0581073b82f7443bb7f965e8a6e4110f02a"
+        },
+        "src/evcn/viz/enhanced/case_maps.py": {
+          "bytes": 6523,
+          "sha256": "e5520b9e8d817f154931a6a93dce2652896ec5f242b6dc5fd4930e69f6da34bf"
+        },
+        "src/evcn/viz/enhanced/charging_positions.py": {
+          "bytes": 3059,
+          "sha256": "7e71673e74cb1ae64d8a615dcf13bedc319e2eb287ef39e2b07d9bd2ffb5d270"
+        },
+        "src/evcn/viz/enhanced/district_metrics.py": {
+          "bytes": 13759,
+          "sha256": "d6494c858634216c4567de668fc7749032b6fda997dae0e6baba1f396d7d2450"
+        },
+        "src/evcn/viz/enhanced/recordings.py": {
+          "bytes": 3413,
+          "sha256": "cf9f42bdd17b8b6d524ec33ae8786d17d6e457817923b3078e3b5498a181c1fb"
+        },
+        "src/evcn/viz/enhanced/server.py": {
+          "bytes": 64440,
+          "sha256": "09dd85f73f351a833b1ab87864fd5e4f5bed1718d1bb3381c62e774eaa366925"
+        },
+        "src/evcn/viz/enhanced/vehicle_positions.py": {
+          "bytes": 14476,
+          "sha256": "05bae786854f6a7e7762181dc8043d8db79da6b32cbc3f4a4253e2aa344fe0a5"
+        },
+        "src/evcn/viz/network_adapters.py": {
+          "bytes": 8170,
+          "sha256": "f26b8e3675ae09951cdf4243c6b2c1d349dde9f5b9b76f75b0e64bdc6c9f59d0"
+        },
+        "src/evcn/viz/population_validator.py": {
+          "bytes": 5206,
+          "sha256": "99a615611f04805a692d1fcb41a5b87602f3162101afb71b2f3f14cbaf50b677"
+        },
+        "src/evcn/viz/runner.py": {
+          "bytes": 16423,
+          "sha256": "a0f525389675c1c128a627dc30e44043403594df95901d532fff58044ce96aff"
+        },
+        "src/evcn/viz/sweep_manager.py": {
+          "bytes": 6272,
+          "sha256": "f2d62fa93863a29ca2dbf2b277d6173dfda5f73c04519ff431e816dc609d5cf1"
+        }
+      },
+      "overlays": []
+    }
+  }
+}

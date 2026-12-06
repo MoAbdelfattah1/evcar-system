@@ -1,0 +1,5 @@
+# source_url=https://www.gesetze-im-internet.de/stvo_2013/__3.html ; access_date=2026-04-19 ; note=speed limits from DATA_SOURCES.md section 6.3 and capacities aligned with HCM 2016
+road_context,speed_limit_kmh,capacity_vph_per_lane,note
+residential,30,1400,StVO Section 3 and RASt 06 residential context
+commercial_mixed_use,30,1600,StVO Section 3 and RASt 06 mixed-use context
+industrial_inner_urban,50,1800,StVO Section 3 and RASt 06 principal arterial context

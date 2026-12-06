@@ -1,0 +1,6 @@
+{
+ "reason": "HV(g)/HV(g-5)-1 = 4.5214e-05 < 0.01 at generation 14",
+ "generations": 15,
+ "evaluations": 300,
+ "at": "2026-10-22T17:42:26+02:00"
+}

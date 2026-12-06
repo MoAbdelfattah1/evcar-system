@@ -1,0 +1,19 @@
+{
+  "description": "Checksums of the original map of the EVCAR results dashboard: road nodes, roads, charging stations, and homes, workplaces and shops per road node with their largest counts. evcar dashboard-map compares the map it builds from the user's copy of the six district dataset with these checksums. No map positions are stored here.",
+  "checksum": "SHA-256 of the compact JSON text of each part (separators ',' and ':'), in the order of the map; for the homes, workplaces and shops per node with the keys sorted, so that their order does not matter",
+  "counts": {
+    "road_nodes": 123,
+    "roads": 436,
+    "charging_stations": 132,
+    "nodes_with_homes": 55,
+    "nodes_with_workplaces": 32,
+    "nodes_with_shops": 15
+  },
+  "parts": {
+    "nodes": "a899bc6ee30c1f2ebce1b87eacba00b1931c04f7d62b0ae14999c151177dfbce",
+    "edges": "a6dc29e5bc743f39de64a62f9247d38122f4b831e063428293bf58d0f7825da8",
+    "stations": "558125e2ad6684b7d44902ef2f0067a9fffa4425b237645211d36a2e2b5bd7d5",
+    "places": "7d542c7a2ecf0b25991e09f77c621a5630418ca554bd2d78af00bf43056860c5",
+    "places_max": "67d0e41659849313647a69d3c50e4b0d603e37720b2ebad688fe443ccb7a8d51"
+  }
+}

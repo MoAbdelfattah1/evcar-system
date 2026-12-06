@@ -1,0 +1,205 @@
+{
+ "inputs": [
+  "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/OUTPUT_NSGA_HOST_A_V19F",
+  "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/119_EVCAR_NSGA_COMBINE_KNEE_20261022_v1/inputs/EVCAR_NSGA_V19F_OUTPUT_HOST_B",
+  "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/118_EVCAR_HOST_A_CHAIN_A_TO_D_20261022_v1/B/OUTPUT_B_NSGA_SEARCH4_5"
+ ],
+ "engine_tree_sha256": "d70de4cb582b3786971f2b12f135363a5123f873cf7bd5dfd8da430663963a1a",
+ "params_sha256": "e7a41a3e5ed5b57dc35e8ef93e5fed7747cf6b87840150c4121f45bac6d2d436",
+ "test_only": false,
+ "reference_identity_check": [
+  {
+   "task_key": "NOEVCAR_D3_H024_R000042_dadec387a382623f",
+   "identical_metrics": false,
+   "machines": [
+    "<original_host>",
+    "aifri-ThinkStation-P620"
+   ]
+  },
+  {
+   "task_key": "NOEVCAR_D5_H024_R000042_6a1599f7e81c6092",
+   "identical_metrics": false,
+   "machines": [
+    "<original_host>",
+    "aifri-ThinkStation-P620"
+   ]
+  },
+  {
+   "task_key": "NORMAL_R000042_e01e789eec760581",
+   "identical_metrics": true,
+   "machines": [
+    "<original_host>",
+    "aifri-ThinkStation-P620"
+   ]
+  },
+  {
+   "task_key": "NOEVCAR_D3_H024_R000042_dadec387a382623f",
+   "identical_metrics": true,
+   "machines": [
+    "<original_host>",
+    "<original_host>"
+   ]
+  },
+  {
+   "task_key": "NOEVCAR_D5_H024_R000042_6a1599f7e81c6092",
+   "identical_metrics": true,
+   "machines": [
+    "<original_host>",
+    "<original_host>"
+   ]
+  },
+  {
+   "task_key": "NORMAL_R000042_e01e789eec760581",
+   "identical_metrics": true,
+   "machines": [
+    "<original_host>",
+    "<original_host>"
+   ]
+  }
+ ],
+ "machine_vs_canonical_objective_differences": 0,
+ "searches": {
+  "nsga_s20261101": {
+   "kind": "nsga",
+   "seed": 20261101,
+   "generations": 15,
+   "evaluations": 300,
+   "finished": {
+    "reason": "HV(g)/HV(g-5)-1 = 0.000829782 < 0.01 at generation 14",
+    "generations": 15,
+    "evaluations": 300,
+    "at": "2026-10-22T12:40:57+02:00"
+   },
+   "input": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/OUTPUT_NSGA_HOST_A_V19F"
+  },
+  "nsga_s20261102": {
+   "kind": "nsga",
+   "seed": 20261102,
+   "generations": 15,
+   "evaluations": 300,
+   "finished": {
+    "reason": "HV(g)/HV(g-5)-1 = 0.00957513 < 0.01 at generation 14",
+    "generations": 15,
+    "evaluations": 300,
+    "at": "2026-10-22T12:46:24+02:00"
+   },
+   "input": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/OUTPUT_NSGA_HOST_A_V19F"
+  },
+  "nsga_s20261103": {
+   "kind": "nsga",
+   "seed": 20261103,
+   "generations": 15,
+   "evaluations": 300,
+   "finished": {
+    "reason": "HV(g)/HV(g-5)-1 = 0.000840368 < 0.01 at generation 14",
+    "generations": 15,
+    "evaluations": 300,
+    "at": "2026-10-22T16:36:12+02:00"
+   },
+   "input": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/119_EVCAR_NSGA_COMBINE_KNEE_20261022_v1/inputs/EVCAR_NSGA_V19F_OUTPUT_HOST_B"
+  },
+  "random_s20261201": {
+   "kind": "random",
+   "seed": 20261201,
+   "generations": 15,
+   "evaluations": 300,
+   "finished": {
+    "reason": "budget of 300 evaluations reached",
+    "generations": 15,
+    "evaluations": 300,
+    "at": "2026-10-22T16:46:05+02:00"
+   },
+   "input": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/119_EVCAR_NSGA_COMBINE_KNEE_20261022_v1/inputs/EVCAR_NSGA_V19F_OUTPUT_HOST_B"
+  },
+  "random_s20261202": {
+   "kind": "random",
+   "seed": 20261202,
+   "generations": 15,
+   "evaluations": 300,
+   "finished": {
+    "reason": "budget of 300 evaluations reached",
+    "generations": 15,
+    "evaluations": 300,
+    "at": "2026-10-22T16:55:04+02:00"
+   },
+   "input": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/119_EVCAR_NSGA_COMBINE_KNEE_20261022_v1/inputs/EVCAR_NSGA_V19F_OUTPUT_HOST_B"
+  },
+  "nsga_s20261104": {
+   "kind": "nsga",
+   "seed": 20261104,
+   "generations": 15,
+   "evaluations": 300,
+   "finished": {
+    "reason": "HV(g)/HV(g-5)-1 = 0.002108 < 0.01 at generation 14",
+    "generations": 15,
+    "evaluations": 300,
+    "at": "2026-10-22T17:34:43+02:00"
+   },
+   "input": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/118_EVCAR_HOST_A_CHAIN_A_TO_D_20261022_v1/B/OUTPUT_B_NSGA_SEARCH4_5"
+  },
+  "nsga_s20261105": {
+   "kind": "nsga",
+   "seed": 20261105,
+   "generations": 15,
+   "evaluations": 300,
+   "finished": {
+    "reason": "HV(g)/HV(g-5)-1 = 4.5214e-05 < 0.01 at generation 14",
+    "generations": 15,
+    "evaluations": 300,
+    "at": "2026-10-22T17:42:26+02:00"
+   },
+   "input": "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/118_EVCAR_HOST_A_CHAIN_A_TO_D_20261022_v1/B/OUTPUT_B_NSGA_SEARCH4_5"
+  }
+ },
+ "evaluations_total": 2100,
+ "feasible_unique_nsga": 1120,
+ "front_size": 23,
+ "knee": {
+  "candidate_id": "nsga_s20261105_g004_c03",
+  "objectives": {
+   "service": -0.40780928156269874,
+   "recovery_h": 41.5
+  },
+  "decoded": {
+   "alpha_near_normal": [
+    1.0,
+    0.5,
+    0.1,
+    0.1
+   ],
+   "alpha_stressed": [
+    0.8,
+    0.7,
+    0.4,
+    0.4
+   ],
+   "openings_by_stress_level": {
+    "near_normal": 0.4,
+    "moderate": 0.0,
+    "heavy": 0.0
+   },
+   "stress_boundaries": [
+    0.66,
+    0.91
+   ],
+   "stress_measure": "relative"
+  },
+  "rule": "knee_max_distance_to_extremes"
+ },
+ "knee_at_bounds": {
+  "allowances_at_floor": [
+   "critical"
+  ],
+  "openings_at_0_or_1": [
+   "moderate",
+   "heavy"
+  ],
+  "boundaries_at_max": []
+ },
+ "weight_sensitivity_knee_kept": "5 of 16",
+ "spearman_service_recovery": -0.5243866888901644,
+ "no_evcar_point": {
+  "service": 1.0,
+  "recovery_h": 22.5
+ }
+}

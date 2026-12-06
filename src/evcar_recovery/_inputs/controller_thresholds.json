@@ -1,0 +1,8 @@
+{
+  "1": {"rconn": 0.60, "uf": 0.65, "wt_h": 0.45, "tlr": 0.855425, "nvd_abs": 0.0, "nvd_delta_reference": 0.0},
+  "2": {"rconn": 0.50, "uf": 0.67, "wt_h": 0.4666666667, "tlr": 0.718468, "nvd_abs": 0.0, "nvd_delta_reference": 0.0},
+  "3": {"rconn": 0.66, "uf": 0.73, "wt_h": 0.5333333333, "tlr": 0.855425, "nvd_abs": 0.016961, "nvd_delta_reference": 0.016961},
+  "4": {"rconn": 0.75, "uf": 0.56, "wt_h": 0.55, "tlr": 0.718468, "nvd_abs": 0.023806, "nvd_delta_reference": 0.023806},
+  "5": {"rconn": 0.71, "uf": 0.73, "wt_h": 0.4166666667, "tlr": 0.581958, "nvd_abs": 0.025416, "nvd_delta_reference": 0.025416},
+  "6": {"rconn": 0.66, "uf": 0.54, "wt_h": 0.4166666667, "tlr": 0.581958, "nvd_abs": 0.034370, "nvd_delta_reference": 0.034370}
+}

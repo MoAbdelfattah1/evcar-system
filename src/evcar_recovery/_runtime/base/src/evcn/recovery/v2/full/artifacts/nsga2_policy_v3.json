@@ -1,0 +1,46 @@
+{
+  "knee": {
+    "alpha_normal": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "alpha_outage": [
+      0.8,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "alpha_stressed": [
+      0.9,
+      0.7,
+      0.2,
+      0.2
+    ],
+    "district_weights": [
+      2.0,
+      1.9999996007183651,
+      1.9999987516801014,
+      1.9999964932730983,
+      2.0,
+      1.999998340167687
+    ],
+    "generation": 200,
+    "objectives": {
+      "backlog_mean": 0.6121447837338159,
+      "return_to_normal_backlog": 0.6121447837338159,
+      "safety_penalty": 0.0,
+      "service_delivered_mean": 0.5133333333333332,
+      "service_shortfall": 0.4866666666666668
+    }
+  },
+  "method": "NSGA-II Deb2002 style non-dominated sorting, crowding distance, tournament selection",
+  "policy_id": "nsga2_offline_v3_seed20260529",
+  "soc_classes": [
+    "critical",
+    "low",
+    "medium",
+    "high"
+  ]
+}

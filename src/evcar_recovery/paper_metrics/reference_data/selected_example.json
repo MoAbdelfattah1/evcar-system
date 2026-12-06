@@ -1,0 +1,19 @@
+{
+  "scope": "Selected BOTH result,3500EVs,seed42,D4/24h,9days,matched14-day normal. Output assertions only.",
+  "scalars": {
+    "BV1_uf_peak_pct": 538.539,
+    "REL_erlb_min_outagewin_R1": -0.458275,
+    "WT_R1_pub_q_p95": 14.408891999999998,
+    "WT_R1_pub_q_mean": 1.2894511556771633,
+    "tlr_district_max_after_onset": 0.85069,
+    "paper_system_recovery_h": 0.0
+  },
+  "recovery_confirmed": true,
+  "absolute_tolerance": 1e-12,
+  "curve_sha256": {
+    "rel": "2d0508e576d356bfd42d4e931f1204c99c2c5796d75b538e632b12b627f70340",
+    "uf": "92fa33b167caa1ab47dd2dd94a8807b04242a1a762a6650000c82966a0e80b06",
+    "wait": "ced26e190ca1f27d51bcf61165f2c75035acd124a2770f3db02ee6d0dbec088d"
+  },
+  "allowance_sha256": "237a24d480c5c579a22037b6255673216fd24aa78c0931c39b627ea22735eea6"
+}

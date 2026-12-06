@@ -1,0 +1,58 @@
+{
+  "upload_type": "software",
+  "title": "EVCAR: An Adaptive Recovery System for Electric Vehicle Charging Networks after Power Outages",
+  "description": "<p>EVCAR is a recovery system for electric vehicle charging networks during and after a power outage. It runs inside EVCN-Simulator with two kinds of agents: a Redistribution Agent, which directs public charging requests to districts that have power and free chargers, and District Charging Agents, which set how much energy each vehicle may charge so that more drivers are served. The agents apply a policy calibrated for the six district case.</p>\n<p>This record contains the EVCAR source code with the engine of EVCN-Simulator version 1.0.0 (<a href=\"https://doi.org/10.5281/zenodo.24664738\">https://doi.org/10.5281/zenodo.24664738</a>) on which it runs, documentation and tests, four examples of a 24 hour outage in district D4 (without EVCAR, with each kind of agent alone and with both) and a normal operation reference, a dashboard that shows the results in a web browser without installation, commands that recalculate the study results from the six district dataset without rerunning the simulations, and the original offline calibration package. The software contains no input data. The six district dataset (<a href=\"https://doi.org/10.5281/zenodo.24664742\">https://doi.org/10.5281/zenodo.24664742</a>) holds the case data and the EVCAR simulation results. The Supporting Data document (<a href=\"https://doi.org/10.14279/depositonce-27050\">https://doi.org/10.14279/depositonce-27050</a>) describes the case.</p>\n<p>To start, unpack <code>evcar-source.zip</code> and, with Python 3.11, run <code>python3.11 -m venv .venv</code>, <code>source .venv/bin/activate</code>, <code>python -m pip install .</code>, <code>evcar examples</code> and <code>evcar policy-example --mode both</code>. These commands need no input data. Open <code>evcar_dashboard/index.html</code> to view the results. <code>README.md</code> describes every command.</p>\n<p>Bundled third party components keep their own licences: Plotly.js (MIT) and Leaflet (BSD 2-Clause). Development repository: <a href=\"https://github.com/MoAbdelfattah1/evcar-system\">https://github.com/MoAbdelfattah1/evcar-system</a>.</p>\n<p>Please cite this software as: Mohamed Abdelfattah (2026). EVCAR: An Adaptive Recovery System for Electric Vehicle Charging Networks after Power Outages. Version 1.0.0. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24664740\">https://doi.org/10.5281/zenodo.24664740</a>.</p>\n<p>Please also cite the dataset version you used and the Supporting Data document: Mohamed Abdelfattah (2026). Electric Vehicle Charging Networks under Power Outages: Supporting Data for Coupled Traffic, Charging and Power Grid Simulation. DepositOnce. <a href=\"https://doi.org/10.14279/depositonce-27050\">https://doi.org/10.14279/depositonce-27050</a>.</p>",
+  "creators": [
+    {
+      "name": "Abdelfattah, Mohamed",
+      "affiliation": "Technische Universität Berlin",
+      "orcid": "0009-0007-9188-9923"
+    }
+  ],
+  "access_right": "open",
+  "license": "gpl-3.0-or-later",
+  "keywords": [
+    "electric vehicles",
+    "charging networks",
+    "power outages",
+    "recovery",
+    "resilience",
+    "multiagent systems",
+    "agent based simulation",
+    "Python"
+  ],
+  "version": "1.0.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "relation": "requires",
+      "identifier": "10.5281/zenodo.24664738",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "10.5281/zenodo.24664742",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "relation": "isDocumentedBy",
+      "identifier": "10.14279/depositonce-27050",
+      "scheme": "doi",
+      "resource_type": "publication-report"
+    },
+    {
+      "relation": "isDocumentedBy",
+      "identifier": "10.14279/depositonce-27054",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/MoAbdelfattah1/evcar-system",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

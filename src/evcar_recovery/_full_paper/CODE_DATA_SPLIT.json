@@ -1,0 +1,181 @@
+{
+  "created_at": "2026-11-26T04:11:26.923750+01:00",
+  "scope": "EVCAR full numerical analysis with basic plots; no full simulation or optimisation search",
+  "counts": {
+    "post_calculation_reference_assertion": 12,
+    "recorded_scientific_input": 15,
+    "numeric_input_identity_descriptor": 1
+  },
+  "files": [
+    {
+      "path": "assertions/numeric/expected/comparison/EVCAR_TABLE1_CELLS_C06I_185.csv",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 19258,
+      "sha256": "ea8da62558e13e389b92ea0963906a2ee2db106b5d89a0d62c9d36f0d36f533e"
+    },
+    {
+      "path": "assertions/numeric/expected/comparison/EVCAR_TABLE2_CELLS_C06I_185.csv",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 42617,
+      "sha256": "2722e8f7c974228bee56b10c5aa2bd964e9fb9f52022e9b5554f708f0d35a5aa"
+    },
+    {
+      "path": "assertions/numeric/expected/comparison/EVCAR_TABLES_PER_RUN_C06I_185.csv",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 162939,
+      "sha256": "abcd44fdf678e640b23e1e818663aa8ecd5239e8964764c931df821825f6e74f"
+    },
+    {
+      "path": "assertions/numeric/expected/comparison/duration_figure_values.csv",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 2268,
+      "sha256": "7d4eef82dd4eadb5dde1e9f5e923d6574461194378e9a5ec478ad583b479d06c"
+    },
+    {
+      "path": "assertions/numeric/expected/comparison/results_table.tex",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 3331,
+      "sha256": "18b5ce78ee4d466ac04406d10040c24dc036714bf0434a8e7b7705a4833db5bd"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/comparison/per_condition_measures.csv",
+      "role": "recorded_scientific_input",
+      "bytes": 1360257,
+      "sha256": "39c8fddde2bcef701fea46765f276543bf95ecb63e6e1afd3bc3efdb918eb3f7"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/comparison/recovery_measures.csv",
+      "role": "recorded_scientific_input",
+      "bytes": 68268,
+      "sha256": "58daf11d3b39ee0c764b8a0426e7783b6faa2ff457455e07dcfffcfeb209bc76"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/comparison/selection.json",
+      "role": "recorded_scientific_input",
+      "bytes": 130,
+      "sha256": "e061ac65d65f259b46b338e2c917d1cc016aab642d76fed6940ea6d65f8939a6"
+    },
+    {
+      "path": "assertions/numeric/expected/calibration/AUTHOR_POLICY_c06.json",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 2997,
+      "sha256": "22a12c1790f43a26bbf1f7edec734f483eeaa1a6f36317fc6a1c40543cbbfef8"
+    },
+    {
+      "path": "assertions/numeric/expected/calibration/final_front.csv",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 16476,
+      "sha256": "78689188636f0dad7604a99c943c8ac2299e6e5b6bef8cc76d1ae5c6e978a843"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/calibration/archive_by_generation.csv",
+      "role": "recorded_scientific_input",
+      "bytes": 1356064,
+      "sha256": "62e3353bdd60697c601c079f8f85279da5a37b8eb9d14bc749f5f2ba5f1688c4"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/calibration/runs125.parquet",
+      "role": "recorded_scientific_input",
+      "bytes": 745625,
+      "sha256": "c008dee3d1d5011bb035165927edce00b1efa1bcdcdb00c762ebd813e7809b75"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/calibration/selection.json",
+      "role": "recorded_scientific_input",
+      "bytes": 339,
+      "sha256": "b9172994acb2f7647c2c0da2b567ed71341efb7f778537c73758fb6cc283ed3b"
+    },
+    {
+      "path": "assertions/numeric/expected/actions/allowance_c06i_185.csv",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 5110,
+      "sha256": "8b1da7571b2cc058ec235cf09120829ddc6be364e1fad2418929c77859b70e24"
+    },
+    {
+      "path": "assertions/numeric/expected/actions/fig_numbers_P3_FIGURE4_RA_MAP_C06IT_v7.csv",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 4748,
+      "sha256": "63c56cb8a695bcd7164a6b92f6fefb7c213c91f982455c73f4f255ba5840319e"
+    },
+    {
+      "path": "assertions/numeric/expected/actions/fig_numbers_P3_FIGURE4_RA_MAP_C06IT_v7_table.csv",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 739,
+      "sha256": "cea490ab9289c486e1adee5afbdf27d69eace20fa51fb7605f37f0ebf4c68ac7"
+    },
+    {
+      "path": "assertions/numeric/expected/actions/fig_numbers_P3_FIGURE5_DCA_MAP_C06IT_v7.csv",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 2139,
+      "sha256": "16fd21c47a309df3f4beb68372051b494bfcf3cda7f21c5668ec3b7697b2b834"
+    },
+    {
+      "path": "assertions/numeric/expected/actions/flows_c06i_185.csv",
+      "role": "post_calculation_reference_assertion",
+      "bytes": 22116,
+      "sha256": "94914f6e6839d64e3f7094578a6511053a28c59398b5dcff2d4ef9d7be837f70"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/actions/cases.json",
+      "role": "recorded_scientific_input",
+      "bytes": 1604,
+      "sha256": "09dc76bb7944e56731108d6396d24807e273241f13a26cf682d7b5cc5125536e"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/actions/runs/D4_H012/recovery_public_intentions.csv",
+      "role": "recorded_scientific_input",
+      "bytes": 2119491,
+      "sha256": "a197410e9551d2d1933145bdc09c9389ed0dc5a7522085bb2dd19c1c6213fd29"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/actions/runs/D4_H012/summary.json",
+      "role": "recorded_scientific_input",
+      "bytes": 12435,
+      "sha256": "d528a8e30a44336240d5968cf9fb268d6b5bb0d9807024b7bf6c278478906b54"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/actions/runs/D4_H024/recovery_public_intentions.csv",
+      "role": "recorded_scientific_input",
+      "bytes": 2289904,
+      "sha256": "2b299a8f37a80e9318a86228831a2f5ac02d9b649069175c29322b7787478734"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/actions/runs/D4_H024/summary.json",
+      "role": "recorded_scientific_input",
+      "bytes": 13337,
+      "sha256": "a887003da3918d34536d274cda1f3c89f5bd13317af6d7c3bbce90f771bbafa5"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/actions/runs/D4_H048/recovery_public_intentions.csv",
+      "role": "recorded_scientific_input",
+      "bytes": 3579125,
+      "sha256": "df5f888219e29156847c21b49b77f9d6337dfa71ab639ac88639daa7004a8108"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/actions/runs/D4_H048/summary.json",
+      "role": "recorded_scientific_input",
+      "bytes": 13351,
+      "sha256": "49181077fb3d04262e2649ea94250a5d17006ca28d0058b97611d7762515200d"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/actions/runs/D4_H120/recovery_public_intentions.csv",
+      "role": "recorded_scientific_input",
+      "bytes": 5650805,
+      "sha256": "0cb28a93eff4c92abfbb8060c81fd2d77daa0f12df86705175a57cc8536a99f8"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/actions/runs/D4_H120/summary.json",
+      "role": "recorded_scientific_input",
+      "bytes": 13458,
+      "sha256": "79e8296b4b41e01b880a183c6da5fabaf4a5ec3d3b576e39f8bf66ea1308063b"
+    },
+    {
+      "path": "recorded_inputs/numeric_inputs/PORTABLE_INPUT_DESCRIPTOR.json",
+      "role": "numeric_input_identity_descriptor",
+      "bytes": 4990,
+      "sha256": "29b8f5c8b20bbd061a3cc6ea7d4dddad3a560e296f907a6c4633763d1fdbd5d1"
+    }
+  ],
+  "numeric_package": "evcar_recovery reported_results all, input-profile portable-v1; matching existing source identities required",
+  "historical_path_columns": "Passive provenance only; never followed by the portable workflow"
+}

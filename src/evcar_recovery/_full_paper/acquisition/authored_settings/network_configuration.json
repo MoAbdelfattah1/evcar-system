@@ -1,0 +1,152 @@
+{
+  "network": {
+    "_length_scale_doc": "1.0 (production correct value).",
+    "anchor_weight": 0.32,
+    "border_weight": 1.0,
+    "boundary_fraction": 0.18,
+    "bpr": {
+      "alpha": 0.15,
+      "beta": 4.0
+    },
+    "cache_dir": "data/network_cache_ls2p0",
+    "district_layout_scale": 0.92,
+    "district_streets": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "districts": {
+      "1": {
+        "peak_load_mw": 20.0,
+        "pos": [
+          0.0,
+          1.1
+        ],
+        "type": "R"
+      },
+      "2": {
+        "peak_load_mw": 20.0,
+        "pos": [
+          1.4,
+          2.1
+        ],
+        "type": "I"
+      },
+      "3": {
+        "peak_load_mw": 85.0,
+        "pos": [
+          0.2,
+          -0.1
+        ],
+        "type": "I"
+      },
+      "4": {
+        "peak_load_mw": 40.0,
+        "pos": [
+          2.1,
+          0.2
+        ],
+        "type": "R"
+      },
+      "5": {
+        "peak_load_mw": 20.0,
+        "pos": [
+          1.1,
+          -1.3
+        ],
+        "type": "C"
+      },
+      "6": {
+        "peak_load_mw": 20.0,
+        "pos": [
+          2.3,
+          -1.9
+        ],
+        "type": "R"
+      }
+    },
+    "fixed_chargers_by_district": {
+      "1": 225,
+      "2": 275,
+      "3": 255,
+      "4": 385,
+      "5": 250,
+      "6": 210
+    },
+    "length_scale": 2.0,
+    "max_shared_nodes_per_border": 4,
+    "min_unique_station_nodes_per_district": 12,
+    "road_capacity_source": "data/sources/HCM_2016_capacity_by_road_type.csv",
+    "road_speed_source": "data/sources/german_road_standards.csv",
+    "road_type_mapping": {
+      "C": {
+        "capacity_context": "urban_mixed_use_arterial_commercial",
+        "speed_context": "commercial_mixed_use"
+      },
+      "I": {
+        "capacity_context": "urban_principal_arterial_industrial",
+        "speed_context": "industrial_inner_urban"
+      },
+      "R": {
+        "capacity_context": "urban_collector_residential",
+        "speed_context": "residential"
+      }
+    },
+    "sioux_falls_dir": "data/sources/siouxfalls",
+    "station_placement": {
+      "node_score_weight": 0.55,
+      "note": "F-17: accessibility vs coverage blend; weights must sum to 1.0. Source: A-57 assumption-register-draft.",
+      "spread_score_weight": 0.45
+    },
+    "station_siting": {
+      "max_chargers_per_station": 10,
+      "min_chargers_per_station": 4,
+      "target_avg_chargers_per_station": 7.0
+    },
+    "verification": {
+      "district_center_nodes": {
+        "1": 10,
+        "2": 38,
+        "3": 50,
+        "4": 76,
+        "5": 89,
+        "6": 115
+      },
+      "expected_edge_count": 436,
+      "expected_node_count": 123,
+      "expected_station_count": 228,
+      "representative_route": {
+        "destination": 76,
+        "origin": 10
+      }
+    }
+  },
+  "metadata": {
+    "seed": 42
+  }
+}

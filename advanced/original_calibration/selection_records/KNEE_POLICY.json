@@ -1,0 +1,131 @@
+{
+ "schema": "evcar_nsga_policy_v1",
+ "policy_id": "EVCAR_NSGA_KNEE_a2ee0ca71a63",
+ "acceptance_status": "calibration_knee_unvalidated",
+ "phenotype_sha256": "a2ee0ca71a63f52be8647a2a8238ca071a5e7cac584fabe104689dbb36b37f0d",
+ "decoded": {
+  "alpha_near_normal": [
+   1.0,
+   0.5,
+   0.1,
+   0.1
+  ],
+  "alpha_stressed": [
+   0.8,
+   0.7,
+   0.4,
+   0.4
+  ],
+  "openings_by_stress_level": {
+   "near_normal": 0.4,
+   "moderate": 0.0,
+   "heavy": 0.0
+  },
+  "stress_boundaries": [
+   0.66,
+   0.91
+  ],
+  "stress_measure": "relative"
+ },
+ "provenance": {
+  "rule": "knee_max_distance_to_extremes",
+  "candidate_id": "nsga_s20261105_g004_c03",
+  "search": "nsga_s20261105",
+  "generation": 4,
+  "genes": [
+   0.9505281485794884,
+   0.06840005465662696,
+   0.03462331684384928,
+   0.02485836825677111,
+   0.2915819593162538,
+   0.44065539686571775,
+   0.3272218088973843,
+   0.6951893498552103,
+   0.4306358667076075,
+   0.0761355495444286,
+   0.23210472593552886,
+   0.6569914694853471,
+   0.73720891635533
+  ],
+  "objectives": {
+   "service": -0.40780928156269874,
+   "recovery_h": 41.5
+  },
+  "engine_tree_sha256": "d70de4cb582b3786971f2b12f135363a5123f873cf7bd5dfd8da430663963a1a",
+  "params_sha256": "e7a41a3e5ed5b57dc35e8ef93e5fed7747cf6b87840150c4121f45bac6d2d436",
+  "front_size": 23,
+  "combined_from": [
+   "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/117_EVCAR_NSGA_DELIVERY_V19F_20261022_v1/OUTPUT_NSGA_HOST_A_V19F",
+   "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/119_EVCAR_NSGA_COMBINE_KNEE_20261022_v1/inputs/EVCAR_NSGA_V19F_OUTPUT_HOST_B",
+   "<original_project_folder>/LATEST_PAPERS_JUNE_JULY_2026/04_EVCAR_System/118_EVCAR_HOST_A_CHAIN_A_TO_D_20261022_v1/B/OUTPUT_B_NSGA_SEARCH4_5"
+  ],
+  "test_only": false
+ },
+ "knee": {
+  "alpha_normal": [
+   1.0,
+   0.5,
+   0.1,
+   0.1
+  ],
+  "alpha_stressed": [
+   0.8,
+   0.7,
+   0.4,
+   0.4
+  ],
+  "alpha_outage": [
+   0.8,
+   0.7,
+   0.4,
+   0.4
+  ],
+  "district_weights_by_soc_class": {
+   "critical": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "low": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "medium": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "high": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "evcar_nsga": {
+   "hook_version": "evcar_nsga_hook_v1",
+   "stress_boundaries": [
+    0.66,
+    0.91
+   ],
+   "openings_by_stress_level": {
+    "near_normal": 0.4,
+    "moderate": 0.0,
+    "heavy": 0.0
+   },
+   "stress_measure": "relative"
+  }
+ }
+}

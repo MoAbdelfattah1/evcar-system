@@ -1,0 +1,110 @@
+{
+ "sessions": [
+  {
+   "started_at": "2026-10-22T09:58:39+02:00",
+   "host": "aifri-ThinkStation-P620",
+   "platform": "Linux-6.5.0-15-generic-x86_64-with-glibc2.35",
+   "python": "<python_environment>/bin/python",
+   "argv": [
+    "<second_original_home>/P3_TRANSFER_20261022/v3/bundle/nsga/code/evcar_nsga_calibrate.py",
+    "run",
+    "--machine",
+    "host_b",
+    "--engine",
+    "<second_original_home>/P3_TRANSFER_20261022/v3/bundle/engine",
+    "--expect-engine-sha256",
+    "d70de4cb582b3786971f2b12f135363a5123f873cf7bd5dfd8da430663963a1a",
+    "--lines",
+    "<second_original_home>/P3_TRANSFER_20261022/v3/bundle/lines/normal_lines_FINAL_V19E_from_N_week1.json",
+    "--lines-sha256",
+    "31bfbc19ebc0edb07a37dbf8cd16fd6d6cff99ca1926b44d045647b68ae48fc3",
+    "--params",
+    "<second_original_home>/P3_TRANSFER_20261022/v3/bundle/nsga/configs/calibration_parameters_V19F_TAIL12_20261022.json",
+    "--python",
+    "<python_environment>/bin/python",
+    "--min-free-gib",
+    "25",
+    "--output-root",
+    "<second_original_home>/P3_TRANSFER_20261022/v3/EVCAR_NSGA_V19F_OUTPUT_HOST_B",
+    "--parallel",
+    "20",
+    "--plan",
+    "<second_original_home>/P3_TRANSFER_20261022/v3/bundle/nsga/configs/machine_plan_v3_20261022.json"
+   ],
+   "plan": {
+    "nsga_seeds": [
+     20261103
+    ],
+    "random_seeds": [
+     20261201,
+     20261202
+    ]
+   },
+   "smoke": false,
+   "hook": {
+    "module_hook_version": "evcar_nsga_hook_v1",
+    "checks": [
+     {
+      "score": 0.1,
+      "level": "near_normal",
+      "expected_level": "near_normal",
+      "opening": 1.0,
+      "expected_opening": 1.0,
+      "da_alpha_medium": 0.9,
+      "expected_da": 0.9,
+      "pass": true
+     },
+     {
+      "score": 0.35,
+      "level": "moderate",
+      "expected_level": "moderate",
+      "opening": 0.5,
+      "expected_opening": 0.5,
+      "da_alpha_medium": 0.4,
+      "expected_da": 0.4,
+      "pass": true
+     },
+     {
+      "score": 0.7,
+      "level": "heavy",
+      "expected_level": "heavy",
+      "opening": 0.2,
+      "expected_opening": 0.2,
+      "da_alpha_medium": 0.4,
+      "expected_da": 0.4,
+      "pass": true
+     },
+     {
+      "opening_without_relative": "raises (fail closed)"
+     },
+     {
+      "da_without_relative": "raises (fail closed)"
+     },
+     {
+      "v19e_wiring_present": true
+     }
+    ],
+    "ok": true,
+    "measure": "relative",
+    "detail": "pass"
+   }
+  }
+ ],
+ "package": "<second_original_home>/P3_TRANSFER_20261022/v3/bundle/nsga",
+ "engine": "<second_original_home>/P3_TRANSFER_20261022/v3/bundle/engine",
+ "engine_tree_sha256": "d70de4cb582b3786971f2b12f135363a5123f873cf7bd5dfd8da430663963a1a",
+ "engine_py_files": 115,
+ "lines": "<second_original_home>/P3_TRANSFER_20261022/v3/bundle/lines/normal_lines_FINAL_V19E_from_N_week1.json",
+ "lines_sha256": "31bfbc19ebc0edb07a37dbf8cd16fd6d6cff99ca1926b44d045647b68ae48fc3",
+ "thresholds": "<second_original_home>/P3_TRANSFER_20261022/v3/bundle/nsga/inputs/controller_thresholds_WG_CORRECTED_seed42.json",
+ "thresholds_sha256": "bac4cc6c6798efe99c3ef1d4d32d1a0a76f9f5d5d554aac08c8fdf4b1e45f944",
+ "templates_sha256": {
+  "NORMAL": "c4d686b590df0166e9f6dfc86f5d10d497715331aa42010df26ed0ff57c0787f",
+  "NO_EVCAR": "7dce21d3bc39b17c94954cb33b23490b94537aaf1fdbfb775b8e64ed7bcd7bfb",
+  "CONTROLLER": "6f2eeb25964d7959f9b60d0b291b0eef15b82bdd7bb8f1ac65ac431eb63b4ff5"
+ },
+ "params": "<second_original_home>/P3_TRANSFER_20261022/v3/bundle/nsga/configs/calibration_parameters_V19F_TAIL12_20261022.json",
+ "params_sha256": "e7a41a3e5ed5b57dc35e8ef93e5fed7747cf6b87840150c4121f45bac6d2d436",
+ "machine": "host_b",
+ "test_only": false
+}

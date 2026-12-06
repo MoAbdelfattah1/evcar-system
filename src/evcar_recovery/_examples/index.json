@@ -1,0 +1,67 @@
+[
+  {
+    "id": "without-evcar",
+    "mode": "neither",
+    "location": "D4",
+    "duration_h": 24,
+    "seed": 42,
+    "days": 9,
+    "runtime": "reference",
+    "policy": null,
+    "settings_file": "without-evcar.json",
+    "label": "Without EVCAR",
+    "example_scope": "D4 power outage lasting 24 hours"
+  },
+  {
+    "id": "redistribution",
+    "mode": "redistribution",
+    "location": "D4",
+    "duration_h": 24,
+    "seed": 42,
+    "days": 9,
+    "runtime": "coordinated",
+    "policy": "selected_redistribution.json",
+    "settings_file": "redistribution.json",
+    "label": "Redistribution Agent only",
+    "example_scope": "D4 power outage lasting 24 hours"
+  },
+  {
+    "id": "charging",
+    "mode": "charging",
+    "location": "D4",
+    "duration_h": 24,
+    "seed": 42,
+    "days": 9,
+    "runtime": "charging",
+    "policy": "selected_charging.json",
+    "settings_file": "charging.json",
+    "label": "District Charging Agents only",
+    "example_scope": "D4 power outage lasting 24 hours"
+  },
+  {
+    "id": "both",
+    "mode": "both",
+    "location": "D4",
+    "duration_h": 24,
+    "seed": 42,
+    "days": 9,
+    "runtime": "coordinated",
+    "policy": "selected_joint.json",
+    "settings_file": "both.json",
+    "label": "Both agents together",
+    "example_scope": "D4 power outage lasting 24 hours"
+  },
+  {
+    "id": "normal",
+    "label": "Normal operation reference",
+    "mode": "neither",
+    "location": "all six districts",
+    "duration_h": 0,
+    "seed": 42,
+    "days": 14,
+    "runtime": "reference",
+    "policy": null,
+    "settings_file": "normal.json",
+    "example_scope": "Recorded normal operation without a power outage"
+  }
+]

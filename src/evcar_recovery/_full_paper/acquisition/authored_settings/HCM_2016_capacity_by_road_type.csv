@@ -1,0 +1,5 @@
+# source_url=https://www.trb.org/Main/Blurbs/175169.aspx ; access_date=2026-04-19 ; note=standard HCM 2016 Chapter 18 values recorded in DATA_SOURCES.md section 4.1
+road_type,capacity_vph_per_lane,citation
+urban_collector_residential,1400,HCM 2016 Chapter 18 urban collector
+urban_mixed_use_arterial_commercial,1600,HCM 2016 Chapter 18 mixed-use arterial
+urban_principal_arterial_industrial,1800,HCM 2016 Chapter 18 principal arterial

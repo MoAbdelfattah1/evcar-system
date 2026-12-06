@@ -1,0 +1,184 @@
+{
+  "schema": "evcn-recorded-display-native-acquisition-v1",
+  "recorded_utc": "2026-11-26T03:25:27.351759+00:00",
+  "scope": "Only the nine listed display tables; not an engine-input or general hash-bypass profile",
+  "native_sources": [
+    {
+      "file": "SiouxFalls_flow.tntp",
+      "bytes": 3523,
+      "sha256": "5d0b83a22ecc3ce79dabb2b2972162b78c5eda571dcb5b3687429d8397654fee"
+    },
+    {
+      "file": "SiouxFalls_net.tntp",
+      "bytes": 3136,
+      "sha256": "ace99b24cec69c273ff0cf3d6d074110177f0cc0ae24b0c7a9f4f4cb5e27635c"
+    },
+    {
+      "file": "SiouxFalls_node.tntp",
+      "bytes": 719,
+      "sha256": "91c0b954dcfc6f6f08f48de1ce9d245261f5188a33aef76acf3ce1fff0809969"
+    },
+    {
+      "file": "SiouxFalls_trips.tntp",
+      "bytes": 10859,
+      "sha256": "56f9566857f3f66730fd5c4232258d7ee3ac2931a476526331afd062f4958de7"
+    }
+  ],
+  "native_source_base_url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/master/SiouxFalls/",
+  "source_use_notice": "https://github.com/bstabler/TransportationNetworks#license",
+  "unique_tables": {
+    "district_links.csv": {
+      "columns": [
+        "init_node",
+        "term_node",
+        "district_id",
+        "district_type",
+        "length_km",
+        "free_flow_time_h",
+        "lanes",
+        "capacity_vph",
+        "total_capacity_vph",
+        "speed_limit_kmh",
+        "is_interdistrict",
+        "district_membership",
+        "bpr_alpha",
+        "bpr_beta"
+      ],
+      "rows": 436,
+      "non_coordinate_sha256": "feb6cb93729ec327fc3060503d5a41acc09a6e5256ae908ae634e1fc097302b6",
+      "coordinate_12dp_canonical_sha256": "feb6cb93729ec327fc3060503d5a41acc09a6e5256ae908ae634e1fc097302b6",
+      "retained_sha256": "521a539c1da198c617e48636535c4902f28443c42d0222fd5a67f491c65236e2",
+      "source_acquired_sha256": "521a539c1da198c617e48636535c4902f28443c42d0222fd5a67f491c65236e2",
+      "coordinate_maximum_absolute_difference": 0
+    },
+    "district_nodes.csv": {
+      "columns": [
+        "node",
+        "district_id",
+        "districts",
+        "district_count",
+        "district_type",
+        "original_node",
+        "original_nodes",
+        "x",
+        "y",
+        "peak_load_mw",
+        "activity_weight",
+        "station_score",
+        "gateway_degree",
+        "is_shared_border",
+        "is_station",
+        "num_chargers",
+        "station_count",
+        "is_district_center"
+      ],
+      "rows": 123,
+      "non_coordinate_sha256": "1e20be5eec8c0601e15e2a354bd71d62136421ab768bb048e7bd4bb85b2d9645",
+      "coordinate_12dp_canonical_sha256": "1734f1e258621f3951b5455b74fc1f09bea1cf07315f79aaf4c6070b602a559d",
+      "retained_sha256": "211b53bd85e4d7e651d258c31fe3540c37f3b005b033d39034cced4d916c501a",
+      "source_acquired_sha256": "24346be6f74b79f35c1f1dea196862d7b69fbdf7577f8a9d3951ffabeff95c9f",
+      "coordinate_maximum_absolute_difference": 1.942890293094024e-16
+    },
+    "district_stations.csv": {
+      "columns": [
+        "station_id",
+        "node",
+        "district_id",
+        "district_type",
+        "original_node",
+        "num_chargers",
+        "x",
+        "y",
+        "station_score",
+        "gateway_degree"
+      ],
+      "rows": 228,
+      "non_coordinate_sha256": "eae6608c8fcbf0d1058b53eed1443d1d7d6c4fa54240516b5240f26445c4f61d",
+      "coordinate_12dp_canonical_sha256": "cb3d533b11a1d7172a928964d1db7a29574d24a4cf350fa5fd5dc797879585e1",
+      "retained_sha256": "4ffe9502005836ccb49e1c3df2133e9a02d26eb8d5b2338e5d5478283b51351c",
+      "source_acquired_sha256": "e838d84d85d895f0d48bd4aa25acdc44e4e6e62f3e986d8809bd6bbac032572a",
+      "coordinate_maximum_absolute_difference": 1.942890293094024e-16
+    }
+  },
+  "members": [
+    {
+      "component": "Simulator six_district_recorded_data",
+      "relative_path": "recorded_inputs/EVCN_RUNS/EVCN_RUNPACK_20261003/engine/data/network_cache_ls2p0/district_links.csv",
+      "reconstructed_file": "district_links.csv",
+      "retained_sha256": "521a539c1da198c617e48636535c4902f28443c42d0222fd5a67f491c65236e2",
+      "source_acquired_sha256": "521a539c1da198c617e48636535c4902f28443c42d0222fd5a67f491c65236e2"
+    },
+    {
+      "component": "Simulator six_district_recorded_data",
+      "relative_path": "recorded_inputs/EVCN_RUNS/EVCN_RUNPACK_20261003/engine/data/network_cache_ls2p0/district_nodes.csv",
+      "reconstructed_file": "district_nodes.csv",
+      "retained_sha256": "211b53bd85e4d7e651d258c31fe3540c37f3b005b033d39034cced4d916c501a",
+      "source_acquired_sha256": "24346be6f74b79f35c1f1dea196862d7b69fbdf7577f8a9d3951ffabeff95c9f"
+    },
+    {
+      "component": "Simulator six_district_recorded_data",
+      "relative_path": "recorded_inputs/EVCN_RUNS/EVCN_RUNPACK_20261003/engine/data/network_cache_ls2p0/district_stations.csv",
+      "reconstructed_file": "district_stations.csv",
+      "retained_sha256": "4ffe9502005836ccb49e1c3df2133e9a02d26eb8d5b2338e5d5478283b51351c",
+      "source_acquired_sha256": "e838d84d85d895f0d48bd4aa25acdc44e4e6e62f3e986d8809bd6bbac032572a"
+    },
+    {
+      "component": "EVCAR available full-paper stage",
+      "relative_path": "recorded_inputs/artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig4/data/network/district_links.csv",
+      "reconstructed_file": "district_links.csv",
+      "retained_sha256": "521a539c1da198c617e48636535c4902f28443c42d0222fd5a67f491c65236e2",
+      "source_acquired_sha256": "521a539c1da198c617e48636535c4902f28443c42d0222fd5a67f491c65236e2"
+    },
+    {
+      "component": "EVCAR available full-paper stage",
+      "relative_path": "recorded_inputs/artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig4/data/network/district_nodes.csv",
+      "reconstructed_file": "district_nodes.csv",
+      "retained_sha256": "211b53bd85e4d7e651d258c31fe3540c37f3b005b033d39034cced4d916c501a",
+      "source_acquired_sha256": "24346be6f74b79f35c1f1dea196862d7b69fbdf7577f8a9d3951ffabeff95c9f"
+    },
+    {
+      "component": "EVCAR available full-paper stage",
+      "relative_path": "recorded_inputs/artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig56/data/network/district_links.csv",
+      "reconstructed_file": "district_links.csv",
+      "retained_sha256": "521a539c1da198c617e48636535c4902f28443c42d0222fd5a67f491c65236e2",
+      "source_acquired_sha256": "521a539c1da198c617e48636535c4902f28443c42d0222fd5a67f491c65236e2"
+    },
+    {
+      "component": "EVCAR available full-paper stage",
+      "relative_path": "recorded_inputs/artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig56/data/network/district_nodes.csv",
+      "reconstructed_file": "district_nodes.csv",
+      "retained_sha256": "211b53bd85e4d7e651d258c31fe3540c37f3b005b033d39034cced4d916c501a",
+      "source_acquired_sha256": "24346be6f74b79f35c1f1dea196862d7b69fbdf7577f8a9d3951ffabeff95c9f"
+    },
+    {
+      "component": "EVCAR available full-paper stage",
+      "relative_path": "recorded_inputs/artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig4/data/network/district_stations.csv",
+      "reconstructed_file": "district_stations.csv",
+      "retained_sha256": "4ffe9502005836ccb49e1c3df2133e9a02d26eb8d5b2338e5d5478283b51351c",
+      "source_acquired_sha256": "e838d84d85d895f0d48bd4aa25acdc44e4e6e62f3e986d8809bd6bbac032572a"
+    },
+    {
+      "component": "EVCAR available full-paper stage",
+      "relative_path": "recorded_inputs/artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig56/data/network/district_stations.csv",
+      "reconstructed_file": "district_stations.csv",
+      "retained_sha256": "4ffe9502005836ccb49e1c3df2133e9a02d26eb8d5b2338e5d5478283b51351c",
+      "source_acquired_sha256": "e838d84d85d895f0d48bd4aa25acdc44e4e6e62f3e986d8809bd6bbac032572a"
+    }
+  ],
+  "acceptance": "Exact recorded original identity remains default. Optional source-acquired-tntp-v1 accepts only the exact documented alternate hashes and schema/noncoordinate/canonical assertions. The helper does not accept arbitrary canonical-only matches.",
+  "coordinate_explanation": "Original least-squares layout can differ at floating-point last bits across numerical backends; native source values, authored inputs and original constructor are unchanged. No coordinates or target-driven corrections are stored in this certificate.",
+  "public_distribution_exclusions": [
+    "Native Sioux Falls source tables",
+    "Nine retained or locally reconstructed derived display CSVs",
+    "Private coordinate-cell comparison and render-check workspaces"
+  ],
+  "public_code_components": [
+    "acquire_native.py",
+    "prepare_display_network.py",
+    "verify_display_tables.py",
+    "DISPLAY_TABLE_CERTIFICATE.json",
+    "authored_settings/",
+    "vendor/evcn/"
+  ],
+  "software_notice": "Carry the matching authored software source licence through the parent release. This metadata does not grant a new data licence."
+}

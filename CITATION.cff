@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software version you used, using these metadata, and EVCN-Simulator, on which it runs."
+type: software
+title: "EVCAR: An Adaptive Recovery System for Electric Vehicle Charging Networks after Power Outages"
+version: "1.0.0"
+doi: "10.5281/zenodo.24664740"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/MoAbdelfattah1/evcar-system"
+url: "https://github.com/MoAbdelfattah1/evcar-system"
+authors:
+  - family-names: Abdelfattah
+    given-names: Mohamed
+    email: m.abdelfattah.ibrahim.mohamed@tu-berlin.de
+    affiliation: "Technische Universität Berlin"
+    orcid: "https://orcid.org/0009-0007-9188-9923"
+keywords:
+  - electric vehicles
+  - charging networks
+  - charging infrastructure
+  - power outages
+  - recovery
+  - resilience
+  - multiagent systems
+abstract: "Recovery system for electric vehicle charging networks during and after a power outage. It runs inside EVCN-Simulator with a Redistribution Agent, which directs public charging requests to districts with power and free chargers, and District Charging Agents, which set how much energy each vehicle may charge so that more drivers are served. The release contains the paper examples, the saved policy, a results dashboard and commands that recalculate the study results from saved simulation results."
+references:
+  - type: software
+    authors:
+      - family-names: Abdelfattah
+        given-names: Mohamed
+        orcid: "https://orcid.org/0009-0007-9188-9923"
+    title: "EVCN-Simulator: An Agent Based Simulator for Electric Vehicle Charging Networks under Power Outages"
+    version: "1.0.0"
+    doi: "10.5281/zenodo.24664738"
+    repository-code: "https://github.com/MoAbdelfattah1/evcn-simulator"

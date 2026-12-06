@@ -1,0 +1,47 @@
+{
+  "schema": "evcar_reported_source_provenance_v1",
+  "comparison_original_sources": [
+    {
+      "filename": "common147_185.py",
+      "sha256": "aca6c1da146763d16acbe9a78e8541b1c8b6ddaac49f57e5ca71b7a6f0577b88",
+      "bytes": 6363
+    },
+    {
+      "filename": "data147_185.py",
+      "sha256": "0f2897ea2444d5eb62e92441416fcef9216c1664c5942e159062d77e444de33a",
+      "bytes": 6806
+    },
+    {
+      "filename": "final_table1_185.py",
+      "sha256": "7cfc86551a6e3c4be96d1b886ea9fce915be651ae06045e2cdb37c1d1f35773e",
+      "bytes": 6691
+    },
+    {
+      "filename": "fig3style_v7.py",
+      "sha256": "97aafa57f2dc05015c51f7f9bd592642eb31037b849918277a338f9c5c89509f",
+      "bytes": 15345
+    },
+    {
+      "filename": "fig2_durations_v9.py",
+      "sha256": "0efd36ce0ee96cb2274c3173e78749fe2be89d70cb5656088a80c15ab08fa246",
+      "bytes": 11561
+    },
+    {
+      "filename": "seeds72.py",
+      "sha256": "1ff13acb26e09e1681317a158bbf87ef5f661b3aa65b69f4735b4b2a5301e923",
+      "bytes": 10834
+    },
+    {
+      "filename": "exhibits72.py",
+      "sha256": "4a8e9e7eb6acee0fb152e1000f9b18ac19a13f08282e052bd3bd03c6cf367618",
+      "bytes": 49382
+    }
+  ],
+  "comparison_scope": "Original aggregate, eligibility, half-up rounding, dash/bold and duration-figure rules; path binding and reference assertions are separate.",
+  "calibration_scope": "Original 2100-row archive calculation; selected author policy nsga_s20261102_g014_c06; automatic knee is not selected.",
+  "actions_scope": "Original actions.py filters, counts, allocations and display calculations, unchanged from rc5.",
+  "native_scope": "Original source185/prep185 measurements, original three normal identities, original CSV write/read stages; explicitly matched retained or source-bound fresh records.",
+  "expected_values": "Read after numerical calculation as assertions only.",
+  "physical_runtime": "Existing rc5 runtime and policy bytes are preserved.",
+  "advanced_source": "Source-only original_calibration snapshot; producing parameters and default package settings are distinguished; no training execution claimed."
+}

@@ -1,0 +1,11 @@
+{
+  "engine_normal_lines.json": "31bfbc19ebc0edb07a37dbf8cd16fd6d6cff99ca1926b44d045647b68ae48fc3",
+  "lines_check.csv": "a037b6ecab651d7f9c62d3341dff4e314336a2c86410df4565a12a0f13b1a323",
+  "lines_envelope.json": "0d4f0f758ca0c6441d951089a4a6307244cb268ecc80fa6eb88380809cffd43d",
+  "windows/normal_seed42_21days.parquet": "6acb9f063bae48e6d4b49afe7ec444e98c80abf7589db9a98c573890a1369b9e",
+  "windows/normal_seed300042_14days.parquet": "e14d482b6fc5a36e558c5a47be915362c9a66206c6a5b84beb3daa5fa94c1670",
+  "windows/normal_seed200042_14days.parquet": "5584e27044af7a96302c25d9369ea9c25b8dc3bddba8174a69478e1faa3e1289",
+  "windows/normal_seed100042_14days.parquet": "1f0bd25011502abccd4a33b1d077e2990b403ac82e083c0718764482d317420a",
+  "windows/normal_seed400042_14days.parquet": "efdd0dea12282c17252044c203e631617bc755827b801161f2870dace5d14c50",
+  "windows/normal_seed42_14days.parquet": "7f1202993f2dd1bba8d0782758df028c2767274cbc9a3f18fd2a9898196d0f7c"
+}

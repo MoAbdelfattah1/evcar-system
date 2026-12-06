@@ -1,0 +1,18 @@
+{
+  "name": "source-acquired-tntp-v1",
+  "default_changed": false,
+  "scope": "Only the six acquired network display files for original Figures5\u20137; all other recorded scientific inputs retain the exact baseline hash.",
+  "allowed_sha256_overrides": {
+    "artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig4/data/network/district_links.csv": "521a539c1da198c617e48636535c4902f28443c42d0222fd5a67f491c65236e2",
+    "artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig4/data/network/district_nodes.csv": "24346be6f74b79f35c1f1dea196862d7b69fbdf7577f8a9d3951ffabeff95c9f",
+    "artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig4/data/network/district_stations.csv": "e838d84d85d895f0d48bd4aa25acdc44e4e6e62f3e986d8809bd6bbac032572a",
+    "artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig56/data/network/district_links.csv": "521a539c1da198c617e48636535c4902f28443c42d0222fd5a67f491c65236e2",
+    "artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig56/data/network/district_nodes.csv": "24346be6f74b79f35c1f1dea196862d7b69fbdf7577f8a9d3951ffabeff95c9f",
+    "artwork_observations/04_EVCAR_System/185_EVCAR_PACKAGE_C06_INFORMATION_TOPUP_20261027_v1/builds/C06IT_v8/fig56/data/network/district_stations.csv": "e838d84d85d895f0d48bd4aa25acdc44e4e6e62f3e986d8809bd6bbac032572a"
+  },
+  "original_nodes_sha256": "211b53bd85e4d7e651d258c31fe3540c37f3b005b033d39034cced4d916c501a",
+  "acquired_nodes_sha256": "24346be6f74b79f35c1f1dea196862d7b69fbdf7577f8a9d3951ffabeff95c9f",
+  "difference": "Non-coordinate strings and row order exact; authored normalized x/y coordinate roundoff differs by at most1.942890293094024e-16 in the acquired constructor output.",
+  "arbitrary_modified_input_bypass": false,
+  "native_acquisition_and_author_overlay_evidence": "Exact native input identities and the original authored constructor are documented in the companion acquisition certificate."
+}

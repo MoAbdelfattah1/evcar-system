@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+/work/
+/results/
+/data/
+/.venv/
+.DS_Store
+evcar_dashboard/data/maps_local.js

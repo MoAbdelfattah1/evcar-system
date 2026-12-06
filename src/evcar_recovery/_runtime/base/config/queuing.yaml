@@ -1,0 +1,2 @@
+{ "queuing": { "outage_k_shortest_paths": 5, "use_path_cache": true, "_use_path_cache_doc": "If true, normal and outage public-station search read data/station_path_cache/cache.pkl when its graph fingerprint matches. Falls back to live NetworkX paths if missing/stale.", "path_cache_k": 30, "_path_cache_k_doc": "Stored K in the static cache. Runtime outage_k_shortest_paths may be lower; cache K should be >= runtime K.", "reachability_margin_fraction_of_battery": 0.10, "blocking_probability_reject_threshold": 0.90 }
+}

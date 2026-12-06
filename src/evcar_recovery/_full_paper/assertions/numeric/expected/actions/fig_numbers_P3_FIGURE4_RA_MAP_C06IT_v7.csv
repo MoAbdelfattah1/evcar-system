@@ -1,0 +1,69 @@
+case,origin,final,share_pct,drawn,kind
+D4_H012,D4,D3,39.2675483214649,True,from the district without power
+D4_H012,D4,D5,33.97761953204476,True,from the district without power
+D4_H012,D4,D2,16.378433367243133,True,from the district without power
+D4_H012,D4,D1,4.27263479145473,True,from the district without power
+D4_H012,D4,D6,3.967446592065107,True,from the district without power
+D4_H012,D1,D3,0.9155645981688708,False,from another crowded district
+D4_H012,D1,D2,0.7121057985757884,False,from another crowded district
+D4_H012,D2,D3,0.20345879959308238,False,from another crowded district
+D4_H012,D6,D5,0.20345879959308238,False,from another crowded district
+D4_H012,D1,D5,0.10172939979654119,False,from another crowded district
+D4_H024,D4,D3,32.724616508400295,True,from the district without power
+D4_H024,D4,D5,31.77501826150475,True,from the district without power
+D4_H024,D4,D2,16.654492330168004,True,from the district without power
+D4_H024,D4,D1,6.281957633308985,True,from the district without power
+D4_H024,D4,D6,5.6245434623813,True,from the district without power
+D4_H024,D2,D1,1.1687363038714391,True,from another crowded district
+D4_H024,D3,D1,1.1687363038714391,True,from another crowded district
+D4_H024,D3,D5,1.0226442658875092,True,from another crowded district
+D4_H024,D1,D3,0.8035062089116143,False,from another crowded district
+D4_H024,D2,D5,0.6574141709276844,False,from another crowded district
+D4_H024,D5,D3,0.5113221329437546,False,from another crowded district
+D4_H024,D3,D6,0.5113221329437546,False,from another crowded district
+D4_H024,D1,D2,0.4382761139517896,False,from another crowded district
+D4_H024,D2,D6,0.1460920379839299,False,from another crowded district
+D4_H024,D2,D3,0.1460920379839299,False,from another crowded district
+D4_H024,D6,D5,0.1460920379839299,False,from another crowded district
+D4_H024,D5,D1,0.07304601899196494,False,from another crowded district
+D4_H024,D5,D6,0.07304601899196494,False,from another crowded district
+D4_H024,D6,D3,0.07304601899196494,False,from another crowded district
+D4_H048,D4,D5,31.666666666666664,True,from the district without power
+D4_H048,D4,D3,31.196581196581196,True,from the district without power
+D4_H048,D4,D2,18.11965811965812,True,from the district without power
+D4_H048,D4,D1,5.726495726495727,True,from the district without power
+D4_H048,D4,D6,4.615384615384616,True,from the district without power
+D4_H048,D3,D5,2.1367521367521367,True,from another crowded district
+D4_H048,D3,D1,1.9658119658119657,True,from another crowded district
+D4_H048,D2,D1,1.3675213675213675,True,from another crowded district
+D4_H048,D2,D5,0.5555555555555556,False,from another crowded district
+D4_H048,D1,D3,0.5555555555555556,False,from another crowded district
+D4_H048,D1,D2,0.5128205128205128,False,from another crowded district
+D4_H048,D5,D3,0.4700854700854701,False,from another crowded district
+D4_H048,D2,D6,0.3418803418803419,False,from another crowded district
+D4_H048,D3,D6,0.2136752136752137,False,from another crowded district
+D4_H048,D2,D3,0.17094017094017094,False,from another crowded district
+D4_H048,D5,D6,0.17094017094017094,False,from another crowded district
+D4_H048,D6,D5,0.17094017094017094,False,from another crowded district
+D4_H048,D6,D3,0.042735042735042736,False,from another crowded district
+D4_H120,D4,D5,29.39592150827241,True,from the district without power
+D4_H120,D4,D3,28.799538283955368,True,from the district without power
+D4_H120,D4,D2,21.065794536360137,True,from the district without power
+D4_H120,D4,D1,5.809926894959601,True,from the district without power
+D4_H120,D4,D6,4.424778761061947,True,from the district without power
+D4_H120,D3,D5,2.4432474028472493,True,from another crowded district
+D4_H120,D3,D1,2.3470565602154676,True,from another crowded district
+D4_H120,D5,D3,1.4236244709503656,True,from another crowded district
+D4_H120,D2,D1,1.0388611004232395,True,from another crowded district
+D4_H120,D5,D6,0.7310504040015391,False,from another crowded district
+D4_H120,D2,D5,0.6156213928434013,False,from another crowded district
+D4_H120,D3,D6,0.5194305502116198,False,from another crowded district
+D4_H120,D1,D2,0.42323970757983836,False,from another crowded district
+D4_H120,D1,D3,0.42323970757983836,False,from another crowded district
+D4_H120,D2,D6,0.21161985378991918,False,from another crowded district
+D4_H120,D2,D3,0.13466717968449404,False,from another crowded district
+D4_H120,D6,D5,0.11542901115813775,False,from another crowded district
+D4_H120,D3,D2,0.019238168526356292,False,from another crowded district
+D4_H120,D5,D1,0.019238168526356292,False,from another crowded district
+D4_H120,D1,D5,0.019238168526356292,False,from another crowded district
+D4_H120,D6,D3,0.019238168526356292,False,from another crowded district

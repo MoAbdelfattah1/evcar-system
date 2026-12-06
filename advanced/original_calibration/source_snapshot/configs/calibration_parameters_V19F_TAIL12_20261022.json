@@ -1,0 +1,88 @@
+{
+ "schema": "evcar_nsga_calibration_parameters_v1",
+ "_doc": "The EVCAR study NSGA-II calibration, folder 117 v3 parameter file = folder 113 calibration_parameters_default.json with ONE change: evcar_v19_extra_switches adds the layer 1 tail (12 h), see _layer1_tail_doc. Engine V19F (V19E plus the NSGA hook). Origin: folder 113. Agreed design: . Every value that the author has not fixed is a parameter here with the stated default. Change a value only in a copy of this file and pass it with --params; the file hash is recorded in every output.",
+
+ "population": 20,
+ "min_generations": 15,
+ "max_generations": 30,
+ "_generations_doc": "generation 0 is the random initial population; a search evaluates at least min_generations and at most max_generations populations of 'population' candidates each (so 300 to 600 candidate evaluations, 600 to 1200 runs on the two training cases)",
+ "hv_stop": {"window_generations": 5, "min_relative_growth": 0.01,
+             "_doc": "stop after generation g (g + 1 >= min_generations) when HV(g) / HV(g - 5) - 1 < 0.01 on the cumulative feasible archive of that search (logic of V20 tools/continue_adaptive.py); HV(g - 5) = 0 never stops"},
+ "operators": {"sbx_eta": 15.0, "sbx_probability": 0.9, "mutation_eta": 20.0, "mutation_probability": "1/n_genes",
+               "selection": "binary tournament on rank then crowding distance (Deb 2002); constraint domination (Deb 2000)"},
+
+ "nsga_optimizer_seeds": [20261101, 20261102, 20261103],
+ "random_search_seeds": [20261201, 20261202],
+ "random_budget_evaluations_per_seed": 300,
+ "_random_doc": "the random search is split into independent streams that can run on both machines; together 600 evaluations = the largest possible NSGA search (30 x 20). combine compares every NSGA search with the random search at the same number of evaluations",
+
+ "training_cases": ["D3_H024", "D5_H024"],
+ "validation_cases": ["D4_H024"],
+ "holdout_cases": ["D6_H048"],
+ "training_root": 42,
+ "final_roots": [42, 100042, 200042, 300042, 400042],
+ "final_cases": ["D3_H024", "D5_H024", "D4_H024", "D6_H048"],
+
+ "decode": {
+  "allowance_step": 0.1,
+  "allowance_floors": {"critical": 0.8, "low": 0.5, "medium": 0.1, "high": 0.1},
+  "allowance_monotone": "cummin",
+  "opening_step": 0.1,
+  "opening_min": 0.0,
+  "opening_monotone": true,
+  "stress_boundary_max": 1.0,
+  "stress_boundary_resolution": 0.01,
+  "stress_measure": "relative",
+  "_stress_measure_doc": "'relative' = the V19E district stress relative to its own normal lines (evcar_v19.district_relative_stress 'excess', 0 inside the district's normal; needs the V19E engine with both hook patches); 'envelope' = the V19D return to normal score against the controller thresholds file (works on V19D with the controller patch only; the V19E builder found it inert by scaling for the openings)",
+  "_doc": "see evcar_nsga_common.decode. stress score = the return to normal score of the district against its own normal targets (common.normal_envelope_score, thresholds file of the run). Measured in the V19D test runs (folder 110, M1, lit districts): median 0.04, P90 0.236, max 0.54; 1.0 is the cap the Adaptive Fuzzy method uses"
+ },
+
+ "objectives": {
+  "grid_objective": false,
+  "_grid_doc": "option: a third objective = mean of the scaled mean TLR increase and the scaled mean NVD increase over the outage (same scaling as the service terms). Default OFF",
+  "service_terms": ["uf_p95_increase", "reliability_on_arrival_drop", "attempt_wait_p95_increase"],
+  "service_term_weights": [1.0, 1.0, 1.0],
+  "clip_below_normal": {"uf_p95": true, "reliability_on_arrival": false, "attempt_wait_p95_min": false, "tlr_mean": true, "nvd_mean": true},
+  "_clip_doc": "per term. true = a value better than the matched normal counts as 0; false = signed (below 0 = better than normal). Default: UF clipped (a UF below normal is not better service, it means fewer cars charging, and its small no EVCAR scale, 0.04 in the smoke test, would let it dominate: -1.7 to -2.6), reliability and wait signed (naturally bounded: about -0.4 and -0.3 at best). With every term clipped the smoke test (22 Oct, D3 24 h, TEST ONLY) gave 3 of 4 random policies exactly 0, a front of one point",
+  "scale_floor": {"uf_p95": 0.01, "reliability_on_arrival": 0.01, "attempt_wait_p95_min": 1.0, "tlr_mean": 0.01, "nvd_mean": 0.001},
+  "_scale_doc": "term = max(0, candidate - normal) / max(no EVCAR - normal, floor) (reliability: normal - value). 0 = matched normal, 1 = no EVCAR of the same case and root, over the outage period [onset, restoration)"
+ },
+
+ "constraints": {
+  "window": "onset_to_run_end",
+  "tlr_max": 1.0,
+  "nvd_delta_max": 0.057,
+  "grid_events": "exact",
+  "_grid_events_doc": "load shedding (absolute_start_h, district) and relay trips (absolute_time_h, line) after the onset that the no EVCAR run of the same case and root does not have; 'count' compares only the numbers",
+  "served_intentions_min_share_of_no_evcar": 0.8,
+  "request_accounting": true,
+  "violation_measure": "sum of normalised violations over constraints and training cases (Deb constraint domination)",
+  "failed_run_violation": 100.0,
+  "max_failed_evaluations_before_stop": 5
+ },
+
+ "hypervolume": {
+  "bounds": {"service": [0.0, 1.0], "recovery_h": [0.0, null], "grid": [0.0, 1.0]},
+  "_bounds_doc": "fixed, the same for every search: service 0 = normal, 1 = no EVCAR; recovery 0 to the censored value of the training cases (run end + 24 h after power back = 156 h) when null",
+  "reference_point": 1.1
+ },
+
+ "selection": {
+  "rule": "knee: largest distance from the line (plane) through the extreme points of the final front, objectives normalised by the front's own minima and maxima; ties by the smaller sum",
+  "weight_sensitivity_objective_weights": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+  "weight_sensitivity_service_term_weights": [[1, 1, 1], [2, 1, 1], [1, 2, 1], [1, 1, 2], [0, 1, 1], [1, 0, 1], [1, 1, 0]]
+ },
+
+ "evcar_v19_extra_switches": {"v19e": {"openings_fixed": {"enabled": true}, "layer1_tail": {"enabled": true, "hours": 12.0}}},
+ "_layer1_tail_doc": "the layer 1 tail of V19E (evcar_v19.v19e.layer1_tail, enabled, 12 h after the first EVCAR switch off; layer 1 only, no RA and no DA in the tail) is ON in EVERY NSGA run: calibration searches, random search, the normal and no EVCAR references, validation, holdout and the final evaluation. This is an NSGA ONLY difference from the Direction 1 production runs (folder 114, 995 runs), which had it OFF. Without EVCAR the tail is inert (no switch off), but it is set in the normal and no EVCAR references too so that every task hash of the NSGA package carries the same switches.",
+ "_extra_switches_doc": "merged into the evcar_v19 block of EVERY run (normal, no EVCAR, NSGA); must equal the final production switches of the engine used (V19E). openings_fixed on is needed for the 'relative' stress measure (it builds the relative stress per district). Use {} on V19D",
+
+ "execution": {
+  "parallel": {"host_a": 10, "host_b": 20, "host_c": 10},
+  "min_free_gib": 25.0,
+  "retries": 1,
+  "python": null,
+  "keep_raw": {"search": "delete", "references": "lean", "evaluate": "lean"},
+  "_keep_doc": "delete = after the metrics are extracted the raw run folder is removed (only the compact result JSON with the recovery windows and counters stays); lean = the folder 111 lean pack (audit only files packed), for runs the paper may read again"
+ }
+}
